@@ -1789,3 +1789,366 @@ background: radial-gradient(
     right: 5%;
   }
 }
+
+/* =================================
+   PUDDING - LETTING GO & REST
+   ================================= */
+
+/* Pudding's soft cream-coloured body */
+
+.pudding-cat {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 140px;
+  height: 140px;
+  z-index: 1;
+}
+
+.pudding-body {
+  position: absolute;
+  left: 5px;
+  bottom: 0;
+  width: 130px;
+  height: 90px;
+  background: #E9DCCB;
+  border-radius: 50%;
+  z-index: 1;
+  transform-origin: center bottom;
+  animation: puddingBreathing 5s ease-in-out infinite;
+}
+
+@keyframes puddingBreathing {
+  0%, 100% {
+    transform: scaleY(1);
+  }
+  50% {
+    transform: scaleY(1.045);
+  }
+}
+
+.pudding-tail {
+  position: absolute;
+  right: -3px;
+  bottom: 10px;
+  width: 22px;
+  height: 38px;
+  background: #E9DCCB;
+  border-radius: 50%;
+  transform: rotate(-25deg);
+  z-index: 0;
+}
+
+.pudding-head {
+  position: absolute;
+  top: 10px;
+  left: 34px;
+  width: 72px;
+  height: 70px;
+  background: #F3E9DC;
+  border-radius: 50%;
+  z-index: 3;
+}
+
+.pudding-ear {
+  position: absolute;
+  top: 2px;
+  width: 24px;
+  height: 30px;
+  background: #E9DCCB;
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+  z-index: 2;
+}
+
+.pudding-ear-left {
+  left: 32px;
+  transform: rotate(-12deg);
+}
+
+.pudding-ear-right {
+  right: 32px;
+  transform: rotate(12deg);
+}
+
+/* Sleepy closed eyes */
+
+.pudding-eye {
+  position: absolute;
+  top: 39px;
+  width: 12px;
+  height: 6px;
+  border-bottom: 2px solid #817367;
+  border-radius: 50%;
+}
+
+.pudding-eye-left {
+  left: 17px;
+}
+
+.pudding-eye-right {
+  right: 17px;
+}
+
+.pudding-nose {
+  position: absolute;
+  top: 51px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 6px;
+  height: 5px;
+  background: #D99B9B;
+  border-radius: 50%;
+}
+
+/* Tiny sleepy drool */
+
+.pudding-drool {
+  position: absolute;
+  right: 8px;
+  bottom: 1px;
+  width: 5px;
+  height: 9px;
+  background: rgba(174, 205, 211, 0.85);
+  border-radius: 50%;
+  transform: rotate(-20deg);
+}
+
+/* Floating nap bubble */
+
+.pudding-nap-bubble {
+  position: absolute;
+  top: 0;
+  right: 2px;
+  width: 17px;
+  height: 17px;
+  background: rgba(255,255,255,0.75);
+  border: 1px solid rgba(190,177,160,0.5);
+  border-radius: 50%;
+  z-index: 5;
+  animation: puddingBubble 4s ease-in-out infinite;
+}
+
+.pudding-nap-bubble::after {
+  content: "";
+  position: absolute;
+  left: -5px;
+  bottom: -5px;
+  width: 7px;
+  height: 7px;
+  background: rgba(255,255,255,0.75);
+  border: 1px solid rgba(190,177,160,0.4);
+  border-radius: 50%;
+}
+
+@keyframes puddingBubble {
+  0%, 100% {
+    transform: scale(0.8);
+    opacity: 0.65;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 1;
+  }
+}
+
+/* Pudding room decorations */
+
+.pudding-room-decor {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+}
+
+/* Rounded window with quiet street view */
+
+.pudding-window {
+  position: absolute;
+  top: 35px;
+  right: 12%;
+  width: 145px;
+  height: 125px;
+  background: #B99E80;
+  border: 7px solid #B99E80;
+  border-radius: 48% 48% 8px 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(70,50,30,0.12);
+}
+
+.pudding-window-sky {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    #D9E2DF,
+    #E9E2D5
+  );
+}
+
+.pudding-window-view {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 48px;
+  background: #C8C5B5;
+}
+
+.pudding-distant-building {
+  position: absolute;
+  left: 12px;
+  bottom: 25px;
+  width: 43px;
+  height: 38px;
+  background: #B9B9AA;
+  border-radius: 4px 4px 0 0;
+  box-shadow: 52px 8px 0 #C5B9A9;
+}
+
+.pudding-street {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 18px;
+  background: #A9A99F;
+}
+
+.pudding-window-cross {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 5px;
+  background: #B99E80;
+}
+
+/* Quiet humidifier */
+
+.pudding-humidifier {
+  position: absolute;
+  left: 15%;
+  bottom: 91px;
+  width: 58px;
+  height: 70px;
+}
+
+.pudding-humidifier-body {
+  position: absolute;
+  bottom: 0;
+  left: 4px;
+  width: 50px;
+  height: 42px;
+  background: #E8E5DC;
+  border: 2px solid #C9C5B9;
+  border-radius: 13px 13px 17px 17px;
+  box-shadow: 0 3px 6px rgba(70,50,30,0.1);
+}
+
+.pudding-humidifier-light {
+  position: absolute;
+  bottom: 12px;
+  left: 25px;
+  width: 6px;
+  height: 6px;
+  background: #B8C7B9;
+  border-radius: 50%;
+}
+
+/* Soft mist */
+
+.pudding-mist {
+  position: absolute;
+  bottom: 42px;
+  width: 8px;
+  height: 25px;
+  border-left: 2px solid rgba(255,255,255,0.8);
+  border-radius: 50%;
+  animation: puddingMist 4s ease-in-out infinite;
+}
+
+.mist-one {
+  left: 18px;
+}
+
+.mist-two {
+  left: 29px;
+  animation-delay: 1.2s;
+}
+
+.mist-three {
+  left: 39px;
+  animation-delay: 2.1s;
+}
+
+@keyframes puddingMist {
+  0%, 100% {
+    opacity: 0.2;
+    transform: translateY(5px);
+  }
+  50% {
+    opacity: 0.85;
+    transform: translateY(-8px);
+  }
+}
+
+/* Static one-eyed alien toy */
+
+.pudding-alien-toy {
+  position: absolute;
+  right: 10%;
+  bottom: 95px;
+  width: 27px;
+  height: 42px;
+}
+
+.pudding-alien-head {
+  position: absolute;
+  top: 0;
+  left: 2px;
+  width: 23px;
+  height: 25px;
+  background: #C9C8C0;
+  border: 1px solid #A6A69D;
+  border-radius: 50% 50% 45% 45%;
+}
+
+.pudding-alien-eye {
+  position: absolute;
+  top: 7px;
+  left: 7px;
+  width: 9px;
+  height: 7px;
+  background: #494A48;
+  border-radius: 50%;
+}
+
+.pudding-alien-body {
+  position: absolute;
+  left: 6px;
+  bottom: 0;
+  width: 15px;
+  height: 19px;
+  background: #C9C8C0;
+  border: 1px solid #A6A69D;
+  border-radius: 45% 45% 35% 35%;
+}
+
+/* Small screen positioning */
+
+@media (max-width: 600px) {
+  .pudding-window {
+    right: 5%;
+    width: 115px;
+    height: 110px;
+  }
+
+  .pudding-humidifier {
+    left: 6%;
+  }
+
+  .pudding-alien-toy {
+    right: 5%;
+  }
+}
