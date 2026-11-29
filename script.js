@@ -160,7 +160,48 @@ roomNavigation?.addEventListener("click", (event) => {
         </div>
       </div>
     `;
+    scene.insertAdjacentHTML("beforeend", `
+      <div class="susu-room-decor">
+
+        <div class="susu-wood-shelf"></div>
+
+        <div class="susu-kettle">
+          <div class="susu-kettle-handle"></div>
+          <div class="susu-kettle-spout"></div>
+          <div class="susu-kettle-lid"></div>
+          <div class="susu-kettle-body"></div>
+          <div class="susu-kettle-base"></div>
+          <div class="susu-steam steam-one"></div>
+          <div class="susu-steam steam-two"></div>
+          <div class="susu-steam steam-three"></div>
+        </div>
+
+        <div class="susu-tea-jar jar-one">
+          <div class="susu-jar-lid"></div>
+          <div class="susu-tea-leaves"></div>
+        </div>
+
+        <div class="susu-tea-jar jar-two">
+          <div class="susu-jar-lid"></div>
+          <div class="susu-tea-leaves"></div>
+        </div>
+
+        <div class="susu-alien-toy">
+          <div class="susu-alien-head">
+            <div class="susu-third-eye">
+              <span class="susu-fireball"></span>
+            </div>
+          </div>
+          <div class="susu-alien-body"></div>
+        </div>
+
+      </div>
     `);
+
+  } else {
+    character.innerHTML = "";
+  }
+});
 
   } else if (isPudding) {
     character.innerHTML = `
@@ -213,49 +254,7 @@ roomNavigation?.addEventListener("click", (event) => {
     character.innerHTML = "";
   }
 });
-    scene.insertAdjacentHTML("beforeend", `
-      <div class="susu-room-decor">
-
-        <div class="susu-wood-shelf"></div>
-
-        <div class="susu-kettle">
-          <div class="susu-kettle-handle"></div>
-          <div class="susu-kettle-spout"></div>
-          <div class="susu-kettle-lid"></div>
-          <div class="susu-kettle-body"></div>
-          <div class="susu-kettle-base"></div>
-          <div class="susu-steam steam-one"></div>
-          <div class="susu-steam steam-two"></div>
-          <div class="susu-steam steam-three"></div>
-        </div>
-
-        <div class="susu-tea-jar jar-one">
-          <div class="susu-jar-lid"></div>
-          <div class="susu-tea-leaves"></div>
-        </div>
-
-        <div class="susu-tea-jar jar-two">
-          <div class="susu-jar-lid"></div>
-          <div class="susu-tea-leaves"></div>
-        </div>
-
-        <div class="susu-alien-toy">
-          <div class="susu-alien-head">
-            <div class="susu-third-eye">
-              <span class="susu-fireball"></span>
-            </div>
-          </div>
-          <div class="susu-alien-body"></div>
-        </div>
-
-      </div>
-    `);
-
-  } else {
-    character.innerHTML = "";
-  }
-});
-
+    
 // Each entry:
 // [number, Chinese name, English hexagram name, English message, Chinese message]
 
