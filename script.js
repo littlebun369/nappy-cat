@@ -51,27 +51,102 @@ const rooms = {
 
 /* Room switching */
 
+const roomNavigation = document.querySelector(".room-navigation");
 const roomTabs = document.querySelectorAll(".room-tab");
 const character = document.getElementById("character");
 const scene = document.getElementById("room-scene");
 
-roomTabs.forEach((tab) => {
-  tab.addEventListener("click", () => {
-    const room = rooms[tab.dataset.room];
-    if (!room) return;
+roomNavigation?.addEventListener("click", (event) => {
+  const tab = event.target.closest(".room-tab");
+  if (!tab) return;
 
-    roomTabs.forEach((item) => item.classList.remove("active"));
-    tab.classList.add("active");
+  const room = rooms[tab.dataset.room];
+  if (!room) return;
 
-    document.querySelector(".room-label").textContent = room.number;
-    document.getElementById("room-name").textContent = room.name;
-    document.getElementById("room-theme").textContent = room.theme;
-    document.getElementById("room-description").textContent = room.description;
+  // Update selected button
+  roomTabs.forEach((item) => item.classList.remove("active"));
+  tab.classList.add("active");
 
-    scene.querySelector(".mochi-room-decor")?.remove();
-    scene.classList.remove("room-mochi");
+  // Update room information
+  document.querySelector(".room-label").textContent = room.number;
+  document.getElementById("room-name").textContent = room.name;
+  document.getElementById("room-theme").textContent = room.theme;
+  document.getElementById("room-description").textContent = room.description;
+
+  const isMisty = tab.dataset.room === "misty";
+  const isMochi = tab.dataset.room === "mochi";
+
+  // Remove old Mochi decorations
+  scene.querySelector(".mochi-room-decor")?.remove();
+
+  // Show Misty's decorations only in Misty's room
+  scene.querySelectorAll(
+    ".misty-window, .misty-bamboo, .misty-incense"
+  ).forEach((item) => {
+    item.style.display = isMisty ? "" : "none";
   });
+
+  // Room background
+  scene.style.background = isMisty ? "" : room.background;
+
+  // Mochi room
+  scene.classList.toggle("room-mochi", isMochi);
+
+  if (isMisty) {
+    character.innerHTML = `
+      <div class="misty-cat">
+        <div class="misty-tail"></div>
+        <div class="misty-body"></div>
+        <div class="misty-ear misty-ear-left"></div>
+        <div class="misty-ear misty-ear-right"></div>
+        <div class="misty-head"></div>
+      </div>
+    `;
+  } else if (isMochi) {
+    character.innerHTML = `
+      <div class="mochi-cat">
+        <div class="mochi-tail"></div>
+        <div class="mochi-body"></div>
+        <div class="mochi-ear mochi-ear-left"></div>
+        <div class="mochi-ear mochi-ear-right"></div>
+        <div class="mochi-head">
+          <span class="mochi-eye mochi-eye-left"></span>
+          <span class="mochi-eye mochi-eye-right"></span>
+          <span class="mochi-nose"></span>
+        </div>
+      </div>
+    `;
+
+    scene.insertAdjacentHTML("beforeend", `
+      <div class="mochi-room-decor">
+        <div class="mochi-wind-chime">
+          <div class="wind-chime-string"></div>
+          <div class="wind-chime-bell"></div>
+          <div class="wind-chime-paper"></div>
+        </div>
+
+        <div class="mochi-milk-carton">
+          <div class="milk-top"></div>
+          <span class="milk-label">MILK</span>
+        </div>
+
+        <div class="mochi-cat-mug">
+          <div class="mug-ear mug-ear-left"></div>
+          <div class="mug-ear mug-ear-right"></div>
+          <div class="mug-handle"></div>
+          <div class="mug-face">
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    `);
+  } else {
+    // Other rooms will be developed separately
+    character.innerHTML = "";
+  }
 });
+
 
 // Each entry:
 // [number, Chinese name, English hexagram name, English message, Chinese message]
