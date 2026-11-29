@@ -1414,3 +1414,378 @@ background: radial-gradient(
     right: 10%;
   }
 }
+
+/* =================================
+   SUSU - HOPE & NEW BEGINNINGS
+   ================================= */
+
+/* Susu's white cat */
+
+.susu-cat {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 140px;
+  height: 140px;
+  z-index: 1;
+}
+
+.susu-body {
+  position: absolute;
+  left: 8px;
+  bottom: 0;
+  width: 124px;
+  height: 88px;
+  background: #FAF9F4;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.susu-tail {
+  position: absolute;
+  right: -3px;
+  bottom: 12px;
+  width: 19px;
+  height: 43px;
+  background: #FAF9F4;
+  border-radius: 50%;
+  transform: rotate(25deg);
+  transform-origin: bottom center;
+  z-index: 0;
+  animation: susuTail 6s ease-in-out infinite;
+}
+
+@keyframes susuTail {
+  0%, 35%, 100% {
+    transform: rotate(25deg);
+  }
+  55%, 75% {
+    transform: rotate(43deg);
+  }
+}
+
+.susu-head {
+  position: absolute;
+  top: 8px;
+  left: 32px;
+  width: 76px;
+  height: 72px;
+  background: #FCFBF6;
+  border-radius: 50%;
+  z-index: 3;
+}
+
+.susu-ear {
+  position: absolute;
+  top: 0;
+  width: 24px;
+  height: 33px;
+  background: #F8F7F1;
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+  z-index: 2;
+}
+
+.susu-ear-left {
+  left: 29px;
+  transform: rotate(-12deg);
+}
+
+.susu-ear-right {
+  right: 29px;
+  transform: rotate(12deg);
+}
+
+/* Exactly one black fur mark on the head */
+
+.susu-mark {
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-15deg);
+  width: 13px;
+  height: 10px;
+  background: #353431;
+  border-radius: 60% 45% 55% 40%;
+  z-index: 5;
+}
+
+/* Simple round eyes */
+
+.susu-eye {
+  position: absolute;
+  top: 39px;
+  width: 8px;
+  height: 8px;
+  background: #302D29;
+  border-radius: 50%;
+}
+
+.susu-eye-left {
+  left: 19px;
+}
+
+.susu-eye-right {
+  right: 19px;
+}
+
+.susu-nose {
+  position: absolute;
+  top: 53px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 6px;
+  height: 5px;
+  background: #D99B9B;
+  border-radius: 50%;
+}
+
+/* Susu room decorations */
+
+.susu-room-decor {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+}
+
+/* Low wooden tea shelf */
+
+.susu-wood-shelf {
+  position: absolute;
+  left: 12%;
+  bottom: 86px;
+  width: 76%;
+  height: 9px;
+  background: #A98B6D;
+  border-radius: 5px;
+  box-shadow: 0 4px 5px rgba(70,50,30,0.12);
+}
+
+/* Japanese kettle */
+
+.susu-kettle {
+  position: absolute;
+  left: 17%;
+  bottom: 95px;
+  width: 75px;
+  height: 65px;
+}
+
+.susu-kettle-body {
+  position: absolute;
+  left: 12px;
+  bottom: 0;
+  width: 48px;
+  height: 39px;
+  background: #B7B6A4;
+  border: 2px solid #999986;
+  border-radius: 42% 42% 35% 35%;
+  z-index: 2;
+}
+
+.susu-kettle-handle {
+  position: absolute;
+  left: 21px;
+  top: 5px;
+  width: 31px;
+  height: 24px;
+  border: 4px solid #8E8D7D;
+  border-bottom: 0;
+  border-radius: 20px 20px 0 0;
+  z-index: 1;
+}
+
+.susu-kettle-spout {
+  position: absolute;
+  right: 2px;
+  bottom: 24px;
+  width: 19px;
+  height: 9px;
+  background: #B7B6A4;
+  border: 2px solid #999986;
+  border-radius: 0 8px 8px 0;
+  transform: rotate(-12deg);
+  z-index: 2;
+}
+
+.susu-kettle-lid {
+  position: absolute;
+  left: 28px;
+  bottom: 37px;
+  width: 18px;
+  height: 6px;
+  background: #A5A493;
+  border-radius: 50%;
+  z-index: 3;
+}
+
+.susu-kettle-base {
+  position: absolute;
+  left: 17px;
+  bottom: -3px;
+  width: 38px;
+  height: 5px;
+  background: #898979;
+  border-radius: 50%;
+  z-index: 3;
+}
+
+/* Soft rising steam */
+
+.susu-steam {
+  position: absolute;
+  top: -25px;
+  width: 9px;
+  height: 27px;
+  border-left: 2px solid rgba(255,255,255,0.8);
+  border-radius: 50%;
+  animation: susuSteam 3.5s ease-in-out infinite;
+}
+
+.steam-one {
+  left: 30px;
+}
+
+.steam-two {
+  left: 41px;
+  top: -32px;
+  animation-delay: 1s;
+}
+
+.steam-three {
+  left: 51px;
+  top: -23px;
+  animation-delay: 1.8s;
+}
+
+@keyframes susuSteam {
+  0%, 100% {
+    opacity: 0.3;
+    transform: translateY(5px);
+  }
+  50% {
+    opacity: 0.9;
+    transform: translateY(-5px);
+  }
+}
+
+/* Glass tea jars */
+
+.susu-tea-jar {
+  position: absolute;
+  bottom: 95px;
+  width: 33px;
+  height: 47px;
+  background: rgba(221,239,231,0.48);
+  border: 1px solid rgba(130,157,143,0.65);
+  border-radius: 6px 6px 9px 9px;
+  box-shadow: inset 3px 0 5px rgba(255,255,255,0.5);
+}
+
+.jar-one {
+  right: 27%;
+  height: 45px;
+}
+
+.jar-two {
+  right: 19%;
+  height: 53px;
+}
+
+.susu-jar-lid {
+  position: absolute;
+  top: -6px;
+  left: 4px;
+  width: 23px;
+  height: 7px;
+  background: #B7A58B;
+  border-radius: 3px;
+}
+
+.susu-tea-leaves {
+  position: absolute;
+  left: 5px;
+  bottom: 5px;
+  width: 21px;
+  height: 17px;
+  background:
+    radial-gradient(ellipse at 30% 70%, #89977A 0 25%, transparent 27%),
+    radial-gradient(ellipse at 65% 50%, #A4A17A 0 25%, transparent 27%),
+    radial-gradient(ellipse at 50% 90%, #7E8D70 0 25%, transparent 27%);
+}
+
+/* Susu's static transparent alien toy */
+
+.susu-alien-toy {
+  position: absolute;
+  right: 9%;
+  bottom: 95px;
+  width: 28px;
+  height: 42px;
+  opacity: 0.85;
+}
+
+.susu-alien-head {
+  position: absolute;
+  top: 0;
+  left: 2px;
+  width: 24px;
+  height: 24px;
+  background: rgba(177,211,205,0.55);
+  border: 1px solid rgba(117,160,153,0.7);
+  border-radius: 50% 50% 45% 45%;
+}
+
+.susu-third-eye {
+  position: absolute;
+  top: 5px;
+  left: 7px;
+  width: 9px;
+  height: 9px;
+  background: rgba(67,91,86,0.8);
+  border: 1px solid rgba(255,255,255,0.8);
+  border-radius: 50%;
+}
+
+.susu-fireball {
+  position: absolute;
+  left: 2px;
+  top: 2px;
+  width: 4px;
+  height: 4px;
+  background: #F3B66D;
+  border-radius: 50%;
+  box-shadow: 0 0 4px #F3B66D;
+}
+
+.susu-alien-body {
+  position: absolute;
+  left: 6px;
+  bottom: 0;
+  width: 16px;
+  height: 20px;
+  background: rgba(177,211,205,0.48);
+  border: 1px solid rgba(117,160,153,0.6);
+  border-radius: 45% 45% 35% 35%;
+}
+
+/* Small screen positioning */
+
+@media (max-width: 600px) {
+  .susu-kettle {
+    left: 5%;
+  }
+
+  .jar-one {
+    right: 25%;
+  }
+
+  .jar-two {
+    right: 13%;
+  }
+
+  .susu-alien-toy {
+    right: 5%;
+  }
+}
