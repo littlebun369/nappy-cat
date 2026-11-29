@@ -2213,7 +2213,7 @@ background: radial-gradient(
   border-radius: 50%;
   z-index: 3;
   transform-origin: 50% 80%;
-  animation: creamLook 9s ease-in-out infinite;
+  animation: none;
 }
 
 .cream-ear {
