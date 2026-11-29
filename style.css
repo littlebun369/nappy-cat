@@ -2152,3 +2152,401 @@ background: radial-gradient(
     right: 5%;
   }
 }
+
+/* =================================
+   CREAM - JOURNEYS & POSSIBILITIES
+   ================================= */
+
+/* Cream's soft rounded body */
+
+.cream-cat {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 140px;
+  height: 140px;
+  z-index: 1;
+}
+
+.cream-body {
+  position: absolute;
+  left: 7px;
+  bottom: 0;
+  width: 126px;
+  height: 89px;
+  background: #E8D8BF;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.cream-tail {
+  position: absolute;
+  right: -3px;
+  bottom: 10px;
+  width: 20px;
+  height: 42px;
+  background: #E8D8BF;
+  border-radius: 50%;
+  transform: rotate(25deg);
+  transform-origin: bottom center;
+  animation: creamTail 7s ease-in-out infinite;
+  z-index: 0;
+}
+
+@keyframes creamTail {
+  0%, 65%, 100% {
+    transform: rotate(25deg);
+  }
+  78%, 88% {
+    transform: rotate(42deg);
+  }
+}
+
+.cream-head {
+  position: absolute;
+  top: 9px;
+  left: 32px;
+  width: 76px;
+  height: 72px;
+  background: #F1E6D5;
+  border-radius: 50%;
+  z-index: 3;
+  transform-origin: 50% 80%;
+  animation: creamLook 9s ease-in-out infinite;
+}
+
+.cream-ear {
+  position: absolute;
+  top: 0;
+  width: 25px;
+  height: 34px;
+  background: #E8D8BF;
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+  z-index: 2;
+}
+
+.cream-ear-left {
+  left: 29px;
+  transform: rotate(-12deg);
+}
+
+.cream-ear-right {
+  right: 29px;
+  transform: rotate(12deg);
+}
+
+/* Occasional gentle glance towards the TV on the right */
+
+@keyframes creamLook {
+  0%, 65%, 100% {
+    transform: rotate(0deg);
+  }
+  76%, 88% {
+    transform: rotate(12deg);
+  }
+}
+
+.cream-eye {
+  position: absolute;
+  top: 39px;
+  width: 8px;
+  height: 8px;
+  background: #38332D;
+  border-radius: 50%;
+}
+
+.cream-eye-left {
+  left: 19px;
+}
+
+.cream-eye-right {
+  right: 19px;
+}
+
+.cream-nose {
+  position: absolute;
+  top: 53px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 7px;
+  height: 5px;
+  background: #D99B9B;
+  border-radius: 50%;
+}
+
+/* Cream's room decorations */
+
+.cream-room-decor {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+}
+
+/* Brown takeaway fried chicken bag */
+
+.cream-fried-chicken-bag {
+  position: absolute;
+  left: 17%;
+  bottom: 88px;
+  width: 57px;
+  height: 65px;
+  background: #B98D63;
+  border-radius: 4px 4px 9px 9px;
+  box-shadow: 0 4px 8px rgba(70,50,30,0.12);
+}
+
+.cream-bag-top {
+  position: absolute;
+  top: -5px;
+  left: 3px;
+  width: 51px;
+  height: 9px;
+  background: #D0AC80;
+  border-radius: 3px;
+}
+
+/* Fried chicken drumstick logo */
+
+.cream-drumstick {
+  position: absolute;
+  top: 21px;
+  left: 18px;
+  width: 20px;
+  height: 27px;
+  background: #E6C18D;
+  border-radius: 50% 50% 45% 45%;
+  transform: rotate(38deg);
+}
+
+.drumstick-bone {
+  position: absolute;
+  bottom: -7px;
+  left: 7px;
+  width: 7px;
+  height: 12px;
+  background: #F0DFC1;
+  border-radius: 5px;
+}
+
+.drumstick-bone::before,
+.drumstick-bone::after {
+  content: "";
+  position: absolute;
+  top: -2px;
+  width: 7px;
+  height: 7px;
+  background: #F0DFC1;
+  border-radius: 50%;
+}
+
+.drumstick-bone::before {
+  left: -4px;
+}
+
+.drumstick-bone::after {
+  right: -4px;
+}
+
+/* Simple television */
+
+.cream-tv {
+  position: absolute;
+  right: 13%;
+  bottom: 95px;
+  width: 105px;
+  height: 82px;
+}
+
+.cream-tv-screen {
+  position: absolute;
+  inset: 0 0 12px;
+  background: #625F57;
+  border: 5px solid #827A6D;
+  border-radius: 9px;
+  overflow: hidden;
+  box-shadow: 0 4px 9px rgba(50,40,30,0.15);
+}
+
+.cream-aquarium {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    #A9C5C4,
+    #668F91
+  );
+  overflow: hidden;
+}
+
+/* Aquarium plants */
+
+.aquarium-plant {
+  position: absolute;
+  bottom: 0;
+  width: 4px;
+  height: 25px;
+  background: #718D77;
+  border-radius: 50%;
+}
+
+.plant-one {
+  left: 14px;
+  transform: rotate(-15deg);
+}
+
+.plant-two {
+  right: 13px;
+  height: 19px;
+  transform: rotate(15deg);
+}
+
+/* Slowly swimming fish */
+
+.aquarium-fish {
+  position: absolute;
+  width: 17px;
+  height: 9px;
+  background: #E9C58E;
+  border-radius: 50%;
+  animation: fishSwim 7s ease-in-out infinite;
+}
+
+.aquarium-fish::after {
+  content: "";
+  position: absolute;
+  right: -6px;
+  top: 2px;
+  border-top: 3px solid transparent;
+  border-bottom: 3px solid transparent;
+  border-left: 7px solid #E9C58E;
+}
+
+.fish-one {
+  top: 17px;
+  left: 5px;
+}
+
+.fish-two {
+  top: 35px;
+  left: 48px;
+  transform: scale(0.75);
+  animation-delay: 2.5s;
+  background: #E8E4D4;
+}
+
+.fish-two::after {
+  border-left-color: #E8E4D4;
+}
+
+@keyframes fishSwim {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(28px);
+  }
+}
+
+.cream-tv-title {
+  position: absolute;
+  bottom: 3px;
+  left: 0;
+  right: 0;
+  color: rgba(255,255,255,0.9);
+  font-size: 8px;
+  letter-spacing: 1px;
+  text-align: center;
+  z-index: 2;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+}
+
+.cream-tv-stand {
+  position: absolute;
+  bottom: 0;
+  left: 40px;
+  width: 26px;
+  height: 12px;
+  border-bottom: 4px solid #827A6D;
+  border-left: 3px solid #827A6D;
+  border-right: 3px solid #827A6D;
+}
+
+.cream-tv-light {
+  position: absolute;
+  right: 7px;
+  bottom: 17px;
+  width: 4px;
+  height: 4px;
+  background: #B8C7A4;
+  border-radius: 50%;
+  z-index: 3;
+}
+
+/* Static cyber-style alien toy */
+
+.cream-alien-toy {
+  position: absolute;
+  right: 5%;
+  bottom: 94px;
+  width: 29px;
+  height: 43px;
+}
+
+.cream-alien-head {
+  position: absolute;
+  top: 0;
+  left: 2px;
+  width: 25px;
+  height: 25px;
+  background: #AEB6B0;
+  border: 1px solid #87928B;
+  border-radius: 45% 45% 40% 40%;
+}
+
+.cream-alien-eye {
+  position: absolute;
+  top: 9px;
+  width: 5px;
+  height: 7px;
+  background: #414A48;
+  border-radius: 50%;
+}
+
+.cream-alien-eye-left {
+  left: 4px;
+}
+
+.cream-alien-eye-right {
+  right: 4px;
+}
+
+.cream-alien-body {
+  position: absolute;
+  left: 6px;
+  bottom: 0;
+  width: 17px;
+  height: 19px;
+  background: #AEB6B0;
+  border: 1px solid #87928B;
+  border-radius: 45% 45% 35% 35%;
+}
+
+/* Mobile positioning */
+
+@media (max-width: 600px) {
+  .cream-fried-chicken-bag {
+    left: 6%;
+  }
+
+  .cream-tv {
+    right: 9%;
+    transform: scale(0.9);
+    transform-origin: bottom right;
+  }
+
+  .cream-alien-toy {
+    right: 3%;
+  }
+}
