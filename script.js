@@ -74,10 +74,12 @@ roomNavigation?.addEventListener("click", (event) => {
   const isMisty = tab.dataset.room === "misty";
   const isMochi = tab.dataset.room === "mochi";
   const isSusu = tab.dataset.room === "susu";
+  const isPudding = tab.dataset.room === "pudding";
 
   // Remove decorations from the previous room
   scene.querySelector(".mochi-room-decor")?.remove();
   scene.querySelector(".susu-room-decor")?.remove();
+  scene.querySelector(".pudding-room-decor")?.remove();
 
   // Show Misty's decorations only in Misty's room
   scene.querySelectorAll(
@@ -90,6 +92,7 @@ roomNavigation?.addEventListener("click", (event) => {
 
   scene.classList.toggle("room-mochi", isMochi);
   scene.classList.toggle("room-susu", isSusu);
+  scene.classList.toggle("room-pudding", isPudding);
 
   if (isMisty) {
     character.innerHTML = `
@@ -157,7 +160,59 @@ roomNavigation?.addEventListener("click", (event) => {
         </div>
       </div>
     `;
+    `);
 
+  } else if (isPudding) {
+    character.innerHTML = `
+      <div class="pudding-cat">
+        <div class="pudding-tail"></div>
+        <div class="pudding-body"></div>
+        <div class="pudding-ear pudding-ear-left"></div>
+        <div class="pudding-ear pudding-ear-right"></div>
+        <div class="pudding-head">
+          <span class="pudding-eye pudding-eye-left"></span>
+          <span class="pudding-eye pudding-eye-right"></span>
+          <span class="pudding-nose"></span>
+          <span class="pudding-drool"></span>
+        </div>
+        <div class="pudding-nap-bubble"></div>
+      </div>
+    `;
+
+    scene.insertAdjacentHTML("beforeend", `
+      <div class="pudding-room-decor">
+
+        <div class="pudding-window">
+          <div class="pudding-window-sky"></div>
+          <div class="pudding-window-view">
+            <div class="pudding-distant-building"></div>
+            <div class="pudding-street"></div>
+          </div>
+          <div class="pudding-window-cross"></div>
+        </div>
+
+        <div class="pudding-humidifier">
+          <div class="pudding-mist mist-one"></div>
+          <div class="pudding-mist mist-two"></div>
+          <div class="pudding-mist mist-three"></div>
+          <div class="pudding-humidifier-body"></div>
+          <div class="pudding-humidifier-light"></div>
+        </div>
+
+        <div class="pudding-alien-toy">
+          <div class="pudding-alien-head">
+            <div class="pudding-alien-eye"></div>
+          </div>
+          <div class="pudding-alien-body"></div>
+        </div>
+
+      </div>
+    `);
+
+  } else {
+    character.innerHTML = "";
+  }
+});
     scene.insertAdjacentHTML("beforeend", `
       <div class="susu-room-decor">
 
