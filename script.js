@@ -160,9 +160,9 @@ roomNavigation?.addEventListener("click", (event) => {
         </div>
       </div>
     `;
+
     scene.insertAdjacentHTML("beforeend", `
       <div class="susu-room-decor">
-
         <div class="susu-wood-shelf"></div>
 
         <div class="susu-kettle">
@@ -194,14 +194,8 @@ roomNavigation?.addEventListener("click", (event) => {
           </div>
           <div class="susu-alien-body"></div>
         </div>
-
       </div>
     `);
-
-  } else {
-    character.innerHTML = "";
-  }
-});
 
   } else if (isPudding) {
     character.innerHTML = `
@@ -222,7 +216,6 @@ roomNavigation?.addEventListener("click", (event) => {
 
     scene.insertAdjacentHTML("beforeend", `
       <div class="pudding-room-decor">
-
         <div class="pudding-window">
           <div class="pudding-window-sky"></div>
           <div class="pudding-window-view">
@@ -246,7 +239,6 @@ roomNavigation?.addEventListener("click", (event) => {
           </div>
           <div class="pudding-alien-body"></div>
         </div>
-
       </div>
     `);
 
@@ -254,7 +246,8 @@ roomNavigation?.addEventListener("click", (event) => {
     character.innerHTML = "";
   }
 });
-    
+
+
 // Each entry:
 // [number, Chinese name, English hexagram name, English message, Chinese message]
 
