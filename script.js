@@ -75,11 +75,13 @@ roomNavigation?.addEventListener("click", (event) => {
   const isMochi = tab.dataset.room === "mochi";
   const isSusu = tab.dataset.room === "susu";
   const isPudding = tab.dataset.room === "pudding";
+  const isCream = tab.dataset.room === "coke";
 
   // Remove decorations from the previous room
   scene.querySelector(".mochi-room-decor")?.remove();
   scene.querySelector(".susu-room-decor")?.remove();
   scene.querySelector(".pudding-room-decor")?.remove();
+  scene.querySelector(".cream-room-decor")?.remove();
 
   // Show Misty's decorations only in Misty's room
   scene.querySelectorAll(
@@ -93,6 +95,7 @@ roomNavigation?.addEventListener("click", (event) => {
   scene.classList.toggle("room-mochi", isMochi);
   scene.classList.toggle("room-susu", isSusu);
   scene.classList.toggle("room-pudding", isPudding);
+  scene.classList.toggle("room-cream", isCream);
 
   if (isMisty) {
     character.innerHTML = `
@@ -239,6 +242,56 @@ roomNavigation?.addEventListener("click", (event) => {
           </div>
           <div class="pudding-alien-body"></div>
         </div>
+      </div>
+    `);
+
+    } else if (isCream) {
+    character.innerHTML = `
+      <div class="cream-cat">
+        <div class="cream-tail"></div>
+        <div class="cream-body"></div>
+        <div class="cream-ear cream-ear-left"></div>
+        <div class="cream-ear cream-ear-right"></div>
+        <div class="cream-head">
+          <span class="cream-eye cream-eye-left"></span>
+          <span class="cream-eye cream-eye-right"></span>
+          <span class="cream-nose"></span>
+        </div>
+      </div>
+    `;
+
+    scene.insertAdjacentHTML("beforeend", `
+      <div class="cream-room-decor">
+
+        <div class="cream-fried-chicken-bag">
+          <div class="cream-bag-top"></div>
+          <div class="cream-drumstick">
+            <div class="drumstick-bone"></div>
+          </div>
+        </div>
+
+        <div class="cream-tv">
+          <div class="cream-tv-screen">
+            <div class="cream-aquarium">
+              <div class="aquarium-plant plant-one"></div>
+              <div class="aquarium-plant plant-two"></div>
+              <div class="aquarium-fish fish-one"></div>
+              <div class="aquarium-fish fish-two"></div>
+            </div>
+            <span class="cream-tv-title">魚樂無窮</span>
+          </div>
+          <div class="cream-tv-stand"></div>
+          <div class="cream-tv-light"></div>
+        </div>
+
+        <div class="cream-alien-toy">
+          <div class="cream-alien-head">
+            <div class="cream-alien-eye cream-alien-eye-left"></div>
+            <div class="cream-alien-eye cream-alien-eye-right"></div>
+          </div>
+          <div class="cream-alien-body"></div>
+        </div>
+
       </div>
     `);
 
