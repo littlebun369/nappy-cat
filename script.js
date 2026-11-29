@@ -97,7 +97,7 @@ roomNavigation?.addEventListener("click", (event) => {
   scene.classList.toggle("room-pudding", isPudding);
   scene.classList.toggle("room-cream", isCream);
 
-  if (isMisty) {
+if (isMisty) {
     character.innerHTML = `
       <div class="misty-cat">
         <div class="misty-tail"></div>
@@ -105,6 +105,16 @@ roomNavigation?.addEventListener("click", (event) => {
         <div class="misty-ear misty-ear-left"></div>
         <div class="misty-ear misty-ear-right"></div>
         <div class="misty-head"></div>
+      </div>
+
+      <div class="misty-alien-toy">
+        <div class="misty-alien-body"></div>
+        <div class="misty-alien-wing"></div>
+        <div class="misty-alien-head">
+          <div class="misty-alien-eye"></div>
+          <div class="misty-alien-beak"></div>
+        </div>
+        <div class="misty-alien-feet"></div>
       </div>
     `;
 
