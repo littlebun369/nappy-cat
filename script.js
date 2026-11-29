@@ -63,11 +63,9 @@ roomNavigation?.addEventListener("click", (event) => {
   const room = rooms[tab.dataset.room];
   if (!room) return;
 
-  // Update selected button
   roomTabs.forEach((item) => item.classList.remove("active"));
   tab.classList.add("active");
 
-  // Update room information
   document.querySelector(".room-label").textContent = room.number;
   document.getElementById("room-name").textContent = room.name;
   document.getElementById("room-theme").textContent = room.theme;
@@ -75,9 +73,11 @@ roomNavigation?.addEventListener("click", (event) => {
 
   const isMisty = tab.dataset.room === "misty";
   const isMochi = tab.dataset.room === "mochi";
+  const isSusu = tab.dataset.room === "susu";
 
-  // Remove old Mochi decorations
+  // Remove decorations from the previous room
   scene.querySelector(".mochi-room-decor")?.remove();
+  scene.querySelector(".susu-room-decor")?.remove();
 
   // Show Misty's decorations only in Misty's room
   scene.querySelectorAll(
@@ -86,11 +86,10 @@ roomNavigation?.addEventListener("click", (event) => {
     item.style.display = isMisty ? "" : "none";
   });
 
-  // Room background
   scene.style.background = isMisty ? "" : room.background;
 
-  // Mochi room
   scene.classList.toggle("room-mochi", isMochi);
+  scene.classList.toggle("room-susu", isSusu);
 
   if (isMisty) {
     character.innerHTML = `
@@ -102,6 +101,7 @@ roomNavigation?.addEventListener("click", (event) => {
         <div class="misty-head"></div>
       </div>
     `;
+
   } else if (isMochi) {
     character.innerHTML = `
       <div class="mochi-cat">
@@ -141,12 +141,65 @@ roomNavigation?.addEventListener("click", (event) => {
         </div>
       </div>
     `);
+
+  } else if (isSusu) {
+    character.innerHTML = `
+      <div class="susu-cat">
+        <div class="susu-tail"></div>
+        <div class="susu-body"></div>
+        <div class="susu-ear susu-ear-left"></div>
+        <div class="susu-ear susu-ear-right"></div>
+        <div class="susu-head">
+          <span class="susu-mark"></span>
+          <span class="susu-eye susu-eye-left"></span>
+          <span class="susu-eye susu-eye-right"></span>
+          <span class="susu-nose"></span>
+        </div>
+      </div>
+    `;
+
+    scene.insertAdjacentHTML("beforeend", `
+      <div class="susu-room-decor">
+
+        <div class="susu-wood-shelf"></div>
+
+        <div class="susu-kettle">
+          <div class="susu-kettle-handle"></div>
+          <div class="susu-kettle-spout"></div>
+          <div class="susu-kettle-lid"></div>
+          <div class="susu-kettle-body"></div>
+          <div class="susu-kettle-base"></div>
+          <div class="susu-steam steam-one"></div>
+          <div class="susu-steam steam-two"></div>
+          <div class="susu-steam steam-three"></div>
+        </div>
+
+        <div class="susu-tea-jar jar-one">
+          <div class="susu-jar-lid"></div>
+          <div class="susu-tea-leaves"></div>
+        </div>
+
+        <div class="susu-tea-jar jar-two">
+          <div class="susu-jar-lid"></div>
+          <div class="susu-tea-leaves"></div>
+        </div>
+
+        <div class="susu-alien-toy">
+          <div class="susu-alien-head">
+            <div class="susu-third-eye">
+              <span class="susu-fireball"></span>
+            </div>
+          </div>
+          <div class="susu-alien-body"></div>
+        </div>
+
+      </div>
+    `);
+
   } else {
-    // Other rooms will be developed separately
     character.innerHTML = "";
   }
 });
-
 
 // Each entry:
 // [number, Chinese name, English hexagram name, English message, Chinese message]
