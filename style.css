@@ -2805,3 +2805,81 @@ background: radial-gradient(
     animation: none;
   }
 }
+
+/* Meet Our Five Little Residents */
+
+.residents-section {
+  padding: 65px 10px 45px;
+  text-align: center;
+}
+
+.residents-section h2 {
+  font-size: 28px;
+  margin: 12px 0;
+}
+
+.residents-intro {
+  max-width: 570px;
+  margin: 0 auto 30px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.resident-stories {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  text-align: left;
+}
+
+.resident-story {
+  padding: 24px;
+  background: rgba(255,255,255,0.48);
+  border: 1px solid rgba(180,160,140,0.16);
+  border-radius: 20px;
+}
+
+.resident-story h3 {
+  font-size: 17px;
+  margin: 0 0 5px;
+  color: var(--ink);
+}
+
+.story-chinese {
+  color: #a58f86;
+  font-size: 12px;
+  margin: 0 0 14px;
+}
+
+.resident-story p:not(.story-chinese) {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.resident-story .story-zh {
+  padding-top: 10px;
+  border-top: 1px solid rgba(180,160,140,0.2);
+}
+
+.residents-ending {
+  margin: 28px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+  .residents-section {
+    padding: 45px 0 30px;
+  }
+
+  .resident-stories {
+    grid-template-columns: 1fr;
+  }
+
+  .resident-story {
+    padding: 20px;
+  }
+}
