@@ -2626,3 +2626,64 @@ background: radial-gradient(
   background: #A98761;
   border-radius: 50%;
 }
+
+/* Mochi's Grey Alien Toy - static decoration */
+
+.mochi-alien-toy {
+  position: absolute;
+  left: -38px;
+  bottom: 2px;
+  width: 42px;
+  height: 65px;
+  z-index: 4;
+  pointer-events: none;
+}
+
+.mochi-alien-body {
+  position: absolute;
+  left: 10px;
+  bottom: 7px;
+  width: 23px;
+  height: 29px;
+  background: linear-gradient(135deg, #BFC2C3, #858C91);
+  border-radius: 45% 45% 38% 38%;
+}
+
+.mochi-alien-head {
+  position: absolute;
+  left: 3px;
+  top: 3px;
+  width: 36px;
+  height: 35px;
+  background: linear-gradient(135deg, #D9DDDE, #A5AAAD);
+  border-radius: 48% 48% 45% 45%;
+}
+
+.mochi-alien-eye {
+  position: absolute;
+  top: 11px;
+  width: 10px;
+  height: 16px;
+  background: #17191D;
+  border-radius: 50%;
+}
+
+.mochi-alien-eye-left {
+  left: 5px;
+  transform: rotate(-12deg);
+}
+
+.mochi-alien-eye-right {
+  right: 5px;
+  transform: rotate(12deg);
+}
+
+.mochi-alien-feet {
+  position: absolute;
+  left: 9px;
+  bottom: 2px;
+  width: 25px;
+  height: 7px;
+  background: #858C91;
+  border-radius: 50%;
+}
