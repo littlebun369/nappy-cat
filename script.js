@@ -118,7 +118,7 @@ if (isMisty) {
       </div>
     `;
 
-  } else if (isMochi) {
+} else if (isMochi) {
     character.innerHTML = `
       <div class="mochi-cat">
         <div class="mochi-tail"></div>
@@ -131,7 +131,17 @@ if (isMisty) {
           <span class="mochi-nose"></span>
         </div>
       </div>
+
+      <div class="mochi-alien-toy">
+        <div class="mochi-alien-body"></div>
+        <div class="mochi-alien-head">
+          <span class="mochi-alien-eye mochi-alien-eye-left"></span>
+          <span class="mochi-alien-eye mochi-alien-eye-right"></span>
+        </div>
+        <div class="mochi-alien-feet"></div>
+      </div>
     `;
+
 
     scene.insertAdjacentHTML("beforeend", `
       <div class="mochi-room-decor">
