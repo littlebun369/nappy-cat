@@ -774,4 +774,25 @@ roomNavigation?.addEventListener("click", () => {
     playRoomSound(activeRoom.dataset.room);
   }
 });
-   
+ 
+/* Nappy Space - Storybook Navigation */
+
+const storyBookmarks = document.querySelectorAll(".story-bookmark");
+const residentStories = document.querySelectorAll(".resident-story[data-story-page]");
+
+storyBookmarks.forEach((bookmark) => {
+  bookmark.addEventListener("click", () => {
+    const selectedStory = bookmark.dataset.story;
+
+    storyBookmarks.forEach((item) => {
+      item.classList.toggle("active", item === bookmark);
+    });
+
+    residentStories.forEach((story) => {
+      const isSelected = story.dataset.storyPage === selectedStory;
+      story.hidden = !isSelected;
+      story.classList.toggle("active", isSelected);
+    });
+  });
+});
+  
