@@ -2717,3 +2717,34 @@ background: radial-gradient(
 .pudding-nose {
   background: #D99B9B;
 }
+
+/* Mochi - soft lavender blue decorations */
+
+.wind-chime-string {
+  border-left-color: #9298B5;
+}
+
+.wind-chime-bell {
+  background: #B8BBD5;
+  border-color: #9298B5;
+}
+
+.wind-chime-paper {
+  background: #D3D2E6;
+  border-color: #A9AAC8;
+}
+
+/* Mochi's cat mug */
+.mochi-cat-mug {
+  background: #C5C4DE;
+  border-color: #A2A1C2;
+}
+
+.mug-ear {
+  background: #C5C4DE;
+  border-color: #A2A1C2;
+}
+
+.mug-handle {
+  border-color: #A2A1C2;
+}
