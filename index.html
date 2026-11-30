@@ -87,98 +87,129 @@
       </div>
     </section>
 
+
     <!-- Meet Our Five Little Residents -->
     <section class="residents-section">
       <p class="eyebrow">A LITTLE STORYBOOK</p>
       <h2>Meet Our Five Little Residents</h2>
       <p class="residents-intro">
         Every little room has its own story.
-        And every resident has their own way of enjoying a quiet moment.
+        Choose a little bookmark and meet each resident.
       </p>
 
-      <div class="resident-stories">
+      <div class="storybook">
 
-        <article class="resident-story">
-          <h3>Misty — A Moment of Quiet</h3>
-          <p class="story-chinese">靜靜的時光</p>
-          <p>
-            Misty enjoys the quiet side of life. Sitting peacefully,
-            facing the wall, Misty watches the gentle incense smoke
-            drift through the air. There is no hurry, nowhere else
-            to be. Sometimes, a little quiet is enough.
-          </p>
-          <p class="story-zh" lang="zh-Hant">
-            Misty 喜歡安靜的生活。每天靜靜坐著，面向牆壁，
-            看著香煙慢慢飄散。不用趕時間，也不用想著去哪裡。
-            有時候，安靜地待一會，已經足夠。
-          </p>
-        </article>
+        <nav class="story-bookmarks" aria-label="Choose a resident's story">
+          <button class="story-bookmark active" data-story="misty" type="button">
+            <span class="story-avatar avatar-misty"></span>
+            <span>Misty</span>
+          </button>
 
-        <article class="resident-story">
-          <h3>Mochi — Little Things, Warm Feelings</h3>
-          <p class="story-chinese">簡單的小幸福</p>
-          <p>
-            Mochi loves little things: a warm cup of milk,
-            a favourite cat mug, and the gentle sound of a wind chime.
-            Nothing special needs to happen. Mochi finds happiness
-            in the little moments that make a day feel softer.
-          </p>
-          <p class="story-zh" lang="zh-Hant">
-            Mochi 喜歡生活中的小事情：一盒牛奶、一隻喜歡的貓咪杯，
-            還有風鈴輕輕響起的聲音。不一定要發生甚麼特別的事，
-            平凡的小時光，也可以很溫暖。
-          </p>
-        </article>
+          <button class="story-bookmark" data-story="mochi" type="button">
+            <span class="story-avatar avatar-mochi"></span>
+            <span>Mochi</span>
+          </button>
 
-        <article class="resident-story">
-          <h3>Susu — A New Beginning</h3>
-          <p class="story-chinese">新一天的開始</p>
-          <p>
-            Susu enjoys the quiet moments before a new day begins.
-            Watching the kettle gently steam, surrounded by the scent
-            of tea leaves, Susu is always curious about what the day
-            might bring. Every beginning can be a small one.
-          </p>
-          <p class="story-zh" lang="zh-Hant">
-            Susu 喜歡新一天開始前的寧靜。看著水壺慢慢冒出蒸氣，
-            身邊有淡淡的茶香，總是對新一天充滿好奇。
-            每一個新的開始，都可以由一件小事開始。
-          </p>
-        </article>
+          <button class="story-bookmark" data-story="susu" type="button">
+            <span class="story-avatar avatar-susu"></span>
+            <span>Susu</span>
+          </button>
 
-        <article class="resident-story">
-          <h3>Pudding — The Art of Rest</h3>
-          <p class="story-chinese">好好休息的理由</p>
-          <p>
-            Pudding knows that not every moment needs to be productive.
-            Sometimes, the best thing to do is curl up, breathe slowly
-            and take a little nap. The world can wait.
-            Rest is part of the journey too.
-          </p>
-          <p class="story-zh" lang="zh-Hant">
-            Pudding 知道，並不是每一刻都需要做些甚麼。
-            有時候，最好的事情就是蜷起身子，慢慢呼吸，好好睡一覺。
-            世界可以等一等，休息也是生活的一部分。
-          </p>
-        </article>
+          <button class="story-bookmark" data-story="pudding" type="button">
+            <span class="story-avatar avatar-pudding"></span>
+            <span>Pudding</span>
+          </button>
 
-        <article class="resident-story">
-          <h3>Cream — Little Things Worth Keeping</h3>
-          <p class="story-chinese">值得珍惜的小事</p>
-          <p>
-            Cream enjoys watching the little world go by,
-            especially the fish swimming on television.
-            Always keeping an eye on a favourite little takeaway bag,
-            Cream quietly looks after the things that matter.
-            Some treasures are simple, but mean a lot.
-          </p>
-          <p class="story-zh" lang="zh-Hant">
-            Cream 喜歡靜靜觀察身邊的小世界，尤其愛看電視裡
-            游來游去的小魚。也會細心守護自己珍惜的小外賣袋。
-            有些寶物看起來很平凡，卻有著自己的重要意義。
-          </p>
-        </article>
+          <button class="story-bookmark" data-story="cream" type="button">
+            <span class="story-avatar avatar-cream"></span>
+            <span>Cream</span>
+          </button>
+        </nav>
 
+        <div class="storybook-pages">
+
+          <article class="resident-story active" data-story-page="misty">
+            <h3>Misty — A Moment of Quiet</h3>
+            <p class="story-chinese">靜靜的時光</p>
+            <p>
+              Misty enjoys the quiet side of life. Sitting peacefully,
+              facing the wall, Misty watches the gentle incense smoke
+              drift through the air. There is no hurry, nowhere else
+              to be. Sometimes, a little quiet is enough.
+            </p>
+            <p class="story-zh" lang="zh-Hant">
+              Misty 喜歡安靜的生活。每天靜靜坐著，面向牆壁，
+              看著香煙慢慢飄散。不用趕時間，也不用想著去哪裡。
+              有時候，安靜地待一會，已經足夠。
+            </p>
+          </article>
+
+          <article class="resident-story" data-story-page="mochi" hidden>
+            <h3>Mochi — Little Things, Warm Feelings</h3>
+            <p class="story-chinese">簡單的小幸福</p>
+            <p>
+              Mochi loves little things: a warm cup of milk,
+              a favourite cat mug, and the gentle sound of a wind chime.
+              Nothing special needs to happen. Mochi finds happiness
+              in the little moments that make a day feel softer.
+            </p>
+            <p class="story-zh" lang="zh-Hant">
+              Mochi 喜歡生活中的小事情：一盒牛奶、一隻喜歡的貓咪杯，
+              還有風鈴輕輕響起的聲音。不一定要發生甚麼特別的事，
+              平凡的小時光，也可以很溫暖。
+            </p>
+          </article>
+
+          <article class="resident-story" data-story-page="susu" hidden>
+            <h3>Susu — A New Beginning</h3>
+            <p class="story-chinese">新一天的開始</p>
+            <p>
+              Susu enjoys the quiet moments before a new day begins.
+              Watching the kettle gently steam, surrounded by the scent
+              of tea leaves, Susu is always curious about what the day
+              might bring. Every beginning can be a small one.
+            </p>
+            <p class="story-zh" lang="zh-Hant">
+              Susu 喜歡新一天開始前的寧靜。看著水壺慢慢冒出蒸氣，
+              身邊有淡淡的茶香，總是對新一天充滿好奇。
+              每一個新的開始，都可以由一件小事開始。
+            </p>
+          </article>
+
+          <article class="resident-story" data-story-page="pudding" hidden>
+            <h3>Pudding — The Art of Rest</h3>
+            <p class="story-chinese">好好休息的理由</p>
+            <p>
+              Pudding knows that not every moment needs to be productive.
+              Sometimes, the best thing to do is curl up, breathe slowly
+              and take a little nap. The world can wait.
+              Rest is part of the journey too.
+            </p>
+            <p class="story-zh" lang="zh-Hant">
+              Pudding 知道，並不是每一刻都需要做些甚麼。
+              有時候，最好的事情就是蜷起身子，慢慢呼吸，好好睡一覺。
+              世界可以等一等，休息也是生活的一部分。
+            </p>
+          </article>
+
+          <article class="resident-story" data-story-page="cream" hidden>
+            <h3>Cream — Little Things Worth Keeping</h3>
+            <p class="story-chinese">值得珍惜的小事</p>
+            <p>
+              Cream enjoys watching the little world go by,
+              especially the fish swimming on television.
+              Always keeping an eye on a favourite little takeaway bag,
+              Cream quietly looks after the things that matter.
+              Some treasures are simple, but mean a lot.
+            </p>
+            <p class="story-zh" lang="zh-Hant">
+              Cream 喜歡靜靜觀察身邊的小世界，尤其愛看電視裡
+              游來游去的小魚。也會細心守護自己珍惜的小外賣袋。
+              有些寶物看起來很平凡，卻有著自己的重要意義。
+            </p>
+          </article>
+
+        </div>
       </div>
 
       <p class="residents-ending">
@@ -188,6 +219,7 @@
         五位小居民，五種不同的生活方式。
       </p>
     </section>
+
 
     <section class="garapon-section">
       <p class="eyebrow">A MOMENT OF REFLECTION</p>
