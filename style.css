@@ -2733,4 +2733,20 @@ background: radial-gradient(
   background: #D3D2E6;
   border-color: #A9AAC8;
 }
+/* Nappy Space Sound Button */
 
+.sound-control {
+  display: flex;
+  justify-content: center;
+  margin: 12px auto 18px;
+}
+
+#sound-toggle {
+  padding: 8px 20px;
+  border: 1px solid #D8CBBE;
+  border-radius: 20px;
+  background: #F4EEE5;
+  color: #76695F;
+  font-size: 13px;
+  cursor: pointer;
+}
