@@ -704,4 +704,74 @@ if (garaponHandle) {
 
   });
 }
+
+/* Nappy Space - Room Sounds */
+
+const soundToggle = document.getElementById("sound-toggle");
+
+const roomSoundFiles = {
+  misty: "sfxmint-instrument-singing-bowl-37.wav",
+  mochi: "wind-chimes-hanging-chimes-dreamcatcher-2-sfxjar.mp3",
+  susu: "sfxmint-underwater-ambience-01.mp3",
+  pudding: "sfxmint-cat-purr-07.mp3",
+  coke: "sfxmint-underwater-ambience-01.mp3"
+};
+
+let soundEnabled = false;
+let roomAudio = null;
+let activeSoundFile = "";
+
+function playRoomSound(roomKey) {
+  if (!soundEnabled) return;
+
+  const soundFile = roomSoundFiles[roomKey];
+  if (!soundFile) return;
+
+  if (activeSoundFile === soundFile && roomAudio) {
+    roomAudio.play().catch(() => {});
+    return;
+  }
+
+  if (roomAudio) {
+    roomAudio.pause();
+  }
+
+  roomAudio = new Audio(soundFile);
+  roomAudio.volume = 0.25;
+  roomAudio.loop = true;
+  activeSoundFile = soundFile;
+
+  roomAudio.play().catch(() => {
+    soundEnabled = false;
+    soundToggle.textContent = "Sound Off";
+    soundToggle.classList.remove("is-on");
+    soundToggle.setAttribute("aria-pressed", "false");
+  });
+}
+
+if (soundToggle) {
+  soundToggle.addEventListener("click", () => {
+    soundEnabled = !soundEnabled;
+
+    soundToggle.textContent = soundEnabled ? "Sound On" : "Sound Off";
+    soundToggle.classList.toggle("is-on", soundEnabled);
+    soundToggle.setAttribute("aria-pressed", String(soundEnabled));
+
+    if (soundEnabled) {
+      const activeRoom = document.querySelector(".room-tab.active");
+      playRoomSound(activeRoom?.dataset.room || "misty");
+    } else if (roomAudio) {
+      roomAudio.pause();
+    }
+  });
+}
+
+/* Change sound when switching rooms */
+roomNavigation?.addEventListener("click", () => {
+  const activeRoom = document.querySelector(".room-tab.active");
+
+  if (activeRoom && soundEnabled) {
+    playRoomSound(activeRoom.dataset.room);
+  }
+});
    
