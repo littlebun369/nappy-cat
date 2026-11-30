@@ -2883,3 +2883,181 @@ background: radial-gradient(
     padding: 20px;
   }
 }
+
+/* Nappy Space - Little Storybook */
+
+.storybook {
+  max-width: 760px;
+  margin: 28px auto;
+  padding: 22px;
+  background: #F1E8D9;
+  border: 1px solid rgba(160, 135, 110, 0.2);
+  border-radius: 22px;
+  box-shadow: 0 5px 18px rgba(100, 80, 60, 0.06);
+}
+
+.story-bookmarks {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.story-bookmark {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  min-width: 72px;
+  padding: 10px 8px;
+  border: 1px solid transparent;
+  border-radius: 14px;
+  background: transparent;
+  color: #806E5F;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.story-bookmark:hover {
+  background: rgba(255,255,255,0.5);
+}
+
+.story-bookmark.active {
+  background: #FBF7F0;
+  border-color: #D8C8B5;
+  color: #665447;
+  transform: translateY(-2px);
+  font-weight: 600;
+}
+
+/* Small soft-toy cat heads */
+
+.story-avatar {
+  position: relative;
+  display: block;
+  width: 34px;
+  height: 30px;
+  border-radius: 46% 46% 45% 45%;
+  border: 1px solid rgba(100,80,60,0.18);
+  background: #B9B7B0;
+  background-image:
+    radial-gradient(circle at 35% 57%, #514D49 1.8px, transparent 2px),
+    radial-gradient(circle at 65% 57%, #514D49 1.8px, transparent 2px);
+}
+
+.story-avatar::before,
+.story-avatar::after {
+  content: "";
+  position: absolute;
+  top: -5px;
+  width: 12px;
+  height: 13px;
+  background: inherit;
+  border: 1px solid rgba(100,80,60,0.18);
+  border-radius: 4px 9px 2px 2px;
+  z-index: -1;
+}
+
+.story-avatar::before {
+  left: 1px;
+  transform: rotate(-20deg);
+}
+
+.story-avatar::after {
+  right: 1px;
+  transform: rotate(20deg);
+}
+
+/* Individual resident colours */
+
+.avatar-misty {
+  background-color: #B9B7B0;
+}
+
+.avatar-mochi {
+  background-color: #D8C4A5;
+  background-image:
+    radial-gradient(circle at 35% 57%, #292725 2px, transparent 2.5px),
+    radial-gradient(circle at 65% 57%, #292725 2px, transparent 2.5px);
+}
+
+.avatar-susu {
+  background-color: #F1F0E9;
+  background-image:
+    radial-gradient(circle at 35% 57%, #555 1.8px, transparent 2px),
+    radial-gradient(circle at 65% 57%, #555 1.8px, transparent 2px);
+}
+
+.avatar-susu::before {
+  background: #171717;
+  width: 7px;
+  height: 5px;
+  top: -2px;
+  left: 13px;
+  border: none;
+  border-radius: 50%;
+}
+
+.avatar-susu::after {
+  display: none;
+}
+
+.avatar-pudding {
+  background-color: #55545A;
+  background-image:
+    radial-gradient(circle at 35% 57%, #F2EDE5 1.8px, transparent 2px),
+    radial-gradient(circle at 65% 57%, #F2EDE5 1.8px, transparent 2px);
+}
+
+.avatar-cream {
+  background-color: #C69A78;
+}
+
+/* Storybook pages */
+
+.storybook-pages {
+  background: #FBF7F0;
+  border: 1px solid rgba(180,160,140,0.2);
+  border-radius: 16px;
+  padding: 26px;
+  min-height: 220px;
+  text-align: left;
+}
+
+.storybook-pages .resident-story {
+  margin: 0;
+}
+
+.storybook-pages .resident-story[hidden] {
+  display: none !important;
+}
+
+.storybook-pages .resident-story h3 {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.storybook-pages .story-chinese {
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .storybook {
+    padding: 14px;
+  }
+
+  .story-bookmarks {
+    gap: 4px;
+  }
+
+  .story-bookmark {
+    min-width: 58px;
+    padding: 8px 5px;
+  }
+
+  .storybook-pages {
+    padding: 20px;
+  }
+}
