@@ -2762,3 +2762,46 @@ background: radial-gradient(
   border-color: #A2A1C2;
   color: #514F70;
 }
+
+/* Misty - gentle incense smoke */
+
+.incense-smoke {
+  transform-origin: bottom center;
+  animation: mistySmoke 5s ease-in-out infinite;
+}
+
+@keyframes mistySmoke {
+  0%, 100% {
+    transform: translate(0, 0) scaleY(1);
+    opacity: 0.45;
+  }
+  50% {
+    transform: translate(4px, -7px) scaleY(1.15);
+    opacity: 0.75;
+  }
+}
+
+/* Mochi - very gentle wind chime movement */
+
+.mochi-wind-chime {
+  transform-origin: top center;
+  animation: mochiChime 7s ease-in-out infinite;
+}
+
+@keyframes mochiChime {
+  0%, 100% {
+    transform: rotate(-2deg);
+  }
+  50% {
+    transform: rotate(2deg);
+  }
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+  .incense-smoke,
+  .mochi-wind-chime {
+    animation: none;
+  }
+}
