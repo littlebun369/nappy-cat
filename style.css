@@ -3061,3 +3061,26 @@ background: radial-gradient(
     padding: 20px;
   }
 }
+
+/* Storybook - Simple round resident tokens */
+
+.story-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid rgba(100,80,60,0.18);
+  background-image:
+    radial-gradient(circle at 35% 50%, #514D49 1.8px, transparent 2px),
+    radial-gradient(circle at 65% 50%, #514D49 1.8px, transparent 2px);
+}
+
+.story-avatar::before,
+.story-avatar::after {
+  display: none;
+}
+
+.avatar-susu {
+  background-image:
+    radial-gradient(circle at 35% 50%, #555 1.8px, transparent 2px),
+    radial-gradient(circle at 65% 50%, #555 1.8px, transparent 2px);
+}
