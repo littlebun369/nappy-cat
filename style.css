@@ -2687,3 +2687,33 @@ background: radial-gradient(
   background: #858C91;
   border-radius: 50%;
 }
+
+/* Pudding - Dark Charcoal Cat */
+
+.pudding-body {
+  background: #303036;
+}
+
+.pudding-tail {
+  background: #303036;
+}
+
+.pudding-head {
+  background: #38383F;
+}
+
+.pudding-ear {
+  background: #303036;
+}
+
+/* Make sleepy eyes visible on dark fur */
+
+.pudding-eye {
+  border-bottom-color: #E5DCD2;
+}
+
+/* Keep the soft pink nose */
+
+.pudding-nose {
+  background: #D99B9B;
+}
