@@ -2750,3 +2750,15 @@ background: radial-gradient(
   font-size: 13px;
   cursor: pointer;
 }
+
+/* Sound button - active state */
+
+#sound-toggle {
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+#sound-toggle.is-on {
+  background: #C5C4DE;
+  border-color: #A2A1C2;
+  color: #514F70;
+}
