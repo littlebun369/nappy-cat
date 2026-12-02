@@ -796,3 +796,27 @@ storyBookmarks.forEach((bookmark) => {
   });
 });
   
+document.querySelectorAll("[data-curious-story]").forEach((button) => {
+  button.addEventListener("click", () => {
+    const storyId = button.dataset.curiousStory;
+    const selectedStory = document.getElementById(
+      `curious-story-${storyId}`
+    );
+
+    const isOpen = !selectedStory.hidden;
+
+    document.querySelectorAll(".curious-story").forEach((story) => {
+      story.hidden = true;
+    });
+
+    document.querySelectorAll("[data-curious-story]").forEach((item) => {
+      item.setAttribute("aria-expanded", "false");
+    });
+
+    if (!isOpen) {
+      selectedStory.hidden = false;
+      button.setAttribute("aria-expanded", "true");
+    }
+  });
+});
+
