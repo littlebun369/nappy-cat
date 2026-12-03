@@ -820,3 +820,47 @@ document.querySelectorAll("[data-curious-story]").forEach((button) => {
   });
 });
 
+
+/* Nappy Space - Gentle Glass Marble Sound */
+
+function playMarbleDropSound(delay = 0.85) {
+  const AudioContextClass =
+    window.AudioContext || window.webkitAudioContext;
+
+  if (!AudioContextClass) return;
+
+  const audioContext = new AudioContextClass();
+  const startAt = audioContext.currentTime + delay;
+
+  const notes = [1760, 1320];
+
+  notes.forEach((frequency, index) => {
+    const oscillator = audioContext.createOscillator();
+    const volume = audioContext.createGain();
+
+    oscillator.type = "sine";
+    oscillator.frequency.value = frequency;
+
+    const noteStart = startAt + index * 0.035;
+
+    volume.gain.setValueAtTime(0.0001, noteStart);
+    volume.gain.exponentialRampToValueAtTime(
+      0.045, noteStart + 0.015
+    );
+    volume.gain.exponentialRampToValueAtTime(
+      0.0001, noteStart + 0.3
+    );
+
+    oscillator.connect(volume);
+    volume.connect(audioContext.destination);
+
+    oscillator.start(noteStart);
+    oscillator.stop(noteStart + 0.32);
+
+    if (index === notes.length - 1) {
+      oscillator.onended = () => audioContext.close();
+    }
+  });
+
+  audioContext.resume();
+}
