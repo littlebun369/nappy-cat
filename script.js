@@ -671,7 +671,7 @@ if (garaponHandle) {
     // Start the machine
     garaponHandle.classList.add("is-turning");
     garaponMachine?.classList.add("is-mixing");
-
+playMarbleDropSound(0.85);
     // Wait for the handle rotation
     setTimeout(() => {
 
