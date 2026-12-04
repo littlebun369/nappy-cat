@@ -864,3 +864,46 @@ function playMarbleDropSound(delay = 0.85) {
 
   audioContext.resume();
 }
+/* Nappy Space - Walking Paws */
+
+(function () {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  const PAW =
+    '<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">' +
+    '<ellipse cx="12" cy="16.5" rx="5" ry="4"/>' +
+    '<circle cx="5.5" cy="10" r="2.2"/><circle cx="9.5" cy="6" r="2.2"/>' +
+    '<circle cx="14.5" cy="6" r="2.2"/><circle cx="18.5" cy="10" r="2.2"/></svg>';
+
+  function walk() {
+    if (document.hidden) return;
+
+    const w = innerWidth;
+    const h = innerHeight;
+    const dir = Math.random() < 0.5 ? 1 : -1;
+    const x0 = dir === 1 ? -20 : w + 20;
+    const x1 = dir === 1 ? w + 20 : -20;
+    const y0 = h * (0.2 + Math.random() * 0.6);
+    const y1 = y0 + (Math.random() * 200 - 100);
+    const ang = Math.atan2(y1 - y0, x1 - x0);
+    const n = Math.max(8, Math.round(w / 70));
+
+    for (let i = 0; i < n; i++) {
+      setTimeout(() => {
+        const t = n > 1 ? i / (n - 1) : 0;
+        const side = (i % 2 ? 1 : -1) * 10;
+        const el = document.createElement("span");
+        el.className = "paw-step";
+        el.innerHTML = PAW;
+        el.style.left = x0 + (x1 - x0) * t - Math.sin(ang) * side + "px";
+        el.style.top = y0 + (y1 - y0) * t + Math.cos(ang) * side + "px";
+        el.style.setProperty("--rot", (ang * 180) / Math.PI + 90 + "deg");
+        document.body.appendChild(el);
+        setTimeout(() => el.remove(), 3200);
+      }, i * 350);
+    }
+  }
+
+  setTimeout(walk, 3000);
+  setInterval(walk, 20000);
+})();
