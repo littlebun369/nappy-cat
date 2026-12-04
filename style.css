@@ -21,8 +21,14 @@ body {
   font-family: 'Nunito', sans-serif;
   color: var(--ink);
   background:
+    radial-gradient(ellipse at 10% 18%, #dfe3d3 0 22px, transparent 23px),
+    radial-gradient(ellipse at 15% 17%, #dfe3d3 0 16px, transparent 17px),
+    radial-gradient(ellipse at 88% 35%, #eedbd4 0 20px, transparent 21px),
+    radial-gradient(ellipse at 92% 34%, #eedbd4 0 14px, transparent 15px),
     radial-gradient(ellipse at 80% 10%, #f5e8d5 0%, transparent 35%),
     linear-gradient(135deg, #f4efe6, #e9e3d8);
+  background-size: 260px 230px, 260px 230px, 320px 280px, 320px 280px, auto, auto;
+  background-repeat: repeat;
   min-height: 100vh;
 }
 
