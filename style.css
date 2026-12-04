@@ -3182,3 +3182,19 @@ document.querySelectorAll("[data-curious-story]").forEach((button) => {
   background: #e8dfd1;
   color: #786b5e;
 }
+/* Walking Paws */
+.paw-step {
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+  color: #b89a7a;
+  opacity: 0;
+  transform: translate(-50%, -50%) rotate(var(--rot));
+  animation: paw-fade 3s ease-out forwards;
+}
+
+@keyframes paw-fade {
+  0%   { opacity: 0; }
+  15%  { opacity: 0.55; }
+  100% { opacity: 0; }
+}
