@@ -3198,3 +3198,131 @@ document.querySelectorAll("[data-curious-story]").forEach((button) => {
   15%  { opacity: 0.55; }
   100% { opacity: 0; }
 }
+
+/* Meow Paw — Little Reading Corner */
+
+.reading-corner {
+  position: relative;
+  min-height: 210px;
+  max-width: 360px;
+  margin: 24px auto;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 25px;
+  background: #f1eadf;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+/* Warm reading lamp */
+
+.reading-lamp {
+  position: absolute;
+  top: 20px;
+  right: 48px;
+  width: 65px;
+  height: 105px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.lamp-shade {
+  width: 55px;
+  height: 38px;
+  background: #d6b982;
+  border-radius: 28px 28px 8px 8px;
+  box-shadow: 0 0 28px rgba(231, 190, 112, 0.45);
+}
+
+.lamp-stand {
+  width: 5px;
+  height: 53px;
+  background: #a98b65;
+}
+
+.lamp-base {
+  width: 38px;
+  height: 7px;
+  background: #a98b65;
+  border-radius: 50%;
+}
+
+/* Coffee table */
+
+.coffee-table {
+  position: relative;
+  width: 230px;
+  height: 65px;
+  background: #b99b7c;
+  border-radius: 12px 12px 5px 5px;
+  box-shadow: 0 7px 0 #92775d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+}
+
+/* Tea cup */
+
+.tea-cup {
+  position: relative;
+  width: 42px;
+  height: 30px;
+  background: #fffdf8;
+  border: 2px solid #c9b79f;
+  border-radius: 5px 5px 15px 15px;
+}
+
+.tea-cup span {
+  position: absolute;
+  right: -13px;
+  top: 5px;
+  width: 14px;
+  height: 15px;
+  border: 3px solid #c9b79f;
+  border-left: none;
+  border-radius: 0 10px 10px 0;
+}
+
+/* Clickable book */
+
+.reading-book {
+  display: block;
+  width: 62px;
+  height: 46px;
+  text-decoration: none;
+  transform: rotate(-5deg);
+  transition: transform 0.2s ease;
+}
+
+.reading-book:hover {
+  transform: rotate(0deg) translateY(-4px);
+}
+
+.book-cover {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background: #a8b8a5;
+  border: 2px solid #849582;
+  border-radius: 3px 7px 7px 3px;
+  box-shadow: 3px 3px 0 #8b9b87;
+  color: #fffdf8;
+}
+
+.book-title {
+  font-family: Georgia, serif;
+  font-size: 10px;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.book-flower {
+  font-size: 12px;
+  margin-top: 2px;
+}
