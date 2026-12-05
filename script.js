@@ -107,14 +107,19 @@ if (isMisty) {
         <div class="misty-head"></div>
       </div>
 
-      <div class="misty-alien-toy">
-        <div class="misty-alien-body"></div>
-        <div class="misty-alien-wing"></div>
-        <div class="misty-alien-head">
-          <div class="misty-alien-eye"></div>
-          <div class="misty-alien-beak"></div>
+      <      <div class="toy-horus">
+        <div class="toy-horus-ankh"></div>
+        <div class="toy-horus-nemes toy-horus-nemes-l"></div>
+        <div class="toy-horus-nemes toy-horus-nemes-r"></div>
+        <div class="toy-horus-head">
+          <span class="toy-horus-eye toy-horus-eye-l"></span>
+          <span class="toy-horus-eye toy-horus-eye-r"></span>
+          <span class="toy-horus-beak"></span>
         </div>
-        <div class="misty-alien-feet"></div>
+        <div class="toy-horus-cap"></div>
+        <div class="toy-horus-collar"></div>
+        <div class="toy-horus-body"></div>
+        <div class="toy-horus-feet"></div>
       </div>
     `;
 
@@ -132,13 +137,17 @@ if (isMisty) {
         </div>
       </div>
 
-      <div class="mochi-alien-toy">
-        <div class="mochi-alien-body"></div>
-        <div class="mochi-alien-head">
-          <span class="mochi-alien-eye mochi-alien-eye-left"></span>
-          <span class="mochi-alien-eye mochi-alien-eye-right"></span>
+            <div class="toy-mochi">
+        <div class="toy-mochi-heart"></div>
+        <div class="toy-mochi-stem"></div>
+        <div class="toy-mochi-head">
+          <span class="toy-mochi-eye toy-mochi-eye-l"></span>
+          <span class="toy-mochi-eye toy-mochi-eye-r"></span>
+          <span class="toy-mochi-cheek toy-mochi-cheek-l"></span>
+          <span class="toy-mochi-cheek toy-mochi-cheek-r"></span>
         </div>
-        <div class="mochi-alien-feet"></div>
+        <div class="toy-mochi-body"></div>
+        <div class="toy-mochi-feet"></div>
       </div>
     `;
 
@@ -209,15 +218,19 @@ if (isMisty) {
           <div class="susu-tea-leaves"></div>
         </div>
 
-        <div class="susu-alien-toy">
-          <div class="susu-alien-head">
-            <div class="susu-third-eye">
-              <span class="susu-fireball"></span>
-            </div>
+                <div class="toy-sprout">
+          <div class="toy-sprout-leaf toy-sprout-leaf-l"></div>
+          <div class="toy-sprout-leaf toy-sprout-leaf-r"></div>
+          <div class="toy-sprout-stem"></div>
+          <div class="toy-sprout-head">
+            <span class="toy-sprout-eye toy-sprout-eye-l"></span>
+            <span class="toy-sprout-eye toy-sprout-eye-r"></span>
+            <span class="toy-sprout-cheek toy-sprout-cheek-l"></span>
+            <span class="toy-sprout-cheek toy-sprout-cheek-r"></span>
           </div>
-          <div class="susu-alien-body"></div>
+          <div class="toy-sprout-body"></div>
+          <div class="toy-sprout-feet"></div>
         </div>
-      </div>
     `);
 
   } else if (isPudding) {
@@ -256,13 +269,16 @@ if (isMisty) {
           <div class="pudding-humidifier-light"></div>
         </div>
 
-        <div class="pudding-alien-toy">
-          <div class="pudding-alien-head">
-            <div class="pudding-alien-eye"></div>
+                <div class="toy-cyclops">
+          <div class="toy-cyclops-antenna"></div>
+          <div class="toy-cyclops-head">
+            <div class="toy-cyclops-eye"><span class="toy-cyclops-pupil"></span></div>
           </div>
-          <div class="pudding-alien-body"></div>
+          <div class="toy-cyclops-arm toy-cyclops-arm-l"></div>
+          <div class="toy-cyclops-arm toy-cyclops-arm-r"></div>
+          <div class="toy-cyclops-body"></div>
+          <div class="toy-cyclops-feet"></div>
         </div>
-      </div>
     `);
 
     } else if (isCream) {
@@ -304,15 +320,20 @@ if (isMisty) {
           <div class="cream-tv-light"></div>
         </div>
 
-        <div class="cream-alien-toy">
-          <div class="cream-alien-head">
-            <div class="cream-alien-eye cream-alien-eye-left"></div>
-            <div class="cream-alien-eye cream-alien-eye-right"></div>
+                <div class="toy-dish">
+          <div class="toy-dish-bowl">
+            <span class="toy-dish-horn"></span>
+            <span class="toy-dish-dot"></span>
           </div>
-          <div class="cream-alien-body"></div>
+          <div class="toy-dish-head">
+            <div class="toy-dish-visor">
+              <span class="toy-dish-eye"></span>
+              <span class="toy-dish-eye"></span>
+            </div>
+          </div>
+          <div class="toy-dish-body"><span class="toy-dish-led"></span></div>
+          <div class="toy-dish-feet"></div>
         </div>
-
-      </div>
     `);
 
   } else {
