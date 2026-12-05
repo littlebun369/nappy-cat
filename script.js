@@ -48,7 +48,6 @@ const rooms = {
   }
 };
 
-
 /* Room switching */
 
 const roomNavigation = document.querySelector(".room-navigation");
@@ -97,7 +96,7 @@ roomNavigation?.addEventListener("click", (event) => {
   scene.classList.toggle("room-pudding", isPudding);
   scene.classList.toggle("room-cream", isCream);
 
-if (isMisty) {
+  if (isMisty) {
     character.innerHTML = `
       <div class="misty-cat">
         <div class="misty-tail"></div>
@@ -107,7 +106,7 @@ if (isMisty) {
         <div class="misty-head"></div>
       </div>
 
-      <      <div class="toy-horus">
+      <div class="toy-horus">
         <div class="toy-horus-ankh"></div>
         <div class="toy-horus-nemes toy-horus-nemes-l"></div>
         <div class="toy-horus-nemes toy-horus-nemes-r"></div>
@@ -123,7 +122,7 @@ if (isMisty) {
       </div>
     `;
 
-} else if (isMochi) {
+  } else if (isMochi) {
     character.innerHTML = `
       <div class="mochi-cat">
         <div class="mochi-tail"></div>
@@ -137,7 +136,7 @@ if (isMisty) {
         </div>
       </div>
 
-            <div class="toy-mochi">
+      <div class="toy-mochi">
         <div class="toy-mochi-heart"></div>
         <div class="toy-mochi-stem"></div>
         <div class="toy-mochi-head">
@@ -150,7 +149,6 @@ if (isMisty) {
         <div class="toy-mochi-feet"></div>
       </div>
     `;
-
 
     scene.insertAdjacentHTML("beforeend", `
       <div class="mochi-room-decor">
@@ -218,7 +216,7 @@ if (isMisty) {
           <div class="susu-tea-leaves"></div>
         </div>
 
-                <div class="toy-sprout">
+        <div class="toy-sprout">
           <div class="toy-sprout-leaf toy-sprout-leaf-l"></div>
           <div class="toy-sprout-leaf toy-sprout-leaf-r"></div>
           <div class="toy-sprout-stem"></div>
@@ -231,6 +229,7 @@ if (isMisty) {
           <div class="toy-sprout-body"></div>
           <div class="toy-sprout-feet"></div>
         </div>
+      </div>
     `);
 
   } else if (isPudding) {
@@ -269,7 +268,7 @@ if (isMisty) {
           <div class="pudding-humidifier-light"></div>
         </div>
 
-                <div class="toy-cyclops">
+        <div class="toy-cyclops">
           <div class="toy-cyclops-antenna"></div>
           <div class="toy-cyclops-head">
             <div class="toy-cyclops-eye"><span class="toy-cyclops-pupil"></span></div>
@@ -279,9 +278,10 @@ if (isMisty) {
           <div class="toy-cyclops-body"></div>
           <div class="toy-cyclops-feet"></div>
         </div>
+      </div>
     `);
 
-    } else if (isCream) {
+  } else if (isCream) {
     character.innerHTML = `
       <div class="cream-cat">
         <div class="cream-tail"></div>
@@ -320,7 +320,7 @@ if (isMisty) {
           <div class="cream-tv-light"></div>
         </div>
 
-                <div class="toy-dish">
+        <div class="toy-dish">
           <div class="toy-dish-bowl">
             <span class="toy-dish-horn"></span>
             <span class="toy-dish-dot"></span>
@@ -334,15 +334,14 @@ if (isMisty) {
           <div class="toy-dish-body"><span class="toy-dish-led"></span></div>
           <div class="toy-dish-feet"></div>
         </div>
+
+      </div>
     `);
 
   } else {
     character.innerHTML = "";
   }
 });
-
-
-// Each entry:
 // [number, Chinese name, English hexagram name, English message, Chinese message]
 
 
