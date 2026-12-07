@@ -734,7 +734,7 @@ const roomSoundFiles = {
   mochi: "wind-chimes-hanging-chimes-dreamcatcher-2-sfxjar.mp3",
   susu: "sfxmint-underwater-ambience-01.mp3",
   pudding: "sfxmint-cat-purr-07.mp3",
-  coke: "sfxmint-underwater-ambience-01.mp3"
+  coke: "paper-bag-rustle.mp3"
 };
 
 let soundEnabled = false;
