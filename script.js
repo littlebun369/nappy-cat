@@ -1050,3 +1050,27 @@ window.backToBirthMonths = function () {
   document.getElementById("birth-month-page").hidden = false;
 
 };
+
+// Open Birthday Reading
+window.openBirthdayReading = function () {
+
+  if (!window.selectedBirthMonth || !window.selectedBirthDay) {
+    alert("Please select your birthday first.");
+    return;
+  }
+
+  document.getElementById("birth-date-page").hidden = true;
+  document.getElementById("birthday-reading-page").hidden = false;
+
+  document.getElementById("birthday-reading-heading").textContent =
+    window.selectedBirthMonth + " " + window.selectedBirthDay;
+};
+
+
+// Back to Birthday Dates
+window.backToBirthDates = function () {
+
+  document.getElementById("birthday-reading-page").hidden = true;
+  document.getElementById("birth-date-page").hidden = false;
+
+};
