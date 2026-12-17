@@ -408,37 +408,52 @@
   </div>
 
   <!-- Month Selection -->
-  <div id="birth-month-page" hidden>
-    <p class="eyebrow">EXPLORE THE YEAR</p>
-    <h2>Choose a Month</h2>
-    <p lang="zh-Hant">選擇你出生嘅月份</p>
+<div id="birth-month-page" hidden>
+
+  <p class="eyebrow">EXPLORE THE YEAR</p>
+  <h2>Choose a Month</h2>
+  <p lang="zh-Hant">選擇你出生嘅月份</p>
 
   <div class="birth-month-grid">
-  <button type="button" onclick="showBirthDates(1, 'January')">January</button>
-  <button type="button" onclick="showBirthDates(2, 'February')">February</button>
-  <button type="button" onclick="showBirthDates(3, 'March')">March</button>
-  <button type="button" onclick="showBirthDates(4, 'April')">April</button>
-  <button type="button" onclick="showBirthDates(5, 'May')">May</button>
-  <button type="button" onclick="showBirthDates(6, 'June')">June</button>
-  <button type="button" onclick="showBirthDates(7, 'July')">July</button>
-  <button type="button" onclick="showBirthDates(8, 'August')">August</button>
-  <button type="button" onclick="showBirthDates(9, 'September')">September</button>
-  <button type="button" onclick="showBirthDates(10, 'October')">October</button>
-  <button type="button" onclick="showBirthDates(11, 'November')">November</button>
-  <button type="button" onclick="showBirthDates(12, 'December')">December</button>
-</div>
-
-    <button type="button" onclick="backToBirthCover()">
-      ← Back to Cover
-    </button>
+    <button type="button" onclick="showBirthDates(1, 'January')">January</button>
+    <button type="button" onclick="showBirthDates(2, 'February')">February</button>
+    <button type="button" onclick="showBirthDates(3, 'March')">March</button>
+    <button type="button" onclick="showBirthDates(4, 'April')">April</button>
+    <button type="button" onclick="showBirthDates(5, 'May')">May</button>
+    <button type="button" onclick="showBirthDates(6, 'June')">June</button>
+    <button type="button" onclick="showBirthDates(7, 'July')">July</button>
+    <button type="button" onclick="showBirthDates(8, 'August')">August</button>
+    <button type="button" onclick="showBirthDates(9, 'September')">September</button>
+    <button type="button" onclick="showBirthDates(10, 'October')">October</button>
+    <button type="button" onclick="showBirthDates(11, 'November')">November</button>
+    <button type="button" onclick="showBirthDates(12, 'December')">December</button>
   </div>
 
+  <button type="button" onclick="backToBirthCover()">
+    ← Back to Cover
+  </button>
+
 </div>
 
-    <button type="button" onclick="closeBirthBook()">
-      ← Back to Reading Corner
-    </button>
-  </div>
+<!-- Birth Date Selection -->
+<div id="birth-date-page" hidden>
+
+  <p class="eyebrow">YOUR BIRTHDAY</p>
+  <h2 id="birth-date-heading">Choose a Date</h2>
+  <p lang="zh-Hant">選擇你出生嘅日期</p>
+
+  <div id="birth-date-grid" class="birth-date-grid"></div>
+
+  <p id="selected-birth-date" lang="zh-Hant">
+    尚未選擇日期
+  </p>
+
+  <button type="button" onclick="backToBirthMonths()">
+    ← Back to Months
+  </button>
+
+</div>
+
 </div>
 </article>
 
