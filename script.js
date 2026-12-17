@@ -927,3 +927,37 @@ function playMarbleDropSound(delay = 0.85) {
   setTimeout(walk, 3000);
   setInterval(walk, 20000);
 })();
+
+// Open Birth Book
+function openBirthBook() {
+  const readingCorner = document.querySelector(".reading-corner");
+  const readingTexts = document.querySelectorAll(
+    "#curious-story-cat > .eyebrow, #curious-story-cat > h3, #curious-story-cat > .story-chinese, #curious-story-cat > .story-end"
+  );
+  const bookPage = document.getElementById("birth-book-page");
+
+  readingCorner.style.display = "none";
+
+  readingTexts.forEach(item => {
+    item.style.display = "none";
+  });
+
+  bookPage.hidden = false;
+}
+
+// Return to Reading Corner
+function closeBirthBook() {
+  const readingCorner = document.querySelector(".reading-corner");
+  const readingTexts = document.querySelectorAll(
+    "#curious-story-cat > .eyebrow, #curious-story-cat > h3, #curious-story-cat > .story-chinese, #curious-story-cat > .story-end"
+  );
+  const bookPage = document.getElementById("birth-book-page");
+
+  readingCorner.style.display = "";
+
+  readingTexts.forEach(item => {
+    item.style.display = "";
+  });
+
+  bookPage.hidden = true;
+}
