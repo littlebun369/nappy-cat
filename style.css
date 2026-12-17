@@ -3144,7 +3144,7 @@ document.querySelectorAll("[data-curious-story]").forEach((button) => {
 .mochi-nose {
   z-index: 3;
 }
-
+ 
 /* Mochi's cat mug - Paw Print */
 
 .mug-face {
@@ -3270,7 +3270,42 @@ document.querySelectorAll("[data-curious-story]").forEach((button) => {
   background: #a88c6d;
   border-radius: 2px;
 } 
+/* Birth Book Cover Page */
 
+.birth-book-open {
+  max-width: 300px;
+  min-height: 300px;
+  margin: 20px auto;
+  padding: 35px 20px;
+  background: #f5eee1;
+  border: 3px solid #d1bea0;
+  border-radius: 8px;
+  box-shadow: 4px 5px 0 #b6a080;
+  text-align: center;
+  color: #8e795f;
+  font-family: Georgia, serif;
+}
+
+.birth-book-open h2 {
+  font-size: 30px;
+  margin: 25px 0 8px;
+}
+
+.birth-cover-symbol {
+  font-size: 42px;
+  margin: 25px 0;
+} 
+
+.birth-book-open button {
+  margin-top: 30px;
+  padding: 9px 16px;
+  border: 1px solid #b6a080;
+  border-radius: 20px;
+  background: transparent;
+  color: #8e795f;
+  cursor: pointer;
+}
+   
 /* Warm reading lamp */
 
 .reading-lamp {
