@@ -1014,7 +1014,7 @@ window.showBirthDates = function (monthNumber, monthName) {
   const dateGrid = document.getElementById("birth-date-grid");
   dateGrid.innerHTML = "";
 
-  const daysInMonth = new Date(2025, monthNumber, 0).getDate();
+  const daysInMonth = new Date(2028, monthNumber, 0).getDate();
 
   for (let day = 1; day <= daysInMonth; day++) {
 
