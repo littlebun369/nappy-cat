@@ -3243,6 +3243,9 @@ document.querySelectorAll("[data-curious-story]").forEach((button) => {
   align-items: center;
   justify-content: center;
   color: #8e795f;
+     cursor: pointer;
+  font-family: inherit;
+  padding: 0;
 }
 
 .birth-book-title {
