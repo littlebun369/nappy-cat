@@ -991,3 +991,62 @@ window.backToBirthCover = function () {
   document.getElementById("birth-month-page").hidden = true;
   document.getElementById("birth-book-cover").hidden = false;
 };
+// Store selected birthday
+window.selectedBirthMonth = "";
+window.selectedBirthDay = 0;
+
+
+// Show Dates for Selected Month
+window.showBirthDates = function (monthNumber, monthName) {
+
+  document.getElementById("birth-month-page").hidden = true;
+  document.getElementById("birth-date-page").hidden = false;
+
+  document.getElementById("birth-date-heading").textContent =
+    monthName + " — Choose a Date";
+
+  window.selectedBirthMonth = monthName;
+  window.selectedBirthDay = 0;
+
+  document.getElementById("selected-birth-date").textContent =
+    "尚未選擇日期";
+
+  const dateGrid = document.getElementById("birth-date-grid");
+  dateGrid.innerHTML = "";
+
+  const daysInMonth = new Date(2025, monthNumber, 0).getDate();
+
+  for (let day = 1; day <= daysInMonth; day++) {
+
+    const button = document.createElement("button");
+
+    button.type = "button";
+    button.textContent = day;
+
+    button.addEventListener("click", function () {
+      window.selectBirthDate(day);
+    });
+
+    dateGrid.appendChild(button);
+  }
+};
+
+
+// Select Birthday
+window.selectBirthDate = function (day) {
+
+  window.selectedBirthDay = day;
+
+  document.getElementById("selected-birth-date").textContent =
+    "Your birthday: " +
+    window.selectedBirthMonth + " " + day;
+};
+
+
+// Back to Month Selection
+window.backToBirthMonths = function () {
+
+  document.getElementById("birth-date-page").hidden = true;
+  document.getElementById("birth-month-page").hidden = false;
+
+};
