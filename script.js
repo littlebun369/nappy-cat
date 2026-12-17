@@ -929,12 +929,21 @@ function playMarbleDropSound(delay = 0.85) {
 })();
 
 // Open Birth Book
-function openBirthBook() {
-  const readingCorner = document.querySelector(".reading-corner");
-  const readingTexts = document.querySelectorAll(
-    "#curious-story-cat > .eyebrow, #curious-story-cat > h3, #curious-story-cat > .story-chinese, #curious-story-cat > .story-end"
+window.openBirthBook = function () {
+  const readingCorner = document.querySelector(
+    "#curious-story-cat .reading-corner"
   );
+
+  const readingTexts = document.querySelectorAll(
+    "#curious-story-cat > .eyebrow, " +
+    "#curious-story-cat > h3, " +
+    "#curious-story-cat > .story-chinese, " +
+    "#curious-story-cat > .story-end"
+  );
+
   const bookPage = document.getElementById("birth-book-page");
+
+  if (!readingCorner || !bookPage) return;
 
   readingCorner.style.display = "none";
 
@@ -943,15 +952,25 @@ function openBirthBook() {
   });
 
   bookPage.hidden = false;
-}
+};
+
 
 // Return to Reading Corner
-function closeBirthBook() {
-  const readingCorner = document.querySelector(".reading-corner");
-  const readingTexts = document.querySelectorAll(
-    "#curious-story-cat > .eyebrow, #curious-story-cat > h3, #curious-story-cat > .story-chinese, #curious-story-cat > .story-end"
+window.closeBirthBook = function () {
+  const readingCorner = document.querySelector(
+    "#curious-story-cat .reading-corner"
   );
+
+  const readingTexts = document.querySelectorAll(
+    "#curious-story-cat > .eyebrow, " +
+    "#curious-story-cat > h3, " +
+    "#curious-story-cat > .story-chinese, " +
+    "#curious-story-cat > .story-end"
+  );
+
   const bookPage = document.getElementById("birth-book-page");
+
+  if (!readingCorner || !bookPage) return;
 
   readingCorner.style.display = "";
 
@@ -960,4 +979,4 @@ function closeBirthBook() {
   });
 
   bookPage.hidden = true;
-}
+};    
