@@ -980,3 +980,14 @@ window.closeBirthBook = function () {
 
   bookPage.hidden = true;
 };    
+// Show Birth Months
+window.showBirthMonths = function () {
+  document.getElementById("birth-book-cover").hidden = true;
+  document.getElementById("birth-month-page").hidden = false;
+};
+
+// Back to Birth Book Cover
+window.backToBirthCover = function () {
+  document.getElementById("birth-month-page").hidden = true;
+  document.getElementById("birth-book-cover").hidden = false;
+};
