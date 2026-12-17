@@ -394,7 +394,52 @@
     <p>Birth Signs & Symbolism</p>
     <div class="birth-cover-symbol">☾ ✦</div>
     <p lang="zh-Hant">365 日・出生符號小百科</p>
+<div id="birth-book-page" hidden>
 
+  <!-- Book Cover -->
+  <div class="birth-book-open" id="birth-book-cover">
+    <p class="eyebrow">A LITTLE BOOK OF BIRTH SYMBOLS</p>
+    <h2>365 Days</h2>
+    <p>Birth Signs & Symbolism</p>
+    <div class="birth-cover-symbol">☾ ✦</div>
+    <p lang="zh-Hant">365 日・出生符號小百科</p>
+
+    <button type="button" onclick="showBirthMonths()">
+      Explore the Months →
+    </button>
+
+    <button type="button" onclick="closeBirthBook()">
+      ← Back to Reading Corner
+    </button>
+  </div>
+
+  <!-- Month Selection -->
+  <div id="birth-month-page" hidden>
+    <p class="eyebrow">EXPLORE THE YEAR</p>
+    <h2>Choose a Month</h2>
+    <p lang="zh-Hant">選擇你出生嘅月份</p>
+
+    <div class="birth-month-grid">
+      <button type="button">January</button>
+      <button type="button">February</button>
+      <button type="button">March</button>
+      <button type="button">April</button>
+      <button type="button">May</button>
+      <button type="button">June</button>
+      <button type="button">July</button>
+      <button type="button">August</button>
+      <button type="button">September</button>
+      <button type="button">October</button>
+      <button type="button">November</button>
+      <button type="button">December</button>
+    </div>
+
+    <button type="button" onclick="backToBirthCover()">
+      ← Back to Cover
+    </button>
+  </div>
+
+</div>
     <button type="button" onclick="closeBirthBook()">
       ← Back to Reading Corner
     </button>
