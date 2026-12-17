@@ -3252,7 +3252,10 @@ document.querySelectorAll("[data-curious-story]").forEach((button) => {
   font-family: Georgia, serif;
   font-size: 9px;
 }
-
+.birth-book:hover {
+  transform: translateY(-4px);
+  transition: transform 0.2s ease;
+}
 .birth-book-symbol {
   font-size: 17px;
   margin-top: 8px;
