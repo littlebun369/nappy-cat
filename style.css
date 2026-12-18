@@ -3220,10 +3220,10 @@ document.querySelectorAll("[data-curious-story]").forEach((button) => {
   position: absolute;
   left: 22px;
   bottom: 90px;
-  width: 82px;
-  height: 105px;
+  width: 66px;
+  height: 84px;
   background: #c3a987;
-  border: 3px solid #a88c6d;
+  border: 2px solid #a88c6d;
   border-radius: 4px 4px 2px 2px;
   box-shadow: 3px 4px 0 rgba(110, 85, 60, 0.2);
   display: flex;
