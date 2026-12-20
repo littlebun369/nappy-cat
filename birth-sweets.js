@@ -35,3 +35,51 @@ window.birthSweets = [
     messageZh: "簡單嘅美好，可以帶來長久嘅溫暖",
     image: "images/birth-sweets/03_dorayaki.png"
   },
+  {
+    day: 4,
+    date: "January 4",
+    japanese: "みたらし団子",
+    english: "Mitarashi Dango · Glazed Rice Dumplings",
+    chinese: "蜜汁醬油糰子",
+    descriptionEn: "Soft, round white rice dumplings threaded onto a skewer and coated with a glossy, sweet soy sauce glaze.",
+    descriptionZh: "白色圓糰子串成一串，表面裹上晶亮嘅甜醬油汁。",
+    messageEn: "Life is sweeter when shared.",
+    messageZh: "分享嘅時候，甜味更加濃。",
+    image: "images/birth-sweets/04_mitarashi_dango.png"
+  },
+  {
+    day: 5,
+    date: "January 5",
+    japanese: "プリン",
+    english: "Japanese Purin · Custard Pudding",
+    chinese: "日式焦糖布甸",
+    descriptionEn: "A smooth, tender custard pudding in a soft creamy yellow, topped with a layer of rich amber-coloured caramel sauce.",
+    descriptionZh: "奶黃色滑嫩布甸，頂層淋上琥珀色焦糖醬。",
+    messageEn: "Take your time and enjoy the little things.",
+    messageZh: "慢慢來，細味生活中嘅小確幸。",
+    image: "images/birth-sweets/05_japanese_purin.png"
+  },
+  {
+    day: 6,
+    date: "January 6",
+    japanese: "たい焼き",
+    english: "Taiyaki · Fish-shaped Cake",
+    chinese: "鯛魚燒",
+    descriptionEn: "A golden fish-shaped cake with a lightly crisp exterior and a soft interior filled with sweet filling.",
+    descriptionZh: "金黃色魚形外皮，烤得微脆，內裡包住香甜餡料。",
+    messageEn: "May little surprises find their way to you.",
+    messageZh: "願生活偶爾送上一點小驚喜。",
+    image: "images/birth-sweets/06_taiyaki.png"
+  },
+  {
+    day: 7,
+    date: "January 7",
+    japanese: "いちごショートケーキ",
+    english: "Ichigo Shortcake · Strawberry Shortcake",
+    chinese: "日式草莓忌廉蛋糕",
+    descriptionEn: "Soft sponge cake layered with fresh whipped cream and strawberries, finished with bright red strawberries decorating the outside.",
+    descriptionZh: "柔軟海綿蛋糕夾住鮮忌廉及草莓，外層以鮮紅草莓裝飾。",
+    messageEn: "There is always room for another happy moment.",
+    messageZh: "生活總會留有位置，迎接下一個快樂時刻。",
+    image: "images/birth-sweets/07_strawberry_shortcake.png"
+  },
