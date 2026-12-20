@@ -9,7 +9,7 @@ window.birthSweets = [
     descriptionZh: "白色柔軟麻糬包住粉紅色內層，造型像展開嘅花瓣",
     messageEn: "A new year, a gentle beginning",
     messageZh: "新一年，由溫柔開始",
-    image: ""
+    image: "images/birth-sweets/01_hanabira_mochi.png"
   },
   {
     day: 2,
@@ -21,7 +21,7 @@ window.birthSweets = [
     descriptionZh: "柔軟白色麻糬包住紅草莓及甜豆沙，紅白相映",
     messageEn: "A little sweetness can brighten the day.",
     messageZh: "一點甜，已經可以點亮一天",
-    image: ""
+    image: "images/birth-sweets/02_ichigo_daifuku.png"
   },
   {
     day: 3,
@@ -33,5 +33,5 @@ window.birthSweets = [
     descriptionZh: "兩片金黃色鬆軟餅皮，中間夾住香甜紅豆餡",
     messageEn: "Simple things can bring lasting comfort.",
     messageZh: "簡單嘅美好，可以帶來長久嘅溫暖",
-    image: ""
+    image: "image: "images/birth-sweets/03_dorayaki.png"
   },
