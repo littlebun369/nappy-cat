@@ -83,3 +83,88 @@ window.birthSweets = [
     messageZh: "生活總會留有位置，迎接下一個快樂時刻。",
     image: "images/birth-sweets/07_strawberry_shortcake.png"
   },
+
+    {
+    day: 8,
+    date: "January 8",
+    japanese: "桜餅",
+    english: "Sakura Mochi · Cherry Blossom Mochi",
+    chinese: "櫻餅",
+    descriptionEn: "Soft pink mochi filled with sweet red bean paste and wrapped in a lightly salted cherry blossom leaf.",
+    descriptionZh: "粉紅色或淡粉色麻糬包住紅豆餡，外層裹上鹽漬櫻葉。",
+    messageEn: "Beauty can be found in the smallest details.",
+    messageZh: "細微之處，也藏住美麗。",
+    image: "images/birth-sweets/08_sakura_mochi.png"
+  },
+  {
+    day: 9,
+    date: "January 9",
+    japanese: "抹茶ロールケーキ",
+    english: "Matcha Roll Cake",
+    chinese: "抹茶卷蛋",
+    descriptionEn: "A soft, vibrant green matcha sponge cake rolled around smooth cream, revealing a beautiful spiral pattern when sliced.",
+    descriptionZh: "翠綠色抹茶蛋糕包住柔滑忌廉，切開後呈現漂亮嘅螺旋紋。",
+    messageEn: "Make space for something refreshing.",
+    messageZh: "為生活留一點清新空間。",
+    image: "images/birth-sweets/09_matcha-roll-cake.png"
+  },
+  {
+    day: 10,
+    date: "January 10",
+    japanese: "わらび餅",
+    english: "Warabi Mochi · Bracken Starch Jelly",
+    chinese: "蕨餅",
+    descriptionEn: "Soft, translucent cubes of warabi mochi dusted with fragrant roasted soybean flour, sometimes served with rich brown sugar syrup.",
+    descriptionZh: "半透明嘅柔軟小方塊，灑上黃豆粉，亦可配黑糖蜜。",
+    messageEn: "A quiet moment can be a lovely gift.",
+    messageZh: "一刻寧靜，也可以係一份美好禮物。",
+    image: "images/birth-sweets/10_warabi-mochi.png"
+  },
+  {
+    day: 11,
+    date: "January 11",
+    japanese: "カステラ",
+    english: "Castella · Japanese Sponge Cake",
+    chinese: "長崎蛋糕",
+    descriptionEn: "A golden rectangular sponge cake with a fine, tender texture and a subtly caramelised base.",
+    descriptionZh: "金黃色長方形海綿蛋糕，質地細密柔軟，底部帶有微微焦糖色。",
+    messageEn: "Good things grow with patience.",
+    messageZh: "美好嘅事物，值得慢慢等待。",
+    image: "images/birth-sweets/11_castella.png"
+  },
+  {
+    day: 12,
+    date: "January 12",
+    japanese: "あんみつ",
+    english: "Anmitsu · Japanese Jelly Dessert",
+    chinese: "日式寒天水果甜品",
+    descriptionEn: "A colourful Japanese dessert made with translucent agar jelly, sweet red bean paste, fresh fruit and brown sugar syrup.",
+    descriptionZh: "透明寒天果凍配紅豆餡、水果及黑糖蜜，色彩繽紛。",
+    messageEn: "A little variety makes life colourful.",
+    messageZh: "多一點變化，生活就多一點色彩。",
+    image: "images/birth-sweets/12_anmitsu.png"
+  },
+  {
+    day: 13,
+    date: "January 13",
+    japanese: "メロンパン",
+    english: "Melon Pan · Japanese Melon Bread",
+    chinese: "日式菠蘿包",
+    descriptionEn: "A round, golden sweet bread topped with a crisp, lightly sweet cookie crust marked with a criss-cross pattern. Crisp outside and soft inside.",
+    descriptionZh: "圓形金黃色甜麵包，表面有格仔脆皮，外脆內軟。",
+    messageEn: "There is joy in familiar comforts.",
+    messageZh: "熟悉嘅小溫暖，同樣值得珍惜。",
+    image: "images/birth-sweets/13_melon_pan.png"
+  },
+  {
+    day: 14,
+    date: "January 14",
+    japanese: "スフレパンケーキ",
+    english: "Soufflé Pancakes",
+    chinese: "日式梳乎厘班戟",
+    descriptionEn: "Thick, fluffy golden pancakes with an airy, delicate texture, often served with fresh cream and fruit.",
+    descriptionZh: "厚身蓬鬆嘅金黃色班戟，質地柔軟，通常配鮮忌廉及水果。",
+    messageEn: "Let yourself rise at your own pace.",
+    messageZh: "按照自己嘅步伐，慢慢綻放。",
+    image: "images/birth-sweets/14_souffle_pancakes.png"
+  },
