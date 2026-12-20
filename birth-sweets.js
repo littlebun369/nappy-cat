@@ -33,5 +33,5 @@ window.birthSweets = [
     descriptionZh: "兩片金黃色鬆軟餅皮，中間夾住香甜紅豆餡",
     messageEn: "Simple things can bring lasting comfort.",
     messageZh: "簡單嘅美好，可以帶來長久嘅溫暖",
-    image: "image: "images/birth-sweets/03_dorayaki.png"
+    image: "images/birth-sweets/03_dorayaki.png"
   },
