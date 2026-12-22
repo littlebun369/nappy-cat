@@ -2448,14 +2448,14 @@ window.birthSweets = [
   messageZh: "一層一層慢慢來，不必急着一次完成所有事情。",
   image: ""
 },
-  {
+{
   day: 205,
   date: "July 23",
-  japanese: "くりどら焼き",
-  english: "Kuri Dorayaki",
-  chinese: "栗子銅鑼燒",
-  descriptionEn: "Two soft golden pancakes filled with sweet chestnut paste and small pieces of candied chestnut. A gentle combination of fluffy cake and rich nutty sweetness.",
-  descriptionZh: "兩片金黃色鬆軟餅皮，夾着香甜栗子蓉及細小糖漬栗子粒。蛋糕柔軟，栗香濃郁而溫和。",
+  japanese: "笹団子",
+  english: "Sasa Dango · Bamboo Leaf-wrapped Rice Dumpling",
+  chinese: "笹團子",
+  descriptionEn: "A traditional Japanese sweet from Niigata, made with soft, chewy yomogi-flavoured rice dough filled with sweet red bean paste. Each dumpling is wrapped in a bamboo leaf and steamed, giving it a gentle herbal aroma and a distinctive green colour.",
+  descriptionZh: "新潟縣的傳統日式甜點，以加入艾草的糯米麵糰包裹香甜紅豆餡，再用竹葉包起蒸熟。外層呈自然綠色，口感柔軟煙韌，帶有淡淡艾草及竹葉清香。",
   messageEn: "Give good things the time they deserve.",
   messageZh: "值得等待的美好，請給它應有的時間。",
   image: ""
@@ -2463,11 +2463,11 @@ window.birthSweets = [
 {
   day: 206,
   date: "July 24",
-  japanese: "みかんロールケーキ",
-  english: "Mandarin Orange Roll Cake",
-  chinese: "蜜柑卷蛋",
-  descriptionEn: "A light sponge cake rolled around fresh cream and sweet mandarin segments. Its soft texture and bright citrus flavour make every slice feel refreshing.",
-  descriptionZh: "輕柔蛋糕卷包裹鮮忌廉及香甜蜜柑果肉，蛋糕鬆軟，果香清新，每一片都帶有清爽感覺。",
+  japanese: "鳩サブレー",
+  english: "Hato Sablé · Japanese Dove-shaped Butter Biscuit",
+  chinese: "鳩サブレー",
+  descriptionEn: "A classic Japanese butter biscuit from Kamakura, shaped like a dove. Made with butter, flour, sugar and eggs, it has a golden surface, a crisp yet crumbly texture and a rich, delicate buttery flavour.",
+  descriptionZh: "鎌倉著名的鴿子造型牛油曲奇，以牛油、麵粉、糖及雞蛋製成。表面呈金黃色，口感香脆鬆化，帶有濃郁而細緻的牛油香氣。",
   messageEn: "Find a little sunshine in the day you have.",
   messageZh: "在屬於你的今天，找一點陽光。",
   image: ""
