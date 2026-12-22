@@ -4392,3 +4392,4 @@ window.birthSweets = [
     messageZh: "每一個結束，同時也是另一個開始。",
     image: ""
   },
+];
