@@ -588,17 +588,17 @@ window.birthSweets = [
     messageZh: "每日一步，迎接清新嘅新開始。",
     image: ""
   },
-    {
-    day: 50,
-    date: "February 19",
-    japanese: "さくら餡どら焼き",
-    english: "Sakura An Dorayaki",
-    chinese: "櫻花豆沙銅鑼燒",
-    descriptionEn: "Two soft, golden pancake layers filled with pale pink sakura red bean paste, carrying a gentle floral aroma.",
-    descriptionZh: "兩片柔軟嘅金黃色餅皮，夾住淡粉紅色櫻花豆沙餡，帶有淡淡花香。",
-    messageEn: "Let a little beauty brighten your day.",
-    messageZh: "讓一點美好，為今日添上光彩。",
-    image: ""
+  {
+  day: 50,
+  date: "February 19",
+  japanese: "梅最中",
+  english: "Ume Monaka · Japanese Plum-shaped Wafer Sweet",
+  chinese: "梅花最中",
+  descriptionEn: "A delicate Japanese sweet made with crisp wafer shells shaped like plum blossoms, filled with smooth and gently sweet red bean paste. Its floral form celebrates the beauty of early spring.",
+  descriptionZh: "以梅花造型的薄脆最中餅殼，包裹幼滑香甜的紅豆餡。花形精巧雅緻，呈現初春梅花盛開的美感。",
+  messageEn: "Different flavours make life interesting.",
+  messageZh: "不同的滋味，令生活更有趣。",
+  image: ""
   },
   {
     day: 51,
@@ -1944,18 +1944,18 @@ window.birthSweets = [
     messageZh: "不必急着成長，也可以溫柔地慢慢進步。",
     image: ""
   },
-  {
-    day: 163,
-    date: "June 11",
-    japanese: "レモン羊羹",
-    english: "Lemon Yōkan",
-    chinese: "檸檬羊羹",
-    descriptionEn: "A smooth Japanese bean jelly infused with fresh lemon flavour. Its pale yellow colour and gentle citrus fragrance give a refreshing twist to a traditional sweet.",
-    descriptionZh: "加入檸檬香氣的日式羊羹，呈淡黃色，質感細滑，帶有清新的柑橘味。",
-    messageEn: "A little change can bring a new perspective.",
-    messageZh: "一點小改變，也可以帶來新的看法。",
-    image: ""
-  },
+ {
+  day: 163,
+  date: "June 11",
+  japanese: "牛乳アイスクリーム",
+  english: "Milk Ice Cream",
+  chinese: "牛乳雪糕",
+  descriptionEn: "A simple, creamy Japanese-style milk ice cream made with fresh milk. Its smooth texture and delicate milky sweetness create a clean, gentle flavour that is refreshing and comforting.",
+  descriptionZh: "以新鮮牛奶製成的日式牛乳雪糕，質地幼滑細膩，帶有自然溫和的奶香及清甜味道，簡單而清爽。",
+  messageEn: "Be yourself. You are good enough.",
+  messageZh: "做回自己便好，你已經足夠好。",
+  image: ""
+},
   {
     day: 164,
     date: "June 12",
@@ -2977,17 +2977,17 @@ window.birthSweets = [
     image: ""
   },
   {
-    day: 249,
-    date: "September 5",
-    japanese: "ほうじ茶どら焼きアイス",
-    english: "Hojicha Dorayaki Ice Cream",
-    chinese: "焙茶銅鑼燒雪糕",
-    descriptionEn: "Two soft dorayaki pancakes sandwiching a scoop of creamy hojicha ice cream. The warm roasted tea aroma meets a cool, smooth filling.",
-    descriptionZh: "兩片鬆軟銅鑼燒餅皮夾着焙茶雪糕，溫和烘焙茶香與冰涼幼滑的內餡形成對比。",
-    messageEn: "Make room for both rest and adventure.",
-    messageZh: "為休息留一點空間，也為探索新事物留一點空間。",
-    image: ""
-  },
+  day: 249,
+  date: "September 5",
+  japanese: "金箔ソフトクリーム",
+  english: "Gold Leaf Ice Cream",
+  chinese: "金箔雪糕",
+  descriptionEn: "A smooth and creamy Japanese soft-serve ice cream topped with a delicate sheet of edible gold leaf. The golden decoration catches the light beautifully, creating an elegant contrast with the simple, milky sweetness of the ice cream.",
+  descriptionZh: "幼滑香濃的日式軟雪糕，表面覆上一片薄薄的可食用金箔。金色光澤在光線下閃爍，與雪糕簡單清甜的奶香形成優雅對比。",
+  messageEn: "Make room for both rest and adventure.",
+  messageZh: "為休息留一點空間，也為探索新事物留一點空間。",
+  image: ""
+},
   {
     day: 250,
     date: "September 6",
@@ -3192,18 +3192,18 @@ window.birthSweets = [
   messageZh: "有些時刻，值得慢慢享受。",
   image: ""
 },
-  {
-    day: 267,
-    date: "September 23",
-    japanese: "かぼちゃのプリン",
-    english: "Pumpkin Pudding",
-    chinese: "南瓜布甸",
-    descriptionEn: "A smooth baked pumpkin custard topped with a delicate caramel sauce. Its warm golden colour and mellow sweetness make it a cosy seasonal dessert.",
-    descriptionZh: "幼滑焗南瓜布甸配上細緻焦糖醬，呈溫暖金黃色，甜味柔和，帶有季節限定的舒適感。",
-    messageEn: "Welcome change with an open mind.",
-    messageZh: "以開放的心，迎接生活中的改變。",
-    image: ""
-  },
+{
+  day: 267,
+  date: "September 23",
+  japanese: "かぼちゃ金団",
+  english: "Kabocha Kinton · Pumpkin Kinton",
+  chinese: "南瓜金團",
+  descriptionEn: "A traditional Japanese-style sweet made from finely mashed pumpkin and sugar, shaped into a small, neat mound. Its smooth texture, warm golden colour and gentle natural sweetness make it a simple autumn delicacy.",
+  descriptionZh: "以南瓜蓉及糖製成的日式甜點，將細滑南瓜蓉整理成小巧圓潤的形狀。色澤金黃，口感柔滑，帶有南瓜天然的溫和甜味，充滿秋日氣息。",
+  messageEn: "Welcome change with an open mind.",
+  messageZh: "以開放的心，迎接生活中的改變。",
+  image: ""
+},
  {
   day: 268,
   date: "September 24",
