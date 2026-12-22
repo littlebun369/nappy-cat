@@ -4057,17 +4057,17 @@ window.birthSweets = [
     image: ""
   },
   {
-    day: 339,
-    date: "December 4",
-    japanese: "いちごのサンタクロースケーキ",
-    english: "Strawberry Santa Cake",
-    chinese: "草莓聖誕老人蛋糕",
-    descriptionEn: "A small sponge cake topped with strawberries, whipped cream and a playful Santa-inspired decoration. Light, sweet and full of festive character.",
-    descriptionZh: "小巧海綿蛋糕配上草莓及鮮忌廉，再以聖誕老人造型作裝飾。味道輕柔，充滿節日氣氛。",
-    messageEn: "Share a little kindness wherever you go.",
-    messageZh: "無論走到哪裡，都可以分享一點善意。",
-    image: ""
-  },
+  day: 339,
+  date: "December 4",
+  japanese: "塩大福",
+  english: "Shio Daifuku · Salted Japanese Rice Cake",
+  chinese: "鹽大福",
+  descriptionEn: "A soft, chewy Japanese mochi filled with sweet red bean paste and a subtle touch of salt. The gentle saltiness balances the sweetness of the filling, creating a simple and satisfying traditional wagashi.",
+  descriptionZh: "柔軟煙韌的日式大福，包裹香甜紅豆餡，並加入少許鹽調味。淡淡鹹味平衡豆沙的甜度，呈現簡單而耐人尋味的傳統和菓子風味。",
+  messageEn: "Share a little kindness wherever you go.",
+  messageZh: "無論走到哪裡，都可以分享一點善意。",
+  image: ""
+},
   {
     day: 340,
     date: "December 5",
