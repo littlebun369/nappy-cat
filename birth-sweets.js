@@ -2067,11 +2067,11 @@ window.birthSweets = [
 {
   day: 173,
   date: "June 21",
-  japanese: "みかん羊羹",
-  english: "Mikan Yōkan",
-  chinese: "蜜柑羊羹",
-  descriptionEn: "A smooth Japanese sweet bean jelly infused with mandarin orange. It has a gentle citrus fragrance and a bright, translucent orange finish.",
-  descriptionZh: "以蜜柑風味製成的日式羊羹，質地細滑，帶有清新的柑橘香氣，色澤明亮柔和。",
+  japanese: "花びら琥珀糖",
+  english: "Hanabira Kohakutō · Flower Petal Crystal Candy",
+  chinese: "花瓣琥珀糖",
+  descriptionEn: "Delicate Japanese crystal sweets made with agar and sugar, with flower petals suspended inside their translucent centres. Their thin outer shells become lightly crisp, while the centres remain soft and jelly-like, resembling tiny pieces of coloured glass.",
+  descriptionZh: "以寒天及糖製成的日式琥珀糖，晶瑩通透的糖體內藏着細緻花瓣。外層風乾後形成薄薄脆殼，中心仍然柔軟帶有啫喱口感，像一顆顆盛載花朵的小水晶。",
   messageEn: "Even a little light can brighten the day.",
   messageZh: "即使只是一點微光，也足以照亮一天。",
   image: ""
