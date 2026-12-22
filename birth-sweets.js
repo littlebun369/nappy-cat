@@ -3456,18 +3456,18 @@ window.birthSweets = [
     messageZh: "為生活留一點位置，盛載小小的甜。",
     image: ""
   },
-  {
-    day: 289,
-    date: "October 15",
-    japanese: "かぼちゃのどら焼き",
-    english: "Pumpkin Dorayaki",
-    chinese: "南瓜銅鑼燒",
-    descriptionEn: "Two soft golden pancakes filled with lightly sweetened pumpkin cream. A cosy autumn variation of the familiar Japanese treat.",
-    descriptionZh: "兩片金黃色鬆軟餅皮，夾着微甜南瓜忌廉。以熟悉的日式銅鑼燒，帶出秋日的新味道。",
-    messageEn: "Let ordinary moments be enough.",
-    messageZh: "平凡的時刻，也可以已經足夠美好。",
-    image: ""
-  },
+ {
+  day: 289,
+  date: "October 15",
+  japanese: "バウムクーヘン",
+  english: "Baumkuchen · Japanese Layered Tree-Ring Cake",
+  chinese: "年輪蛋糕",
+  descriptionEn: "A traditional layered cake made by repeatedly spreading thin layers of batter onto a rotating spit and baking them one by one. When sliced, its delicate rings resemble the growth rings of a tree. Soft, buttery and gently sweet.",
+  descriptionZh: "以薄薄的蛋糕麵糊逐層塗抹在旋轉烤架上，反覆烘焗而成。切開後可見一圈圈像樹木年輪般的細緻紋理，質地柔軟，帶有淡淡牛油香及清甜。",
+  messageEn: "Let ordinary moments be enough.",
+  messageZh: "平凡的時刻，也可以已經足夠美好。",
+  image: ""
+},
   {
     day: 290,
     date: "October 16",
@@ -3853,17 +3853,17 @@ window.birthSweets = [
     image: ""
   },
   {
-    day: 322,
-    date: "November 17",
-    japanese: "りんごのタルト・オ・ショコラ",
-    english: "Apple Chocolate Tart",
-    chinese: "蘋果朱古力撻",
-    descriptionEn: "A crisp chocolate pastry shell filled with smooth dark chocolate ganache and topped with lightly caramelised apple slices. Rich chocolate meets fruity freshness.",
-    descriptionZh: "香脆朱古力撻皮盛載幼滑黑朱古力甘納許，表面鋪上輕輕焦糖化的蘋果片。濃郁可可與清甜果香互相配合。",
-    messageEn: "Different flavours make life interesting.",
-    messageZh: "不同的味道，讓生活更有趣。",
-    image: ""
-  },
+  day: 322,
+  date: "November 17",
+  japanese: "サーターアンダギー",
+  english: "Sātā Andāgī · Okinawan Brown Sugar Doughnut",
+  chinese: "沖繩黑糖炸甜甜圈",
+  descriptionEn: "A traditional Okinawan deep-fried doughnut made with flour, eggs and rich brown sugar. Its golden, cracked exterior is lightly crisp, while the inside remains soft and cake-like, with a warm caramel sweetness.",
+  descriptionZh: "沖繩傳統油炸甜點，以麵粉、雞蛋及香濃黑糖製成。外層炸至金黃，表面自然裂開，帶有微脆口感，內裡則鬆軟如蛋糕，散發溫暖焦糖甜香。",
+  messageEn: "Different flavours make life interesting.",
+  messageZh: "不同的味道，讓生活更有趣。",
+  image: ""
+},
   {
     day: 323,
     date: "November 18",
@@ -3912,18 +3912,18 @@ window.birthSweets = [
     messageZh: "熟悉的小事物，也能帶來安心與慰藉。",
     image: ""
   },
-  {
-    day: 327,
-    date: "November 22",
-    japanese: "柿のコンポート",
-    english: "Persimmon Compote",
-    chinese: "糖煮柿子",
-    descriptionEn: "Ripe persimmon slices gently simmered with a little citrus and vanilla until tender. Served chilled with a spoonful of cream or yoghurt.",
-    descriptionZh: "熟柿子切片後，加入少許柑橘及雲呢拿慢慢煮至柔軟。冷藏後配上少量忌廉或乳酪享用。",
-    messageEn: "Slow down and savour what is here.",
-    messageZh: "放慢腳步，細味眼前所擁有的一切。",
-    image: ""
-  },
+{
+  day: 327,
+  date: "November 22",
+  japanese: "落雁",
+  english: "Rakugan · Japanese Dry Sugar Confection",
+  chinese: "落雁",
+  descriptionEn: "A traditional Japanese dry confection made by pressing fine rice flour, sugar and other ingredients into beautifully detailed wooden moulds. Its delicate, softly crumbly texture and gentle sweetness make it a refined accompaniment to Japanese tea.",
+  descriptionZh: "日本傳統乾式和菓子，以細緻米粉、糖及其他材料混合後，壓入精巧木模成形。外觀帶有細膩圖案，口感鬆化細緻，甜味溫和，常配日本茶享用。",
+  messageEn: "Slow down and savour what is here.",
+  messageZh: "放慢腳步，細味眼前所擁有的一切。",
+  image: ""
+},
   {
     day: 328,
     date: "November 23",
@@ -4332,18 +4332,18 @@ window.birthSweets = [
     messageZh: "把美好時光帶來的溫暖，留在心裡。",
     image: ""
   },
-  {
-    day: 362,
-    date: "December 27",
-    japanese: "黒ごまのパウンドケーキ",
-    english: "Black Sesame Pound Cake",
-    chinese: "黑芝麻磅蛋糕",
-    descriptionEn: "A moist butter cake blended with roasted black sesame paste. Its deep nutty aroma and delicate sweetness create a comforting winter slice.",
-    descriptionZh: "濕潤牛油蛋糕混合炒香黑芝麻醬，堅果香氣濃郁，甜味細緻，是適合冬日慢慢品嚐的一片蛋糕。",
-    messageEn: "Give yourself time to recharge.",
-    messageZh: "給自己一點時間，重新充電。",
-    image: ""
-  },
+ {
+  day: 362,
+  date: "December 27",
+  japanese: "菱餅",
+  english: "Hishimochi · Japanese Diamond-shaped Rice Cake",
+  chinese: "菱餅",
+  descriptionEn: "A traditional Japanese layered rice cake cut into a diamond shape, usually made with three colours: pink, white and green. Traditionally associated with the Hinamatsuri festival, each colour carries symbolic meaning and represents wishes for health, purity and new life.",
+  descriptionZh: "日本傳統菱形層疊年糕，通常由粉紅、白色及綠色三層組成，與女兒節有關。不同顏色各有象徵意義，寄託健康、純潔及新生命的祝願。",
+  messageEn: "Give yourself time to recharge.",
+  messageZh: "給自己一點時間，重新充電。",
+  image: ""
+},
   {
     day: 363,
     date: "December 28",
