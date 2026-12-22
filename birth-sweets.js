@@ -106,7 +106,7 @@ window.birthSweets = [
     descriptionZh: "翠綠色抹茶蛋糕包住柔滑忌廉，切開後呈現漂亮嘅螺旋紋。",
     messageEn: "Make space for something refreshing.",
     messageZh: "為生活留一點清新空間。",
-    image: "images/birth-sweets/09_matcha-roll-cake.png"
+    image: "images/birth-sweets/09_matcha_roll_cake.png"
   },
   {
     day: 10,
@@ -118,7 +118,7 @@ window.birthSweets = [
     descriptionZh: "半透明嘅柔軟小方塊，灑上黃豆粉，亦可配黑糖蜜。",
     messageEn: "A quiet moment can be a lovely gift.",
     messageZh: "一刻寧靜，也可以係一份美好禮物。",
-    image: "images/birth-sweets/10_warabi-mochi.png"
+    image: "images/birth-sweets/10_warabi_mochi.png"
   },
   {
     day: 11,
