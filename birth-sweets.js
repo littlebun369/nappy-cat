@@ -2952,18 +2952,18 @@ window.birthSweets = [
     messageZh: "細心看看，美好往往藏在細節之中。",
     image: ""
   },
-  {
-    day: 247,
-    date: "September 3",
-    japanese: "栗きんとん",
-    english: "Kuri Kinton",
-    chinese: "栗子金團",
-    descriptionEn: "A traditional Japanese sweet made from finely mashed chestnuts and a little sugar. Its smooth golden texture and natural chestnut aroma make it a classic autumn delicacy.",
-    descriptionZh: "以細磨栗子蓉及少量糖製成的日本傳統甜點，質地細滑，呈金黃色，散發天然栗香，是經典秋日滋味。",
-    messageEn: "Some treasures are found in slowing down.",
-    messageZh: "有些珍貴的事物，要在放慢腳步時才會發現。",
-    image: ""
-  },
+{
+  day: 247,
+  date: "September 3",
+  japanese: "クリーム煎餅",
+  english: "Cream Senbei · Cream Pancake",
+  chinese: "Cream 煎餅",
+  descriptionEn: "A delicate Japanese-style pancake biscuit with a light, crisp texture and a smooth cream filling. Its gentle sweetness and contrasting textures make it a simple, enjoyable teatime treat.",
+  descriptionZh: "日式薄煎餅夾着幼滑忌廉餡，餅身輕薄香脆，內餡柔滑細緻。甜味溫和，結合不同口感，適合配茶慢慢享用。",
+  messageEn: "Some treasures are found in slowing down.",
+  messageZh: "有些珍貴的事物，要在放慢腳步時才會發現。",
+  image: ""
+},
   {
     day: 248,
     date: "September 4",
@@ -3720,18 +3720,18 @@ window.birthSweets = [
     messageZh: "讓簡單的小確幸，自然地走進你的一天。",
     image: ""
   },
-  {
-    day: 311,
-    date: "November 6",
-    japanese: "かぼちゃのどら焼きサンドアイス",
-    english: "Pumpkin Dorayaki Ice Cream Sandwich",
-    chinese: "南瓜銅鑼燒雪糕夾心",
-    descriptionEn: "Two soft mini dorayaki pancakes sandwich a scoop of pumpkin ice cream. The warm flavour of autumn meets a cool, creamy centre.",
-    descriptionZh: "兩片迷你鬆軟銅鑼燒餅皮，夾着一球南瓜雪糕。秋日暖香與冰涼幼滑的口感相遇。",
-    messageEn: "Different things can come together beautifully.",
-    messageZh: "不同的事物，也可以有美好的相遇。",
-    image: ""
-  },
+ {
+  day: 311,
+  date: "November 6",
+  japanese: "白米の葉形和菓子",
+  english: "Leaf-shaped Wagashi · White Rice Sweet",
+  chinese: "白米葉形和菓子",
+  descriptionEn: "A delicate Japanese sweet made with white rice flour, shaped by hand into a graceful leaf. Its soft, lightly chewy texture and gentle sweetness highlight the simple beauty of traditional wagashi craftsmanship.",
+  descriptionZh: "以白米粉製成的日式和菓子，經人手塑造成優雅的葉片形狀。質地柔軟帶點煙韌，甜味溫和，展現傳統和菓子簡約細緻的手工之美。",
+  messageEn: "Different things can come together beautifully.",
+  messageZh: "不同的事物，也可以有美好的相遇。",
+  image: ""
+},
   {
     day: 312,
     date: "November 7",
