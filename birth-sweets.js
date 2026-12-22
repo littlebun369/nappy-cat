@@ -2616,18 +2616,18 @@ window.birthSweets = [
   messageZh: "你可以選擇自己的步伐，不必急着走捷徑。",
   image: ""
 },
-    {
-    day: 219,
-    date: "August 6",
-    japanese: "りんごバターどら焼き",
-    english: "Apple Butter Dorayaki",
-    chinese: "蘋果牛油銅鑼燒",
-    descriptionEn: "Two soft golden pancakes filled with apple compote and a light butter cream. The sweet apple flavour adds a fruity twist to this familiar Japanese treat.",
-    descriptionZh: "兩片金黃色鬆軟餅皮，夾着蘋果果蓉及淡淡牛油忌廉。清甜蘋果香為熟悉的日式銅鑼燒增添新口味。",
-    messageEn: "Sometimes, a little change is all you need.",
-    messageZh: "有時候，一點小小的改變，已經足夠。",
-    image: ""
-  },
+  {
+  day: 219,
+  date: "August 6",
+  japanese: "バナナカスタードスポンジケーキ",
+  english: "Banana Custard Sponge Cake",
+  chinese: "香蕉吉士海綿蛋糕",
+  descriptionEn: "Soft, airy sponge cake layered with smooth vanilla custard and slices of ripe banana. The delicate cake, creamy filling and naturally sweet fruit create a gentle, comforting dessert.",
+  descriptionZh: "鬆軟輕盈的海綿蛋糕，層層夾着幼滑雲呢拿吉士及熟香蕉片。柔軟蛋糕、香滑內餡與天然香甜的水果互相配合，帶來溫和而舒適的甜味。",
+  messageEn: "Sometimes, a little change is all you need.",
+  messageZh: "有時候，一點小小的改變，已經足夠。",
+  image: ""
+},
   {
     day: 220,
     date: "August 7",
@@ -2784,18 +2784,18 @@ window.birthSweets = [
     messageZh: "有些最美好的事物，總是靜靜地展現其美。",
     image: ""
   },
-    {
-    day: 233,
-    date: "August 20",
-    japanese: "くるみ味噌まんじゅう",
-    english: "Walnut Miso Manjū",
-    chinese: "合桃味噌饅頭",
-    descriptionEn: "A soft Japanese steamed bun filled with sweet miso paste and finely chopped walnuts. The gentle savoury-sweet filling is balanced by the nutty aroma.",
-    descriptionZh: "柔軟日式蒸饅頭，內餡以甜味噌及合桃碎製成，鹹甜交織，帶有溫和堅果香氣。",
-    messageEn: "Different flavours make life interesting.",
-    messageZh: "不同的味道，讓生活變得有趣。",
-    image: ""
-  },
+   {
+  day: 233,
+  date: "August 20",
+  japanese: "たい焼き饅頭",
+  english: "Taiyaki Manjū · Fish-shaped Japanese Bun",
+  chinese: "鯛魚燒形饅頭",
+  descriptionEn: "A small Japanese sweet bun shaped like a sea bream, inspired by the familiar taiyaki. Made with a soft, lightly golden dough and filled with sweet red bean paste, it combines a charming fish-shaped appearance with a tender, cake-like texture.",
+  descriptionZh: "以鯛魚造型製成的小巧日式饅頭，靈感來自經典鯛魚燒。外皮呈淡淡金黃色，質地柔軟，內裡包着香甜紅豆餡，造型可愛，口感鬆軟細緻。",
+  messageEn: "Different flavours make life interesting.",
+  messageZh: "不同的味道，讓生活變得有趣。",
+  image: ""
+},
   {
     day: 234,
     date: "August 21",
