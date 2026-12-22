@@ -1429,17 +1429,17 @@ window.birthSweets = [
     image: ""
   },
   {
-    day: 120,
-    date: "April 29",
-    japanese: "黒糖どら焼き",
-    english: "Brown Sugar Dorayaki",
-    chinese: "黑糖銅鑼燒",
-    descriptionEn: "Two soft, golden pancakes sandwiching a generous layer of sweet red bean paste, with brown sugar adding a mellow caramel aroma.",
-    descriptionZh: "兩片柔軟金黃的銅鑼燒餅皮夾着香甜紅豆餡，加入黑糖後帶有淡淡焦糖香。",
-    messageEn: "There is always room for another little beginning.",
-    messageZh: "人生總會有空間，讓另一個小小的開始出現。",
-    image: ""
-  },
+  day: 120,
+  date: "April 29",
+  japanese: "金平糖",
+  english: "Konpeitō · Japanese Sugar Candy",
+  chinese: "金平糖",
+  descriptionEn: "Traditional Japanese sugar candies with distinctive tiny star-shaped points. Each colourful crystal is slowly formed through layers of sugar, creating a delicate crunch and a simple, sweet flavour.",
+  descriptionZh: "日本傳統星形糖果，表面帶有細小突起，外形像一顆顆彩色小星星。經過層層裹糖慢慢製成，入口清脆，甜味簡單。",
+  messageEn: "There is always room for another little beginning.",
+  messageZh: "人生總會有空間，讓另一個小小的開始出現。",
+  image: ""
+},
   {
     day: 121,
     date: "April 30",
