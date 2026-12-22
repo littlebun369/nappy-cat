@@ -2091,11 +2091,11 @@ window.birthSweets = [
 {
   day: 175,
   date: "June 23",
-  japanese: "ほうじ茶どら焼き",
-  english: "Hojicha Dorayaki",
-  chinese: "焙茶銅鑼燒",
-  descriptionEn: "Two soft golden pancakes sandwiching a roasted-tea flavoured filling. The mellow tea aroma balances the sweetness of the fluffy cakes.",
-  descriptionZh: "兩片金黃色鬆軟餅皮，夾着焙茶風味餡料。茶香溫和，與微甜的蛋糕質感互相平衡。",
+  japanese: "ソフトクリーム",
+  english: "Japanese Soft-Serve Ice Cream",
+  chinese: "日式軟雪糕",
+  descriptionEn: "A smooth and creamy Japanese soft-serve ice cream, freshly swirled into a tall, delicate shape. Its light texture melts gently in the mouth and is often enjoyed in a crisp wafer cone.",
+  descriptionZh: "幼滑香濃的日式軟雪糕，以旋轉方式擠成柔美的高身雪糕形狀。質地輕柔，入口慢慢融化，通常配上香脆威化筒享用。",
   messageEn: "Slow down. There is no need to rush every moment.",
   messageZh: "放慢一點，並不是每一刻都需要急着向前。",
   image: ""
@@ -2319,11 +2319,11 @@ window.birthSweets = [
 {
   day: 194,
   date: "July 12",
-  japanese: "かぼちゃのモンブラン",
-  english: "Pumpkin Mont Blanc",
-  chinese: "南瓜蒙布朗",
-  descriptionEn: "A small cake topped with fine strands of smooth pumpkin cream. Beneath the golden topping are soft sponge cake and a light cream filling.",
-  descriptionZh: "小蛋糕上鋪滿細緻的南瓜忌廉，金黃色忌廉之下是鬆軟蛋糕及輕盈內餡，外觀柔和細膩。",
+  japanese: "かぼちゃ練切",
+  english: "Kabocha Nerikiri · Pumpkin Wagashi",
+  chinese: "南瓜練切",
+  descriptionEn: "A delicate Japanese wagashi made from smooth white bean paste blended with pumpkin. Hand-shaped into a little pumpkin, its gentle golden-orange colour and fine details capture the warmth of the autumn harvest.",
+  descriptionZh: "以細滑白豆沙混合南瓜製成的日式和菓子，經人手塑造成小南瓜造型。柔和的金橙色與細緻紋理，呈現秋日收成的溫暖氣息。",
   messageEn: "You can take your time becoming who you want to be.",
   messageZh: "你可以慢慢來，成為自己想成為的人。",
   image: ""
@@ -2403,11 +2403,11 @@ window.birthSweets = [
 {
   day: 201,
   date: "July 19",
-  japanese: "黒糖くず餅",
-  english: "Brown Sugar Kuzumochi",
-  chinese: "黑糖葛餅",
-  descriptionEn: "A chilled, translucent Japanese sweet with a soft, springy texture, served with brown sugar syrup. Its gentle sweetness makes it a refreshing treat.",
-  descriptionZh: "冰涼通透的日式葛餅，口感柔軟帶彈性，淋上香甜黑糖蜜，味道清甜而清爽。",
+  japanese: "扇形ういろう",
+  english: "Fan-Shaped Uirō",
+  chinese: "扇形外郎",
+  descriptionEn: "A traditional Japanese steamed sweet made from rice flour and sugar, shaped like a delicate folding fan. Its smooth, slightly chewy texture and gentle sweetness make it a simple yet elegant wagashi.",
+  descriptionZh: "以米粉及糖製成的日式傳統蒸糕，塑造成優雅的摺扇形狀。質地細滑帶點煙韌，甜味溫和，是簡約而雅緻的和菓子。",
   messageEn: "You don't need to have everything figured out today.",
   messageZh: "今天不需要把所有事情都想得清清楚楚。",
   image: ""
@@ -2427,11 +2427,11 @@ window.birthSweets = [
 {
   day: 203,
   date: "July 21",
-  japanese: "ブルーベリー水ようかん",
-  english: "Blueberry Mizu Yōkan",
-  chinese: "藍莓水羊羹",
-  descriptionEn: "A chilled, soft Japanese bean jelly with a gentle blueberry flavour. Its deep purple colour and smooth finish give a familiar sweet a fruity twist.",
-  descriptionZh: "冰涼柔軟的日式水羊羹，加入淡淡藍莓風味，呈深紫色澤，口感細滑，為傳統甜點增添果香變化。",
+  japanese: "フルーツ細工飴",
+  english: "Fruit-shaped Kōgei Ame · Japanese Artisan Candy",
+  chinese: "水果造型工藝糖",
+  descriptionEn: "Beautiful Japanese artisan candies carefully shaped by hand to resemble tiny fruits. Each piece features delicate colours and fine details, with a smooth, glossy finish that makes the sweets look like miniature works of art.",
+  descriptionZh: "日本傳統手工工藝糖，經人手細心塑造成各種迷你水果形狀。每顆糖果都有細緻色彩及造型，表面晶亮光滑，像一件件精巧的小藝術品。",
   messageEn: "Let yourself discover something new.",
   messageZh: "給自己一個機會，發現一些新的可能。",
   image: ""
@@ -2607,11 +2607,11 @@ window.birthSweets = [
 {
   day: 218,
   date: "August 5",
-  japanese: "かぼちゃどら焼き",
-  english: "Pumpkin Dorayaki",
-  chinese: "南瓜銅鑼燒",
-  descriptionEn: "Two fluffy golden pancakes filled with smooth pumpkin cream. Its mellow sweetness and soft texture make a cosy variation of the familiar Japanese treat.",
-  descriptionZh: "兩片金黃色鬆軟餅皮，夾着幼滑南瓜忌廉。甜味溫和，口感柔軟，為經典日式銅鑼燒帶來新變化。",
+  japanese: "細工飴",
+  english: "Saiku Ame · Japanese Artisan Candy",
+  chinese: "工藝糖",
+  descriptionEn: "Traditional Japanese artisan sugar candies shaped by hand into delicate flowers, animals and other decorative designs. Their vivid colours, glossy finish and intricate details turn each little sweet into a miniature work of art.",
+  descriptionZh: "日本傳統手工工藝糖，以糖料經人手塑造成花朵、動物及各種精巧圖案。色彩鮮明，表面晶亮，細節講究，每一顆都像一件迷你藝術品。",
   messageEn: "You are allowed to take the long way around.",
   messageZh: "你可以選擇自己的步伐，不必急着走捷徑。",
   image: ""
@@ -3181,17 +3181,17 @@ window.birthSweets = [
     image: ""
   },
   {
-    day: 266,
-    date: "September 22",
-    japanese: "栗のどら焼き",
-    english: "Chestnut Dorayaki",
-    chinese: "栗子銅鑼燒",
-    descriptionEn: "Two fluffy golden pancakes filled with chestnut paste and a little whipped cream. The soft cake and mellow nutty filling make a classic autumn combination.",
-    descriptionZh: "兩片金黃色鬆軟銅鑼燒餅皮，夾着栗子蓉及少量忌廉。蛋糕柔軟，栗香溫和，是經典秋日組合。",
-    messageEn: "Some moments are best enjoyed slowly.",
-    messageZh: "有些時刻，值得慢慢享受。",
-    image: ""
-  },
+  day: 266,
+  date: "September 22",
+  japanese: "金太郎飴",
+  english: "Kintarō Ame · Japanese Patterned Candy",
+  chinese: "金太郎飴",
+  descriptionEn: "Traditional Japanese hard candies made by stretching and cutting a long sugar cylinder. Each slice reveals the same colourful pattern, traditionally featuring the face of Kintarō. Bright, playful and beautifully detailed.",
+  descriptionZh: "日本傳統手工糖果，將長條糖料反覆拉伸及切割，每一片都呈現相同的彩色圖案，傳統上常見金太郎的臉孔。色彩鮮明，造型趣緻，展現細緻的手工技藝。",
+  messageEn: "Some moments are best enjoyed slowly.",
+  messageZh: "有些時刻，值得慢慢享受。",
+  image: ""
+},
   {
     day: 267,
     date: "September 23",
@@ -3204,18 +3204,18 @@ window.birthSweets = [
     messageZh: "以開放的心，迎接生活中的改變。",
     image: ""
   },
-    {
-    day: 268,
-    date: "September 24",
-    japanese: "かぼちゃのモンブランタルト",
-    english: "Pumpkin Mont Blanc Tart",
-    chinese: "南瓜蒙布朗撻",
-    descriptionEn: "A crisp pastry shell filled with smooth cream and topped with delicate strands of sweet pumpkin purée. A golden autumn dessert with a soft, creamy centre.",
-    descriptionZh: "香脆撻底盛載幼滑忌廉，再以細緻的南瓜蓉擠成絲狀作裝飾。金黃色的秋日甜品，內餡柔滑細膩。",
-    messageEn: "Give yourself room to grow.",
-    messageZh: "給自己一點空間，慢慢成長。",
-    image: ""
-  },
+ {
+  day: 268,
+  date: "September 24",
+  japanese: "紅葉練切",
+  english: "Momiji Nerikiri · Autumn Maple Leaf Wagashi",
+  chinese: "紅葉練切",
+  descriptionEn: "A delicate Japanese wagashi made from smooth white bean paste, carefully shaped by hand into a colourful autumn maple leaf. Its warm shades of red, orange and golden yellow capture the quiet beauty of the changing season.",
+  descriptionZh: "以細滑白豆沙製成的日式和菓子，經人手塑造成色彩繽紛的秋日楓葉形狀。紅、橙及金黃色調交織，呈現季節轉變時的寧靜之美。",
+  messageEn: "Give yourself room to grow.",
+  messageZh: "給自己一點空間，慢慢成長。",
+  image: ""
+},
   {
     day: 269,
     date: "September 25",
@@ -3384,18 +3384,18 @@ window.birthSweets = [
     messageZh: "容許自己重新開始，不需要為過去停留。",
     image: ""
   },
-  {
-    day: 283,
-    date: "October 9",
-    japanese: "柿の大福",
-    english: "Persimmon Daifuku",
-    chinese: "柿子大福",
-    descriptionEn: "Soft, stretchy mochi wrapped around a piece of ripe persimmon and smooth white bean paste. A seasonal Japanese sweet with a delicate fruity centre.",
-    descriptionZh: "柔軟煙韌的麻糬包裹熟柿子及幼滑白豆沙，果肉清甜，帶有秋季限定的細膩風味。",
-    messageEn: "Good things take the time they need.",
-    messageZh: "美好的事情，都有自己的時間。",
-    image: ""
-  },
+ {
+  day: 283,
+  date: "October 9",
+  japanese: "鶴の練切",
+  english: "Tsuru Nerikiri · Crane-shaped Wagashi",
+  chinese: "鶴形練切",
+  descriptionEn: "A refined Japanese wagashi made from smooth white bean paste, carefully shaped by hand into an elegant crane. Its delicate white form and fine details symbolise grace, longevity and good fortune in Japanese culture.",
+  descriptionZh: "以細滑白豆沙製成的日式和菓子，經人手塑造成優雅的仙鶴造型。潔白細緻的外形配上精巧紋理，在日本文化中象徵優雅、長壽與吉祥。",
+  messageEn: "Good things take the time they need.",
+  messageZh: "美好的事情，都有自己的時間。",
+  image: ""
+},
   {
     day: 284,
     date: "October 10",
