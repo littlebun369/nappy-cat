@@ -1008,18 +1008,18 @@ window.birthSweets = [
     messageZh: "生命的奧秘，不是一道等待解答的難題，而是一段需要親身體驗的旅程。",
     image: ""
   },
-  {
-    day: 85,
-    date: "March 25",
-    japanese: "ほうじ茶わらび餅",
-    english: "Hojicha Warabi Mochi",
-    chinese: "焙茶蕨餅",
-    descriptionEn: "Light brown, tea-infused translucent warabi mochi cut into small cubes and dusted with roasted soybean flour, offering a smooth texture and warm roasted hojicha aroma.",
-    descriptionZh: "帶有淺啡色茶香嘅半透明蕨餅，切成小方塊，撒上黃豆粉，口感柔滑，帶有焙茶烘焙香氣。",
-    messageEn: "Rest is part of moving forward.",
-    messageZh: "休息，也是繼續前進嘅一部分。",
-    image: ""
-  },
+ {
+  day: 85,
+  date: "March 25",
+  japanese: "桜練切",
+  english: "Sakura Nerikiri",
+  chinese: "櫻花練切",
+  descriptionEn: "A delicate Japanese wagashi made from smooth white bean paste, shaped by hand into a beautiful cherry blossom. Its soft pink petals and refined details celebrate the gentle beauty of spring.",
+  descriptionZh: "以細滑白豆沙製成的日式和菓子，經人手塑造成精緻櫻花形狀。柔和粉紅花瓣配上細膩裝飾，展現春日櫻花的優雅之美。",
+  messageEn: "Rest is part of moving forward.",
+  messageZh: "休息，也是繼續前進嘅一部分。",
+  image: ""
+},
     {
     day: 86,
     date: "March 26",
