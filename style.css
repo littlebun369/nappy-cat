@@ -1274,7 +1274,7 @@ background: radial-gradient(
   pointer-events: none;
 }
 
-/* Wind chime */
+/* Japanese wind chime (furin 風鈴) */
 
 .mochi-wind-chime {
   position: absolute;
@@ -1282,36 +1282,129 @@ background: radial-gradient(
   right: 75px;
   width: 45px;
   height: 95px;
+  transform-origin: 22px 0;
+  animation: furinSway 6s ease-in-out infinite alternate;
 }
 
+/* hanging cord with a small ring at the top */
 .wind-chime-string {
   position: absolute;
   top: 0;
   left: 22px;
-  height: 35px;
+  height: 21px;
   border-left: 1px solid #9B846B;
 }
-
-.wind-chime-bell {
+.wind-chime-string::before {
+  content: "";
   position: absolute;
-  top: 32px;
-  left: 10px;
-  width: 25px;
-  height: 30px;
-  background: #D8C6A9;
-  border: 1px solid #B9A486;
-  border-radius: 5px 5px 14px 14px;
+  top: -3px;
+  left: -4px;
+  width: 7px;
+  height: 7px;
+  border: 1px solid #9B846B;
+  border-radius: 50%;
+  box-sizing: border-box;
 }
 
+/* glass dome with a flared rim, painted with tiny dusty-rose flowers */
+.wind-chime-bell {
+  position: absolute;
+  top: 20px;
+  left: 7px;
+  width: 31px;
+  height: 27px;
+  box-sizing: border-box;
+  background:
+    radial-gradient(circle at 30% 62%, rgba(201,154,150,.75) 0 2px, transparent 2.6px),
+    radial-gradient(circle at 52% 48%, rgba(201,154,150,.75) 0 2px, transparent 2.6px),
+    radial-gradient(circle at 72% 64%, rgba(201,154,150,.75) 0 2px, transparent 2.6px),
+    radial-gradient(circle at 42% 78%, rgba(176,170,196,.7) 0 1.6px, transparent 2.2px),
+    radial-gradient(circle at 63% 80%, rgba(176,170,196,.7) 0 1.6px, transparent 2.2px),
+    linear-gradient(150deg, rgba(236,243,241,.96), rgba(191,210,207,.92) 55%, rgba(163,187,187,.95));
+  border: 1px solid #98B0AF;
+  border-radius: 50% 50% 7px 7px / 88% 88% 12% 12%;
+  box-shadow:
+    inset 4px 4px 6px rgba(255,255,255,.7),
+    inset -3px -2px 5px rgba(118,144,146,.28),
+    0 2px 4px rgba(88,75,62,.16);
+}
+
+/* the flared lip at the bottom of the bell */
+.wind-chime-bell::before {
+  content: "";
+  position: absolute;
+  left: -3px;
+  right: -3px;
+  bottom: -3px;
+  height: 5px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #B4C8C6, #8EA7A6);
+  border: 1px solid #8CA5A4;
+  box-sizing: border-box;
+}
+
+/* the little clapper (zetsu) hanging below the bell */
+.wind-chime-bell::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -17px;
+  width: 7px;
+  height: 17px;
+  transform: translateX(-50%);
+  background:
+    radial-gradient(circle at 50% 84%, #B99B7C 0 2.6px, transparent 3.2px),
+    linear-gradient(#9B846B, #9B846B) 50% 0 / 1px 12px no-repeat;
+}
+
+/* paper strip (tanzaku) with a swallow-tail cut and a brush stroke */
 .wind-chime-paper {
   position: absolute;
-  top: 61px;
-  left: 19px;
-  width: 8px;
-  height: 30px;
-  background: #E8D8BC;
-  border: 1px solid #C6B293;
-  border-radius: 2px;
+  top: 63px;
+  left: 18px;
+  width: 10px;
+  height: 31px;
+  background: linear-gradient(90deg, #EFDFD8, #E6D2CB);
+  border-radius: 1px;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 88%, 0 100%);
+  transform-origin: 50% 0;
+  animation: furinPaper 3.4s ease-in-out infinite alternate;
+}
+.wind-chime-paper::before {          /* brush-written characters */
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 5px;
+  width: 2px;
+  height: 17px;
+  transform: translateX(-50%);
+  background:
+    radial-gradient(circle at 50% 8%, #8B7A70 0 1.6px, transparent 2px),
+    linear-gradient(#8B7A70, #8B7A70) 50% 5px / 1.2px 6px no-repeat,
+    linear-gradient(#8B7A70, #8B7A70) 50% 13px / 1.2px 4px no-repeat;
+  opacity: .8;
+}
+.wind-chime-paper::after {           /* thin pink edge band at the top */
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 3px;
+  background: #D9B5AE;
+}
+
+@keyframes furinSway {
+  from { transform: rotate(-3.5deg); }
+  to   { transform: rotate(3.5deg); }
+}
+@keyframes furinPaper {
+  from { transform: rotate(7deg); }
+  to   { transform: rotate(-9deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mochi-wind-chime,
+  .wind-chime-paper { animation: none; }
 }
 
 /* Milk carton */
