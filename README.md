@@ -2,7 +2,7 @@
 
 ### A little space for quiet moments.
 
-Nappy Space is a little world created with a simple wish: to bring warmth, encouragement and comfort to those who may need them.
+Nap Nook is a little world created with a simple wish: to bring warmth, encouragement and comfort to those who may need them.
 
 Sometimes, the right words at the right moment can make a difference. A little courage, a gentle reminder, or simply a moment to feel understood.
 
