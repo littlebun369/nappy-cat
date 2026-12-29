@@ -1052,6 +1052,7 @@ window.backToBirthMonths = function () {
 };
 
 
+
 // Open Birthday Reading — 366 Birth Sweets
 window.openBirthdayReading = function () {
   if (!window.selectedBirthMonth || !window.selectedBirthDay) {
@@ -1069,7 +1070,6 @@ window.openBirthdayReading = function () {
 
   heading.textContent = month + " " + day;
 
-  // Find the matching birthday entry
   const item = (window.birthSweets || []).find(sweet =>
     sweet.date === month + " " + day
   );
@@ -1077,7 +1077,6 @@ window.openBirthdayReading = function () {
   if (!item) {
     result.textContent = "Birth sweet information is not available yet.";
   } else {
-    // Safely display text from the data file
     const safe = value => String(value || "").replace(/[&<>"']/g, char => ({
       "&": "&amp;",
       "<": "&lt;",
@@ -1086,16 +1085,13 @@ window.openBirthdayReading = function () {
       "'": "&#39;"
     })[char]);
 
-    // Generate the matching SVG illustration
     const artwork = typeof window.birthSweetArt === "function"
       ? window.birthSweetArt(item)
       : "";
 
     result.innerHTML = `
       <div class="birth-sweet-result">
-        <div class="birth-sweet-illustration">
-          ${artwork}
-        </div>
+        <div class="birth-sweet-illustration"></div>
 
         <h3>${safe(item.japanese)}</h3>
         <h4>${safe(item.english)}</h4>
@@ -1112,11 +1108,30 @@ window.openBirthdayReading = function () {
         </p>
       </div>
     `;
+
+    const illustration = result.querySelector(".birth-sweet-illustration");
+
+    // Try PNG first; use SVG if no image exists or PNG fails to load
+    if (item.image && item.image.trim() !== "") {
+      const img = document.createElement("img");
+
+      img.src = item.image;
+      img.alt = item.english || "Birth sweet illustration";
+
+      img.onerror = function () {
+        illustration.innerHTML = artwork;
+      };
+
+      illustration.appendChild(img);
+    } else {
+      illustration.innerHTML = artwork;
+    }
   }
 
   document.getElementById("birth-date-page").hidden = true;
   document.getElementById("birthday-reading-page").hidden = false;
 };
+
 
 
 
