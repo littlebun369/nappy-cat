@@ -226,7 +226,7 @@ window.birthSweets = [
     descriptionZh: "半透明嘅小方塊，口感清爽柔滑，通常配上黃豆粉及黑糖蜜，帶有簡單嘅日式風味。",
     messageEn: "Gentle days have their own beauty.",
     messageZh: "平靜嘅日子，同樣有佢獨特嘅美好。",
-    image: ""
+    image: "19_kuzumochi.png"
   },
   {
     day: 20,
