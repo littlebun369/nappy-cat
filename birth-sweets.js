@@ -531,11 +531,11 @@ window.birthSweets = [
   {
     day: 45,
     date: "February 14",
-    japanese: "ハート型マカロン",
-    english: "Heart-shaped Macaron",
-    chinese: "心形馬卡龍",
+    japanese: "マカロン",
+    english: "Pistachio Macaron",
+    chinese: "開心果馬卡龍",
     descriptionEn: "Small heart-shaped macarons in soft pink or pale rose shades, filled with sweet cream and featuring a delicate crisp shell with a soft centre.",
-    descriptionZh: "心形外殼嘅小馬卡龍，顏色可以係柔粉紅或淡玫瑰色，中間夾住香甜忌廉餡，外脆內軟。",
+    descriptionZh: "小馬卡龍，顏色可以係柔綠色，中間夾住香甜忌廉餡，外脆內軟。",
     messageEn: "Kindness makes every day a little sweeter.",
     messageZh: "善意，令每一天都多一點甜。",
     image: ""
