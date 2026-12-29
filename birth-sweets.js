@@ -178,7 +178,7 @@ window.birthSweets = [
     descriptionZh: "金黃色番薯切成小塊，炸至外層微脆，再裹上晶瑩嘅甜蜜糖漿，通常撒上黑芝麻。",
     messageEn: "Sweetness can grow from simple things.",
     messageZh: "甜美，可以由平凡嘅小事慢慢累積。",
-    image: ""
+    image: "images/birth-sweets/15_daigaku_imo.png"
   },
   {
     day: 16,
@@ -190,7 +190,7 @@ window.birthSweets = [
     descriptionZh: "柔軟潔白嘅麻糬包住一整個蜜柑，有時配上白豆沙，切開後可以見到鮮橙色嘅果肉。",
     messageEn: "Let a little sunshine brighten your day.",
     messageZh: "讓一點陽光，為今日添上色彩。",
-    image: ""
+    image: "images/birth-sweets/16_mikan_daifuku.png"
   },
   {
     day: 17,
@@ -202,7 +202,7 @@ window.birthSweets = [
     descriptionZh: "帶有淡淡茶啡色嘅滑嫩布甸，散發焙茶溫暖嘅烘焙香氣，味道柔和而帶一點茶香。",
     messageEn: "Find comfort in your own quiet moments.",
     messageZh: "喺屬於自己嘅寧靜時刻，尋找一點溫暖。",
-    image: ""
+    image: "images/birth-sweets/17_hojicha_pudding.png"
   },
   {
     day: 18,
@@ -214,7 +214,7 @@ window.birthSweets = [
     descriptionZh: "淡黃色蛋糕質地輕盈柔軟，入口帶有芝士香氣，切開時可以見到細緻蓬鬆嘅蛋糕組織。",
     messageEn: "Give yourself room to grow gently.",
     messageZh: "給自己一點空間，慢慢成長。",
-    image: ""
+    image: "images/birth-sweets/18_japanese_souffle_cheesecake.png"
   },
   {
     day: 19,
@@ -226,7 +226,7 @@ window.birthSweets = [
     descriptionZh: "半透明嘅小方塊，口感清爽柔滑，通常配上黃豆粉及黑糖蜜，帶有簡單嘅日式風味。",
     messageEn: "Gentle days have their own beauty.",
     messageZh: "平靜嘅日子，同樣有佢獨特嘅美好。",
-    image: "19_kuzumochi.png"
+    image: "images/birth-sweets/19_kuzumochi.png"
   },
   {
     day: 20,
@@ -238,7 +238,7 @@ window.birthSweets = [
     descriptionZh: "金黃色酥脆撻底，配上柔滑忌廉或卡士達醬，再整齊鋪滿鮮紅草莓，色彩鮮明又吸引。",
     messageEn: "Make room for little moments of delight.",
     messageZh: "為生活留一點位置，迎接小小喜悅。",
-    image: ""
+    image: "images/birth-sweets/20_strawberry_tart.png"
   },
   {
     day: 21,
@@ -250,7 +250,7 @@ window.birthSweets = [
     descriptionZh: "帶有灰黑色澤嘅幼滑雪糕，散發濃郁黑芝麻香氣，味道香醇，帶一點淡淡堅果風味。",
     messageEn: "It's not who I am underneath, but what I do that defines me.",
     messageZh: "定義我的，並不是我內心深處是誰，而是我所做的事。",
-    image: ""
+    image: "images/birth-sweets/21_black_sesame_ice_cream.png"
   },
   {
     day: 22,
