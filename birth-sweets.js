@@ -3346,7 +3346,7 @@ window.birthSweets = [
     descriptionZh: "焙茶香氣融入栗子忌廉，層層擠成細緻山形，底層配上輕柔海綿蛋糕。栗香濃郁，茶味溫和。",
     messageEn: "Make peace with the pace of your journey.",
     messageZh: "與自己的步伐和解，不必追趕別人。",
-    image: ""
+    image: "images/birth-sweets/279.png"
   },
   {
     day: 280,
