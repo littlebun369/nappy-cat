@@ -1051,20 +1051,73 @@ window.backToBirthMonths = function () {
 
 };
 
-// Open Birthday Reading
-window.openBirthdayReading = function () {
 
+// Open Birthday Reading — 366 Birth Sweets
+window.openBirthdayReading = function () {
   if (!window.selectedBirthMonth || !window.selectedBirthDay) {
     alert("Please select your birthday first.");
     return;
   }
 
+  const month = window.selectedBirthMonth;
+  const day = window.selectedBirthDay;
+
+  const heading = document.getElementById("birthday-reading-heading");
+  const result = document.getElementById("birth-sweets-result");
+
+  if (!heading || !result) return;
+
+  heading.textContent = month + " " + day;
+
+  // Find the matching birthday entry
+  const item = (window.birthSweets || []).find(sweet =>
+    sweet.date === month + " " + day
+  );
+
+  if (!item) {
+    result.textContent = "Birth sweet information is not available yet.";
+  } else {
+    // Safely display text from the data file
+    const safe = value => String(value || "").replace(/[&<>"']/g, char => ({
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#39;"
+    })[char]);
+
+    // Generate the matching SVG illustration
+    const artwork = typeof window.birthSweetArt === "function"
+      ? window.birthSweetArt(item)
+      : "";
+
+    result.innerHTML = `
+      <div class="birth-sweet-result">
+        <div class="birth-sweet-illustration">
+          ${artwork}
+        </div>
+
+        <h3>${safe(item.japanese)}</h3>
+        <h4>${safe(item.english)}</h4>
+        <p class="birth-sweet-chinese">${safe(item.chinese)}</p>
+
+        <p>${safe(item.descriptionEn)}</p>
+        <p lang="zh-Hant">${safe(item.descriptionZh)}</p>
+
+        <p class="birth-sweet-message">
+          <strong>${safe(item.messageEn)}</strong>
+        </p>
+        <p class="birth-sweet-message story-zh" lang="zh-Hant">
+          ${safe(item.messageZh)}
+        </p>
+      </div>
+    `;
+  }
+
   document.getElementById("birth-date-page").hidden = true;
   document.getElementById("birthday-reading-page").hidden = false;
-
-  document.getElementById("birthday-reading-heading").textContent =
-    window.selectedBirthMonth + " " + window.selectedBirthDay;
 };
+
 
 
 // Back to Birthday Dates
