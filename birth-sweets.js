@@ -435,11 +435,11 @@ window.birthSweets = [
   {
     day: 37,
     date: "February 6",
-    japanese: "白玉あんみつ",
-    english: "Shiratama Anmitsu",
-    chinese: "白玉寒天水果甜品",
-    descriptionEn: "A refreshing assortment of translucent agar jelly, soft shiratama rice dumplings, sweet red beans and fruit, finished with a drizzle of rich brown sugar syrup.",
-    descriptionZh: "透明寒天配上柔軟白玉糰子、紅豆及水果，再淋上黑糖蜜，色彩豐富又清爽。",
+    japanese: "フルーツタルト",
+    english: "Fruit Tart",
+    chinese: "雜果撻",
+    descriptionEn: "A crisp golden tart shell filled with smooth cream or custard, neatly topped with fresh bright fruits for an appealing, colourful finish.",
+    descriptionZh: "金黃色酥脆撻底，配上柔滑忌廉或卡士達醬，再整齊鋪滿鮮色，色彩鮮明雜果又吸引。",
     messageEn: "Make every little moment a colourful one.",
     messageZh: "讓每個細小時刻，都添上一點色彩。",
     image: ""
