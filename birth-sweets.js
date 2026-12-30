@@ -994,7 +994,7 @@ window.birthSweets = [
     descriptionZh: "以白色或淡粉紅色外皮製成嘅小兔子造型饅頭，內裡包住甜紅豆餡，外形圓潤柔和。",
     messageEn: "Keep a little wonder in your everyday life.",
     messageZh: "讓日常生活，保留一點好奇與驚喜。",
-    image: "images/birth-sweets/83_Manjū.png"
+    image: "images/birth-sweets/83.png"
   },
   {
     day: 84,
