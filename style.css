@@ -3691,7 +3691,7 @@ document.querySelectorAll("[data-curious-story]").forEach((button) => {
 }
 
 .door-illus {
-  width: 82px;
+  width: 100px;
   height: 82px;
   display: flex;
   align-items: center;
