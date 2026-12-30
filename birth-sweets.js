@@ -1551,14 +1551,14 @@ window.birthSweets = [
   {
     day: 130,
     date: "May 9",
-    japanese: "ゆずマカロン",
-    english: "Yuzu Macaron",
-    chinese: "柚子馬卡龍",
-    descriptionEn: "Delicate almond meringue shells sandwiching a fragrant yuzu cream. A crisp outer shell meets a soft centre with a fresh citrus finish.",
-    descriptionZh: "細緻杏仁蛋白餅夾着柚子忌廉，外殼輕脆，內餡柔軟，帶有清新的柑橘香。",
+    japanese: "ローズマカロン",
+    english: "Rose Macaron",
+    chinese: "玫瑰馬卡龍",
+    descriptionEn: "Delicate almond meringue shells sandwiching a fragrant rose cream. A crisp outer shell meets a soft centre with a fresh flower finish.",
+    descriptionZh: "細緻杏仁蛋白餅夾着玫瑰忌廉，外殼輕脆，內餡柔軟，帶有清新的花香。",
     messageEn: "Let a little freshness into your thoughts.",
     messageZh: "讓思緒也透透氣，迎接一點新鮮感。",
-    image: ""
+    image: "images/birth-sweets/130_Rose_ Macaron.png"
   },
   {
     day: 131,
