@@ -670,7 +670,7 @@ window.birthSweets = [
     descriptionZh: "深綠色嘅濃厚抹茶甜點，切成整齊長方形，質地細滑綿密，帶有濃郁茶香。",
     messageEn: "Enjoy the richness of your own journey.",
     messageZh: "細味屬於自己嘅人生旅程。",
-    image: ""
+    image: "images/birth-sweets/56_Terrine.png"
   },
     {
     day: 57,
@@ -682,7 +682,7 @@ window.birthSweets = [
     descriptionZh: "薄薄嘅金黃色班戟皮包住鮮草莓、忌廉及水果，摺成柔軟嘅三角形或圓筒形。",
     messageEn: "Make room for something lovely today.",
     messageZh: "今日，為一件美好嘅事留一點空間。",
-    image: ""
+    image: "images/birth-sweets/57_Crêpe.png"
   },
   {
   day: 58,
@@ -706,7 +706,7 @@ window.birthSweets = [
     descriptionZh: "柔軟嘅班戟皮包住香蕉片及朱古力醬，再配上忌廉，呈現金黃、奶白及啡色嘅層次。",
     messageEn: "Take a little pause and enjoy the moment.",
     messageZh: "停一停，享受眼前呢一刻。",
-    image: ""
+    image: "images/birth-sweets/59_Banana_Crêpe.png"
   },
   {
     day: 60,
@@ -982,7 +982,7 @@ window.birthSweets = [
     descriptionZh: "金黃色酥脆撻底，鋪上香蕉片及焦糖醬，再配上柔滑忌廉，呈現金黃與焦糖啡色嘅層次。",
     messageEn: "Sweet moments are worth slowing down for.",
     messageZh: "值得為美好嘅時刻，放慢腳步。",
-    image: ""
+    image: "images/birth-sweets/82_Tart.png"
   },
   {
     day: 83,
@@ -994,7 +994,7 @@ window.birthSweets = [
     descriptionZh: "以白色或淡粉紅色外皮製成嘅小兔子造型饅頭，內裡包住甜紅豆餡，外形圓潤柔和。",
     messageEn: "Keep a little wonder in your everyday life.",
     messageZh: "讓日常生活，保留一點好奇與驚喜。",
-    image: ""
+    image: "images/birth-sweets/83_Manjū.png"
   },
   {
     day: 84,
@@ -1006,7 +1006,7 @@ window.birthSweets = [
     descriptionZh: "金黃色酥皮層層相疊，中間夾着幼滑雲呢拿忌廉。外層香脆，內餡柔滑，口感有層次。",
     messageEn: "The mystery of life isn't a problem to solve, but a reality to experience.",
     messageZh: "生命的奧秘，不是一道等待解答的難題，而是一段需要親身體驗的旅程。",
-    image: ""
+    image: "images/birth-sweets/84_Napoleon.png"
   },
  {
   day: 85,
