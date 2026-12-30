@@ -685,17 +685,17 @@ window.birthSweets = [
     image: ""
   },
   {
-    day: 58,
-    date: "February 27",
-    japanese: "みたらしきなこ団子",
-    english: "Mitarashi Kinako Dango",
-    chinese: "蜜汁黃豆粉糰子",
-    descriptionEn: "Soft white rice dumplings threaded onto a skewer, coated with a glossy sweet soy glaze and finished with golden roasted soybean flour.",
-    descriptionZh: "柔軟嘅白色糰子串成一串，淋上微亮嘅甜醬油蜜汁，再撒上金黃色黃豆粉。",
-    messageEn: "Life is made sweeter by little discoveries.",
-    messageZh: "生活嘅甜味，往往藏喺細小嘅發現之中。",
-    image: ""
-  },
+  day: 58,
+  date: "February 27",
+  japanese: "三色団子",
+  english: "Sanshoku Dango · Three-Colour Dango",
+  chinese: "三色糰子",
+  descriptionEn: "Three soft, chewy rice dumplings in pink, green and white, threaded together on a skewer. Their gentle colours and lightly sweet flavour make them a familiar Japanese springtime treat.",
+  descriptionZh: "三粒柔軟煙韌嘅白玉糰子串成一串，分別呈粉紅色、綠色及白色，色彩柔和，帶有淡淡甜味，係日本常見嘅春日甜點。",
+  messageEn: "Life is made sweeter by little discoveries.",
+  messageZh: "生活嘅甜味，往往藏喺細小嘅發現之中。",
+  image: ""
+}, 
   {
     day: 59,
     date: "February 28",
