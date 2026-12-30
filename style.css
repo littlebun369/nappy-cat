@@ -3704,7 +3704,7 @@ document.querySelectorAll("[data-curious-story]").forEach((button) => {
   overflow: visible;
 }
 
-@media (max-width: 520px) {
+@media (max-width: 620px) {
   .cycle-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     max-width: 320px;
