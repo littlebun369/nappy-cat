@@ -2434,7 +2434,7 @@ window.birthSweets = [
   descriptionZh: "日本傳統手工工藝糖，經人手細心塑造成各種迷你水果形狀。每顆糖果都有細緻色彩及造型，表面晶亮光滑，像一件件精巧的小藝術品。",
   messageEn: "Let yourself discover something new.",
   messageZh: "給自己一個機會，發現一些新的可能。",
-  image: ""
+  image: "images/birth-sweets/203_Candy.png"
 },
 {
   day: 204,
@@ -2926,7 +2926,7 @@ window.birthSweets = [
     descriptionZh: "柔軟蒸蛋糕加入粒粒香甜栗子，呈溫暖金黃色，栗香淡雅，帶着初秋的氣息。",
     messageEn: "Every ending makes room for another beginning.",
     messageZh: "每一個結束，都為另一個開始騰出空間。",
-    image: ""
+    image: "images/birth-sweets/244_Steamed.png"
   },
   {
     day: 245,
@@ -3970,7 +3970,7 @@ window.birthSweets = [
     descriptionZh: "層層香脆酥皮夾着幼滑烤番薯忌廉，表面輕輕灑上糖霜，呈現金黃色的細緻層次。",
     messageEn: "Take pride in how far you have come.",
     messageZh: "為自己一路走來的努力感到驕傲。",
-    image: ""
+    image: "images/birth-sweets/331_Potato.png"
   },
   {
     day: 332,
