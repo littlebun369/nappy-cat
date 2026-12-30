@@ -346,7 +346,7 @@ window.birthSweets = [
     descriptionZh: "柔軟嘅三角形米粉甜點，通常包住甜紅豆餡，外層可以撒上肉桂粉，帶有淡淡香氣。",
     messageEn: "Softness is also a kind of strength.",
     messageZh: "柔軟，都可以係一種力量。",
-    image: ""
+    image: "images/birth-sweets/29_Nama_Yatsuhashi.png"
   },
   {
     day: 30,
