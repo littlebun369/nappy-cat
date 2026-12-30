@@ -286,7 +286,7 @@ window.birthSweets = [
     descriptionZh: "金黃色酥皮包住甜香嘅蘋果餡，切開後可以見到柔軟嘅蘋果片，有時會加入少許肉桂。",
     messageEn: "Let warmth find its way into your day.",
     messageZh: "願一點溫暖，悄悄走進你嘅生活。",
-    image: "images/birth-sweets/24.png"
+    image: "images/birth-sweets/24_Apple_Pie.png"
   },
   {
     day: 25,
@@ -298,7 +298,7 @@ window.birthSweets = [
     descriptionZh: "圓鼓鼓嘅金黃色泡芙外殼，內裡填滿柔滑卡士達忌廉，外層可以撒上薄薄糖霜。",
     messageEn: "Leave room for a pleasant surprise.",
     messageZh: "為生活留一點空間，迎接意想不到嘅驚喜。",
-    image: "images/birth-sweets/25.png"
+    image: "images/birth-sweets/25_Choux_Cream.png"
   },
     {
     day: 26,
@@ -442,7 +442,7 @@ window.birthSweets = [
     descriptionZh: "金黃色酥脆撻底，配上柔滑忌廉或卡士達醬，再整齊鋪滿鮮色，色彩鮮明雜果又吸引。",
     messageEn: "Make every little moment a colourful one.",
     messageZh: "讓每個細小時刻，都添上一點色彩。",
-    image: "images/birth-sweets/37.png"
+    image: "images/birth-sweets/37_Fruit_Tart.png"
   },
   {
     day: 38,
@@ -538,7 +538,7 @@ window.birthSweets = [
     descriptionZh: "小馬卡龍，顏色可以係柔綠色，中間夾住香甜忌廉餡，外脆內軟。",
     messageEn: "Kindness makes every day a little sweeter.",
     messageZh: "善意，令每一天都多一點甜。",
-    image: "images/birth-sweets/45.png"
+    image: "images/birth-sweets/45_Pistachio_Macaron.png"
   },
   {
     day: 46,
@@ -814,7 +814,7 @@ window.birthSweets = [
     descriptionZh: "貝殼形嘅小蛋糕，呈現柔和金黃色，加入櫻花風味，外層微微香脆，內裡鬆軟。",
     messageEn: "Your little moments matter too.",
     messageZh: "屬於你嘅細小時刻，同樣重要。",
-    image: "images/birth-sweets/68.png"
+    image: "images/birth-sweets/68_Sakura_Madeleine.png"
   },
   {
     day: 69,
@@ -1894,7 +1894,7 @@ window.birthSweets = [
     descriptionZh: "香脆牛油撻皮盛着幼滑芝士餡，再放上新鮮藍莓，奶香與果香互相配合。",
     messageEn: "Make time for the things that make you feel alive.",
     messageZh: "為那些令你感受到生活樂趣的事情，留一點時間。",
-    image: "images/birth-sweets/158.png"
+    image: "images/birth-sweets/158_Blueberry_Cheese_Tart.png"
   },
   {
     day: 159,
@@ -2782,7 +2782,7 @@ window.birthSweets = [
     descriptionZh: "香脆牛油撻皮配上杏仁忌廉，再鋪上薄切日本雪梨。雪梨經過輕輕烘焗後變得柔軟，散發清雅果香。",
     messageEn: "Some of the best things are quietly beautiful.",
     messageZh: "有些最美好的事物，總是靜靜地展現其美。",
-    image: "images/birth-sweets/232.png"
+    image: "images/birth-sweets/232_Pear_Tart.png"
   },
    {
   day: 233,
@@ -3346,7 +3346,7 @@ window.birthSweets = [
     descriptionZh: "焙茶香氣融入栗子忌廉，層層擠成細緻山形，底層配上輕柔海綿蛋糕。栗香濃郁，茶味溫和。",
     messageEn: "Make peace with the pace of your journey.",
     messageZh: "與自己的步伐和解，不必追趕別人。",
-    image: "images/birth-sweets/279.png"
+    image: "images/birth-sweets/279_Hojicha_Chestnut_Mont_Blanc.png"
   },
   {
     day: 280,
@@ -3874,7 +3874,7 @@ window.birthSweets = [
     descriptionZh: "以蜜柑汁調製的冰凍忌廉甜品，口感輕盈細滑，表面配上新鮮蜜柑果肉，清新醒胃。",
     messageEn: "Even a small change can bring fresh energy.",
     messageZh: "即使只是小小改變，也能為生活帶來新動力。",
-    image: "images/birth-sweets/323.png"
+    image: "images/birth-sweets/323_Mandarin_Bavarois.png"
   },
   {
     day: 324,
