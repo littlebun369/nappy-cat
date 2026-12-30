@@ -682,7 +682,7 @@ window.birthSweets = [
     descriptionZh: "薄薄嘅金黃色班戟皮包住鮮草莓、忌廉及水果，摺成柔軟嘅三角形或圓筒形。",
     messageEn: "Make room for something lovely today.",
     messageZh: "今日，為一件美好嘅事留一點空間。",
-    image: "images/birth-sweets/57.png"
+    image: "images/birth-sweets/57_strawberry.png"
   },
   {
   day: 58,
@@ -706,7 +706,7 @@ window.birthSweets = [
     descriptionZh: "柔軟嘅班戟皮包住香蕉片及朱古力醬，再配上忌廉，呈現金黃、奶白及啡色嘅層次。",
     messageEn: "Take a little pause and enjoy the moment.",
     messageZh: "停一停，享受眼前呢一刻。",
-    image: "images/birth-sweets/59.png"
+    image: "images/birth-sweets/59_banana.png"
   },
   {
     day: 60,
@@ -994,7 +994,7 @@ window.birthSweets = [
     descriptionZh: "以白色或淡粉紅色外皮製成嘅小兔子造型饅頭，內裡包住甜紅豆餡，外形圓潤柔和。",
     messageEn: "Keep a little wonder in your everyday life.",
     messageZh: "讓日常生活，保留一點好奇與驚喜。",
-    image: "images/birth-sweets/83.png"
+    image: "images/birth-sweets/83_rabbit.png"
   },
   {
     day: 84,
