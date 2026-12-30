@@ -322,7 +322,7 @@ window.birthSweets = [
     descriptionZh: "柔滑嘅淡綠色雪糕，帶有抹茶獨特嘅茶香及微微甘苦，通常以雪糕球形式盛載。",
     messageEn: "Find your balance in the little things.",
     messageZh: "喺生活嘅小細節之中，找到屬於自己嘅平衡。",
-    image: ""
+    image: "images/birth-sweets/27_matcha_icecream.png"
   },
   {
     day: 28,
