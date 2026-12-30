@@ -262,7 +262,7 @@ window.birthSweets = [
     descriptionZh: "金黃色或淺啡色嘅栗子忌廉，層層擠喺蛋糕或酥脆底座上，頂部通常放上一小粒栗子。",
     messageEn: "Every little layer adds something special.",
     messageZh: "每一層細小嘅累積，都有佢獨特嘅意義。",
-    image: ""
+    image: "images/birth-sweets/22_mont_blanc.png"
   },
   {
     day: 23,
