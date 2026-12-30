@@ -3311,8 +3311,8 @@ document.querySelectorAll("[data-curious-story]").forEach((button) => {
 
 .birth-bookshelf {
   position: absolute;
-  left: 35px;
-  bottom: 100px;
+  left: 75px;
+  bottom: 110px;
   width: 66px;
   height: 84px;
   background: #c3a987;
