@@ -3643,3 +3643,15 @@ document.querySelectorAll("[data-curious-story]").forEach((button) => {
   color: #8e795f;
   text-align: center;
 }
+
+    /* 所有甜點圖（PNG）都收入同 SVG 一樣嘅框，唔變形 */
+#birth-book-page img,
+.birth-sweet-art img {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  aspect-ratio: 320 / 220;
+  object-fit: contain;
+  margin: 0 auto;
+}
