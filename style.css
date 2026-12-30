@@ -3691,7 +3691,7 @@ document.querySelectorAll("[data-curious-story]").forEach((button) => {
 }
 
 .door-illus {
-  width: 100px;
+  width: 120px;
   height: 82px;
   display: flex;
   align-items: center;
@@ -3709,67 +3709,3 @@ document.querySelectorAll("[data-curious-story]").forEach((button) => {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     max-width: 320px;
   }
-}
-    .reading-corner {
-  display: flex;
-  justify-content: center;
-  padding: 16px 0;
-}
-
-.birth-bookshelf {
-  display: inline-flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-.birth-book {
-  appearance: none;
-  background: #fdfbf7;
-  border: 1.5px solid #dfd6cb;
-  border-radius: 14px 14px 6px 6px;
-  padding: 10px 14px 8px;
-  cursor: pointer;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 4px;
-  box-shadow: 0 6px 14px rgba(109, 97, 85, 0.05);
-  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
-}
-
-.birth-book:hover {
-  transform: translateY(-3px);
-  border-color: #c8baa8;
-  box-shadow: 0 10px 20px rgba(109, 97, 85, 0.09);
-}
-
-.book-art {
-  width: 84px;
-  height: 66px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.book-art svg {
-  width: 100%;
-  height: 100%;
-  overflow: visible;
-}
-
-.birth-book-title {
-  font-family: Georgia, serif;
-  font-size: 12px;
-  letter-spacing: 0.6px;
-  color: #6d6155;
-}
-
-.bookshelf-base {
-  width: 128px;
-  height: 8px;
-  background: #dfd4c5;
-  border: 1.5px solid #c6b7a4;
-  border-radius: 4px;
-  margin-top: 2px;
-  box-shadow: 0 3px 0 rgba(143, 128, 114, 0.14);
-}
