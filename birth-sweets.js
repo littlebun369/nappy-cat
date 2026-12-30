@@ -718,7 +718,7 @@ window.birthSweets = [
     descriptionZh: "以四葉草作造型嘅小蛋糕，配上柔和綠色忌廉及輕盈蛋糕層，象徵特別日子裡嘅小幸運。",
     messageEn: "Some days are rare. Make this one yours.",
     messageZh: "有些日子難得一遇，好好享受屬於自己嘅一天。",
-    image: ""
+    image: "images/birth-sweets/60_Clover.png"
   },
   {
     day: 61,
@@ -1234,7 +1234,7 @@ window.birthSweets = [
     descriptionZh: "一層層烘烤而成的年輪蛋糕，外層裹上幼滑朱古力，每一片都能看見細緻的環形紋理。",
     messageEn: "Every layer of your journey has its own meaning.",
     messageZh: "人生每一個階段，都有它自己的意義。",
-    image: ""
+    image: "images/birth-sweets/103_Baumkuchen.png"
   },
   {
     day: 104,
@@ -1246,7 +1246,7 @@ window.birthSweets = [
     descriptionZh: "柔軟白玉糰子配上繽紛時令水果，再加入清甜糖水，色彩豐富，清爽可口。",
     messageEn: "Make space for colour, curiosity and new experiences.",
     messageZh: "為色彩、好奇心和新體驗，留一點空間。",
-    image: ""
+    image: "images/birth-sweets/104_Punch.png"
   },
   {
     day: 105,
@@ -1258,7 +1258,7 @@ window.birthSweets = [
     descriptionZh: "加入焙茶粉製成的法式牛油酥餅，口感鬆脆易碎，帶有淡淡烘焙茶香。",
     messageEn: "Sometimes a quiet pause is all you need.",
     messageZh: "有時候，安靜地停一停，就已經足夠。",
-    image: ""
+    image: "images/birth-sweets/105_Butter.png"
   },
     {
     day: 106,
@@ -1270,7 +1270,7 @@ window.birthSweets = [
     descriptionZh: "以山藥、米粉及糖製成嘅日式傳統蒸糕，呈淡白色，質地鬆軟細緻，帶有自然清甜。",
     messageEn: "You can begin again, one little step at a time.",
     messageZh: "每一次重新開始，都可以由一小步做起。",
-    image: ""
+    image: "images/birth-sweets/106_Karukan.png"
   },
   {
     day: 107,
@@ -1834,7 +1834,7 @@ window.birthSweets = [
     descriptionZh: "透明啫喱上放滿藍、紫及粉紅色小啫喱粒，模仿繡球花的花瓣，外觀清麗。",
     messageEn: "Let yourself bloom in your own way.",
     messageZh: "用自己的方式，慢慢綻放。",
-    image: ""
+    image: "images/birth-sweets/153_Jelly.png"
   },
   {
     day: 154,
