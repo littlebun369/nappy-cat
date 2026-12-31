@@ -361,7 +361,7 @@ window.birthSweets = [
     image: "images/birth-sweets/30_Pumpkin.png"
   },
   {
-    day: 31,
+    day: 31, 
     date: "January 31",
     japanese: "コーヒーゼリー",
     english: "Coffee Jelly",
