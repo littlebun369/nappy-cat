@@ -1,4 +1,4 @@
-window.birthSweets = [
+window.birthSweets = [ 
   {
     day: 1,
     date: "January 1",
