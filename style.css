@@ -3656,4 +3656,296 @@ document.querySelectorAll("[data-curious-story]").forEach((button) => {
   margin: 0 auto;
 }
 
+    /* =========================================================
+   366 Days — Birth Book : appearance only
+   Add at the END of style.css. No HTML or JS logic is changed.
+   ========================================================= */
+
+#birth-book-page {
+  --bk-ink: #6f6256;
+  --bk-soft: #9a8d80;
+  --bk-paper: #fbf6ec;
+  --bk-line: #e3d8c6;
+  --bk-gold: #c9ad7d;
+  --bk-plum: #8d6b73;
+  --bk-plum2: #75565f;
+  --bk-sage: #a9b7a0;
+  --dt: #dfe6d8;      /* month tint (light)  */
+  --dc: #84976f;      /* month colour (deep) */
+
+  position: relative;
+  max-width: 520px;
+  margin: 20px auto 8px;
+  padding: 22px 16px 24px;
+  text-align: center;
+  color: var(--bk-ink);
+  background: linear-gradient(180deg, var(--bk-paper), #f5eddf);
+  border: 1px solid var(--bk-line);
+  border-radius: 24px;
+  box-shadow:
+    0 12px 28px rgba(110, 90, 70, .13),
+    inset 0 0 0 5px rgba(255, 255, 255, .6),
+    inset 0 0 0 6px rgba(201, 173, 125, .38);
+}
+
+#birth-book-page > div:not([hidden]) { animation: birthPageIn .45s ease; }
+@keyframes birthPageIn { from { opacity: 0; transform: translateY(10px); } }
+
+#birth-book-page h2 {
+  margin: 6px 0 4px;
+  font-weight: normal;
+  letter-spacing: 3px;
+  color: #6a5b50;
+}
+#birth-book-page .eyebrow {
+  margin: 0;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: var(--bk-soft);
+}
+#birth-book-page p { line-height: 1.7; }
+#birth-book-page p[lang="zh-Hant"] { color: var(--bk-soft); font-size: 13px; margin: 2px 0 12px; }
+
+/* ----- buttons ----- */
+#birth-book-page > div > button {
+  margin: 6px 4px 0;
+  padding: 10px 20px;
+  border: 1px solid var(--bk-gold);
+  border-radius: 999px;
+  background: rgba(255, 253, 248, .7);
+  color: var(--bk-ink);
+  font: inherit;
+  font-size: 13px;
+  letter-spacing: .5px;
+  cursor: pointer;
+  transition: transform .2s, background .2s, box-shadow .2s;
+}
+#birth-book-page > div > button:hover { transform: translateY(-2px); background: #fffdf8; box-shadow: 0 5px 12px rgba(110, 90, 70, .14); }
+#birth-book-page > div > button[onclick*="showBirthMonths"],
+#birth-book-page > div > button[onclick*="openBirthdayReading"] {
+  border-color: #b9975f;
+  background: linear-gradient(145deg, #f3e0b2, #dcc085);
+  color: #5c4a2e;
+  box-shadow: 0 3px 0 #b9975f;
+}
+#birth-book-page button:focus-visible { outline: 2px solid var(--bk-plum); outline-offset: 3px; }
+
+/* ----- 1. the cover: a little cloth-bound book ----- */
+#birth-book-cover {
+  position: relative;
+  margin: 4px 6px 12px;
+  padding: 34px 22px 30px 30px;
+  border-radius: 6px 16px 16px 6px;
+  background: linear-gradient(145deg, #9a7a82, var(--bk-plum) 55%, var(--bk-plum2));
+  color: #fbf1e2;
+  box-shadow:
+    inset 11px 0 0 rgba(255, 255, 255, .1),
+    inset 13px 0 0 rgba(60, 35, 40, .22),
+    0 10px 20px rgba(90, 60, 60, .25);
+}
+#birth-book-cover::before {                  /* gold frame */
+  content: "";
+  position: absolute;
+  inset: 12px 12px 12px 26px;
+  border: 1.5px solid rgba(233, 208, 150, .75);
+  border-radius: 3px 10px 10px 3px;
+  pointer-events: none;
+}
+#birth-book-cover::after {                   /* ribbon bookmark */
+  content: "";
+  position: absolute;
+  right: 34px;
+  bottom: -14px;
+  width: 17px;
+  height: 48px;
+  background: var(--bk-sage);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
+}
+#birth-book-cover .eyebrow { color: #e8d4a0; }
+#birth-book-cover h2 {
+  font-size: 36px;
+  letter-spacing: 5px;
+  background: linear-gradient(120deg, #fff0c8, #e8d092 38%, #fff6d8 58%, #d9bd7a);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+#birth-book-cover p { color: #f1e3d0; }
+#birth-book-cover p[lang="zh-Hant"] { color: #e6d2bc; }
+.birth-cover-symbol {
+  display: grid;
+  place-items: center;
+  width: 78px;
+  height: 78px;
+  margin: 14px auto;
+  border-radius: 50%;
+  font-size: 38px;
+  background: radial-gradient(circle at 35% 30%, #fff7e6, #ecd9b0);
+  border: 2px solid #d9bd7a;
+  box-shadow: 0 0 0 5px rgba(233, 208, 150, .25), inset 0 3px 6px rgba(255, 255, 255, .6), 0 6px 12px rgba(50, 25, 30, .3);
+}
+#birth-book-cover > button { position: relative; z-index: 1; }
+#birth-book-cover > button:not([onclick*="showBirthMonths"]) {
+  background: transparent;
+  color: #f4e6d2;
+  border-color: rgba(233, 208, 150, .7);
+}
+#birth-book-cover > button:not([onclick*="showBirthMonths"]):hover { background: rgba(255, 255, 255, .12); }
+
+/* ----- 2. months: twelve little tiles, one colour per month ----- */
+.birth-month-grid {
+  counter-reset: bm;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 16px 0 12px;
+}
+#birth-book-page .birth-month-grid button {
+  counter-increment: bm;
+  position: relative;
+  padding: 24px 4px 14px;
+  border: 1px solid var(--mt2);
+  border-radius: 16px;
+  background: linear-gradient(180deg, var(--mt), #fffdf8 135%);
+  color: #655a4f;
+  font: inherit;
+  font-size: 14px;
+  letter-spacing: .5px;
+  cursor: pointer;
+  box-shadow: 0 3px 0 var(--mt2);
+  transition: transform .2s, box-shadow .2s;
+}
+#birth-book-page .birth-month-grid button::before {      /* 01, 02, 03... */
+  content: counter(bm, decimal-leading-zero);
+  position: absolute;
+  top: 8px;
+  left: 0;
+  right: 0;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--mc);
+}
+#birth-book-page .birth-month-grid button::after {       /* little line under the name */
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 6px;
+  width: 20px;
+  height: 2px;
+  margin-left: -10px;
+  border-radius: 2px;
+  background: var(--mc);
+  opacity: .55;
+}
+#birth-book-page .birth-month-grid button:hover { transform: translateY(-3px); box-shadow: 0 6px 0 var(--mt2), 0 10px 14px rgba(110, 90, 70, .12); }
+.birth-month-grid button:nth-child(1)  { --mt:#e3ebf0; --mt2:#c5d4de; --mc:#7f98ab; }
+.birth-month-grid button:nth-child(2)  { --mt:#f6e2e5; --mt2:#e6c2c8; --mc:#b97f89; }
+.birth-month-grid button:nth-child(3)  { --mt:#e3ebdc; --mt2:#c8d6bd; --mc:#84976f; }
+.birth-month-grid button:nth-child(4)  { --mt:#e8e3f1; --mt2:#d3cae3; --mc:#9488b0; }
+.birth-month-grid button:nth-child(5)  { --mt:#f8e8d8; --mt2:#ecceb2; --mc:#c28f66; }
+.birth-month-grid button:nth-child(6)  { --mt:#deeee8; --mt2:#bddbd0; --mc:#7fb09f; }
+.birth-month-grid button:nth-child(7)  { --mt:#f8f0d2; --mt2:#e8d9a2; --mc:#b09a4a; }
+.birth-month-grid button:nth-child(8)  { --mt:#f7dedb; --mt2:#e8bbb4; --mc:#bd7367; }
+.birth-month-grid button:nth-child(9)  { --mt:#ece7d4; --mt2:#d6cdaa; --mc:#9c9168; }
+.birth-month-grid button:nth-child(10) { --mt:#f0dfd2; --mt2:#dbbfa9; --mc:#a1735a; }
+.birth-month-grid button:nth-child(11) { --mt:#eddfe3; --mt2:#d6bec7; --mc:#94707f; }
+.birth-month-grid button:nth-child(12) { --mt:#dfe8e5; --mt2:#bfd0ca; --mc:#6f8c84; }
+
+/* ----- 3. dates: a calendar grid, coloured by the month ----- */
+#birth-date-page[data-month="1"]  { --dt:#e3ebf0; --dc:#7f98ab; }
+#birth-date-page[data-month="2"]  { --dt:#f6e2e5; --dc:#b97f89; }
+#birth-date-page[data-month="3"]  { --dt:#e3ebdc; --dc:#84976f; }
+#birth-date-page[data-month="4"]  { --dt:#e8e3f1; --dc:#9488b0; }
+#birth-date-page[data-month="5"]  { --dt:#f8e8d8; --dc:#c28f66; }
+#birth-date-page[data-month="6"]  { --dt:#deeee8; --dc:#7fb09f; }
+#birth-date-page[data-month="7"]  { --dt:#f8f0d2; --dc:#b09a4a; }
+#birth-date-page[data-month="8"]  { --dt:#f7dedb; --dc:#bd7367; }
+#birth-date-page[data-month="9"]  { --dt:#ece7d4; --dc:#9c9168; }
+#birth-date-page[data-month="10"] { --dt:#f0dfd2; --dc:#a1735a; }
+#birth-date-page[data-month="11"] { --dt:#eddfe3; --dc:#94707f; }
+#birth-date-page[data-month="12"] { --dt:#dfe8e5; --dc:#6f8c84; }
+
+#birth-date-page #birth-date-heading { color: var(--dc); font-size: 26px; }
+#birth-date-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 7px;
+  margin: 16px 0 14px;
+  padding: 12px 10px;
+  border-radius: 18px;
+  background: rgba(255, 253, 248, .75);
+  border: 1px solid var(--bk-line);
+}
+#birth-book-page #birth-date-grid button {
+  position: relative;
+  aspect-ratio: 1;
+  min-width: 0;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  background: transparent;
+  color: #6b5f54;
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+  transition: transform .15s, background .15s;
+}
+#birth-book-page #birth-date-grid button:hover { background: var(--dt); transform: scale(1.1); }
+#birth-book-page #birth-date-grid button[aria-pressed="true"],
+#birth-book-page #birth-date-grid button.selected,
+#birth-book-page #birth-date-grid button.active {
+  background: var(--dt);
+  border: 2px solid var(--dc);
+  color: #4f4439;
+  font-weight: bold;
+  transform: scale(1.1);
+  box-shadow: 0 4px 10px rgba(110, 90, 70, .18);
+}
+#selected-birth-date {
+  display: inline-block;
+  margin: 4px 0 8px;
+  padding: 5px 16px;
+  border-radius: 999px;
+  background: var(--dt);
+  color: #5c5046;
+  font-size: 13px;
+}
+
+/* ----- 4. the reading page: a little paper card ----- */
+#birthday-reading-page #birthday-reading-heading { color: #6a5b50; }
+.birthday-symbol-list section {
+  margin: 14px 0;
+  padding: 20px 14px 16px;
+  border: 1px solid var(--bk-line);
+  border-radius: 18px;
+  background: #fffdf8;
+  box-shadow: inset 0 0 0 4px rgba(255, 255, 255, .7), 0 5px 12px rgba(110, 90, 70, .08);
+}
+.birthday-symbol-list h3 { margin: 0; font-weight: normal; letter-spacing: 1.5px; color: #75665a; }
+.birthday-symbol-list h3 + p { margin: 2px 0 12px; font-size: 12px; color: var(--bk-soft); }
+#birth-sweets-result { line-height: 1.8; }
+#birth-sweets-result svg,
+#birth-sweets-result img {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  aspect-ratio: 320 / 220;
+  object-fit: contain;
+  margin: 4px auto 12px;
+}
+
+@media (max-width: 420px) {
+  #birth-book-page { margin: 16px 8px 6px; padding: 18px 10px 20px; }
+  #birth-book-cover { padding: 30px 16px 26px 24px; }
+  #birth-book-cover h2 { font-size: 30px; }
+  #birth-date-grid { gap: 5px; padding: 10px 6px; }
+  #birth-book-page #birth-date-grid button { font-size: 13px; border-radius: 10px; }
+  .birth-month-grid { gap: 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #birth-book-page > div:not([hidden]) { animation: none; }
+  #birth-book-page button { transition: none !important; }
+}
+
     
