@@ -715,7 +715,7 @@ window.birthSweets = [
     english: "Four-Leaf Clover Cake",
     chinese: "四葉草蛋糕",
     descriptionEn: "A little cake shaped like a four-leaf clover, decorated with soft green cream and light sponge layers to symbolise a touch of luck on a special day.",
-    descriptionZh: "以四葉草作造型嘅小蛋糕，配上柔和綠色忌廉及輕盈蛋糕層，象徵特別日子裡嘅小幸運。",
+    descriptionZh: "四葉草作造型嘅小蛋糕，配上柔和綠色忌廉及輕盈蛋糕層，象徵特別日子裡嘅小幸運。",
     messageEn: "Some days are rare. Make this one yours.",
     messageZh: "有些日子難得一遇，好好享受屬於自己嘅一天。",
     image: "images/birth-sweets/60_Clover.png"
