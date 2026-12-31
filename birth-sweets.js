@@ -382,7 +382,7 @@ window.birthSweets = [
     descriptionZh: "一整顆鮮紅草莓裹上透明脆糖衣，表面晶瑩閃亮，咬開時帶有清脆嘅糖衣口感。",
     messageEn: "Keep a little sparkle in your everyday life.",
     messageZh: "願日常生活中，總有一點閃亮嘅小驚喜。",
-    image: ""
+    image: "images/birth-sweets/32_Ame.png"
   },
   {
     day: 33,
