@@ -274,7 +274,7 @@ window.birthSweets = [
     descriptionZh: "細長或彎曲嘅油炸麵糰，外層裹上黑糖漿，呈現深啡色，口感香脆。",
     messageEn: "Little joys can make an ordinary day special.",
     messageZh: "細小嘅快樂，也能令平凡嘅一天變得特別。",
-    image: ""
+    image: "images/birth-sweets/23_Karinto.png"
   },
   {
     day: 24,
@@ -418,7 +418,7 @@ window.birthSweets = [
     descriptionZh: "薄切番薯炸至金黃色，呈現自然嘅橙黃色澤，口感香脆，帶有淡淡番薯甜味。",
     messageEn: "Small moments can leave a lovely impression.",
     messageZh: "細小嘅時刻，也能留下美好嘅回憶。",
-    image: ""
+    image: "images/birth-sweets/35_Chips.png"
   },
   {
     day: 36,
@@ -430,7 +430,7 @@ window.birthSweets = [
     descriptionZh: "柔軟嘅橢圓形麻糬包住甜紅豆餡，外層沾上淡綠色青豆粉，顏色清新柔和。",
     messageEn: "Let new possibilities unfold gently.",
     messageZh: "讓新嘅可能性，慢慢展開。",
-    image: ""
+    image: "images/birth-sweets/36_Mochi.png"
   },
   {
     day: 37,
@@ -454,7 +454,7 @@ window.birthSweets = [
     descriptionZh: "金黃色酥脆撻底，盛載綿滑南瓜餡，表面可以配上少許忌廉，呈現溫暖嘅秋日色調。",
     messageEn: "Give yourself time to enjoy the journey.",
     messageZh: "給自己一點時間，好好享受沿途風景。",
-    image: ""
+    image: "images/birth-sweets/38_Tart.png"
   },
   {
     day: 39,
@@ -466,7 +466,7 @@ window.birthSweets = [
     descriptionZh: "以栗子及番薯蓉製成嘅金黃色甜點，質地細滑綿密，通常包住或配上一整粒栗子。",
     messageEn: "Your quiet efforts are worth celebrating.",
     messageZh: "你默默付出嘅努力，同樣值得珍惜。",
-    image: ""
+    image: "images/birth-sweets/39_Kuri.png"
   },
   {
     day: 40,
@@ -478,7 +478,7 @@ window.birthSweets = [
     descriptionZh: "兩片柔軟金黃色餅皮夾住甜紅豆餡及栗子粒，切開後可以見到栗子嘅淡黃色內餡。",
     messageEn: "Good moments are made of little details.",
     messageZh: "美好時刻，往往由細節組成。",
-    image: ""
+    image: "images/birth-sweets/40_Mikasa.png"
   },
   {
     day: 41,
@@ -490,7 +490,7 @@ window.birthSweets = [
     descriptionZh: "淺啡色焙茶海綿蛋糕捲住柔滑忌廉，切開後呈現整齊嘅螺旋紋理，帶有溫和茶香。",
     messageEn: "Make time for a moment of calm.",
     messageZh: "為自己留一刻平靜嘅時間。",
-    image: ""
+    image: "images/birth-sweets/41_Roll.png"
   },
   {
     day: 42,
@@ -502,7 +502,7 @@ window.birthSweets = [
     descriptionZh: "由多層薄薄嘅班戟皮及奶油忌廉疊成，切開後可以見到細緻嘅層次，外觀柔和簡潔。",
     messageEn: "Every layer of life has something to offer.",
     messageZh: "人生每一個階段，都有值得珍惜嘅地方。",
-    image: ""
+    image: "images/birth-sweets/42_Milk.png"
   },
     {
     day: 43,
@@ -514,7 +514,7 @@ window.birthSweets = [
     descriptionZh: "淡粉紅色嘅牛奶寒天加入新鮮草莓粒，切成小方塊，質地清爽柔嫩，帶有淡淡奶香。",
     messageEn: "Let sweetness find its way into ordinary days.",
     messageZh: "讓甜美走進平凡嘅日子。",
-    image: ""
+    image: "images/birth-sweets/43_Kanten.png"
   },
   {
     day: 44,
@@ -526,7 +526,7 @@ window.birthSweets = [
     descriptionZh: "圓形黑糖饅頭，外層炸至深啡色並帶有微脆口感，內裡包住香甜紅豆餡。",
     messageEn: "Look beyond the outside and discover something lovely.",
     messageZh: "放慢腳步，發現外表以外嘅美好。",
-    image: ""
+    image: "images/birth-sweets/44_Manju.png"
   },
   {
     day: 45,
