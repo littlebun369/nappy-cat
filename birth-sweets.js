@@ -310,7 +310,7 @@ window.birthSweets = [
     descriptionZh: "方形紅豆餡外面包上一層薄薄嘅麵糊，再煎至表面微金黃，外層柔韌，內裡綿密。",
     messageEn: "Simple sweetness is always worth savouring.",
     messageZh: "簡單嘅甜味，總值得慢慢細味。",
-    image: ""
+    image: "images/birth-sweets/26_Kintsuba.png"
   },
   {
     day: 27,
@@ -334,7 +334,7 @@ window.birthSweets = [
     descriptionZh: "以番薯製成嘅長方形甜點，呈現自然嘅金黃色，質地綿密細滑，帶有番薯本身嘅香甜。",
     messageEn: "Beautiful things can be wonderfully simple.",
     messageZh: "美好嘅事物，有時可以簡單而純粹。",
-    image: ""
+    image: "images/birth-sweets/28_Imo.png"
   },
   {
     day: 29,
@@ -358,7 +358,7 @@ window.birthSweets = [
     descriptionZh: "以南瓜製成嘅金黃色布甸，質地綿滑，帶有自然南瓜甜味，表面可以配上焦糖醬。",
     messageEn: "Let simple pleasures bring you warmth.",
     messageZh: "讓平凡嘅小喜悅，為你帶來溫暖。",
-    image: ""
+    image: "images/birth-sweets/30_Pumpkin.png"
   },
   {
     day: 31,
@@ -370,7 +370,7 @@ window.birthSweets = [
     descriptionZh: "深啡色晶瑩嘅咖啡啫喱，切成小方塊，通常配上鮮忌廉或牛奶，帶有淡淡咖啡香。",
     messageEn: "Enjoy the little pause between busy moments.",
     messageZh: "喺忙碌之間，享受片刻屬於自己嘅時間。",
-    image: ""
+    image: "images/birth-sweets/31_Coffee.png"
   },
   {
     day: 32,
@@ -394,7 +394,7 @@ window.birthSweets = [
     descriptionZh: "以黃豆粉及糖蜜製成嘅柔軟小甜點，扭成細長形狀，表面沾滿黃豆粉，帶有香濃豆香。",
     messageEn: "Treasure the comfort of familiar things.",
     messageZh: "珍惜熟悉事物帶來嘅安心感。",
-    image: ""
+    image: "images/birth-sweets/33_Kinako.png"
   },
   {
     day: 34,
@@ -406,7 +406,7 @@ window.birthSweets = [
     descriptionZh: "暖暖嘅紅豆甜湯，加入柔軟嘅烤麻糬，湯色呈深紅啡色，適合寒冷日子享用。",
     messageEn: "May warmth stay with you through every season.",
     messageZh: "願每個季節，都有溫暖陪伴你。",
-    image: ""
+    image: "images/birth-sweets/34_Zenzai.png"
   },
   {
     day: 35,
