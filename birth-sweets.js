@@ -730,7 +730,7 @@ window.birthSweets = [
     descriptionZh: "淡粉紅色柔軟麻糬包住輕盈忌廉及櫻花風味餡料，外形圓潤，帶有春天嘅柔和色彩。",
     messageEn: "Every new season brings a fresh beginning.",
     messageZh: "每個新季節，都帶來重新開始嘅機會。",
-    image: ""
+    image: "images/birth-sweets/61_Sakura.png"
   },
   {
     day: 62,
@@ -742,7 +742,7 @@ window.birthSweets = [
     descriptionZh: "兩片金黃色餅乾夾住焙茶雪糕，切面可以見到整齊嘅奶啡色雪糕層，茶香柔和。",
     messageEn: "Give yourself permission to slow down.",
     messageZh: "畀自己一個理由，慢慢來。",
-    image: ""
+    image: "images/birth-sweets/62_Sandwich.png"
   },
   {
     day: 63,
@@ -754,7 +754,7 @@ window.birthSweets = [
     descriptionZh: "細小輕盈嘅米果，有粉紅、白色、綠色及黃色，口感酥脆，係日本女兒節常見嘅甜味小點。",
     messageEn: "Celebrate the little things that make you smile.",
     messageZh: "珍惜每一件令你微笑嘅小事。",
-    image: ""
+    image: "images/birth-sweets/63_Hina.png"
   },
   {
     day: 64,
@@ -766,7 +766,7 @@ window.birthSweets = [
     descriptionZh: "小巧金黃色杏仁蛋糕，加入櫻花風味，外層微脆，內裡濕潤柔軟，帶有淡淡奶油香。",
     messageEn: "Let yourself enjoy the beauty of today.",
     messageZh: "畀自己好好欣賞今日嘅美好。",
-    image: ""
+    image: "images/birth-sweets/64_Sakura.png"
   },
   {
     day: 65,
@@ -778,7 +778,7 @@ window.birthSweets = [
     descriptionZh: "淡粉紅色嘅戚風蛋糕，質地輕盈柔軟，帶有淡淡櫻花香氣，通常配上少量忌廉。",
     messageEn: "Give yourself space to bloom.",
     messageZh: "畀自己一點空間，慢慢綻放。",
-    image: ""
+    image: "images/birth-sweets/65_Chiffon.png"
   },
   {
     day: 66,
@@ -790,7 +790,7 @@ window.birthSweets = [
     descriptionZh: "多層金黃色酥皮夾住卡士達忌廉及鮮草莓，切開後可以見到整齊嘅酥皮層次。",
     messageEn: "Beautiful things take time to come together.",
     messageZh: "美好嘅事物，值得花時間慢慢完成。",
-    image: ""
+    image: "images/birth-sweets/66_Mille.png"
   },
   {
     day: 67,
