@@ -550,7 +550,7 @@ window.birthSweets = [
     descriptionZh: "柔軟半透明嘅蕨餅，淋上帶光澤嘅甜醬油蜜汁，入口煙韌柔滑，甜中帶少許鹹香。",
     messageEn: "Different flavours make life interesting.",
     messageZh: "不同嘅滋味，令生活更有趣。",
-    image: ""
+    image: "images/birth-sweets/46_Warabi.png"
   },
   {
     day: 47,
@@ -562,7 +562,7 @@ window.birthSweets = [
     descriptionZh: "淡粉紅色櫻花忌廉以細幼線條擠喺蛋糕上，帶有柔和花香，外觀似盛開嘅櫻花花瓣。",
     messageEn: "Bloom in your own beautiful way.",
     messageZh: "用自己獨有嘅方式，慢慢綻放。",
-    image: ""
+    image: "images/birth-sweets/47_Mont.png"
   },
   {
     day: 48,
@@ -574,7 +574,7 @@ window.birthSweets = [
     descriptionZh: "深淺啡色嘅鬆軟蒸蛋糕，表面自然裂開，帶有黑糖香氣，質地濕潤柔軟。",
     messageEn: "Comfort can be found in simple things.",
     messageZh: "簡單嘅事物，同樣可以帶來安心。",
-    image: ""
+    image: "images/birth-sweets/48_Brown.png"
   },
   {
     day: 49,
@@ -586,7 +586,7 @@ window.birthSweets = [
     descriptionZh: "橙黃色嘅細滑雪葩，以蜜柑果汁製成，盛載喺小碗或蜜柑果皮中，清新酸甜。",
     messageEn: "Welcome a fresh start, one day at a time.",
     messageZh: "每日一步，迎接清新嘅新開始。",
-    image: ""
+    image: "images/birth-sweets/49_Mikan.png"
   },
   {
   day: 50,
@@ -598,7 +598,7 @@ window.birthSweets = [
   descriptionZh: "以梅花造型的薄脆最中餅殼，包裹幼滑香甜的紅豆餡。花形精巧雅緻，呈現初春梅花盛開的美感。",
   messageEn: "Different flavours make life interesting.",
   messageZh: "不同的滋味，令生活更有趣。",
-  image: ""
+  image: "images/birth-sweets/50_Ume.png"
   },
   {
     day: 51,
@@ -610,7 +610,7 @@ window.birthSweets = [
     descriptionZh: "圓潤嘅金黃色南瓜糰子，質地柔軟帶少少煙韌，散發自然香甜嘅南瓜味。",
     messageEn: "Find happiness in simple pleasures.",
     messageZh: "喺簡單嘅小事之中，發現快樂。",
-    image: ""
+    image: "images/birth-sweets/51_Dango.png"
   },
   {
     day: 52,
@@ -622,7 +622,7 @@ window.birthSweets = [
     descriptionZh: "淡綠色透明梳打啫喱，帶有清爽氣泡飲品嘅感覺，通常配上一球雲呢拿雪糕。",
     messageEn: "Keep a little freshness in your heart.",
     messageZh: "讓心中保留一點清新。",
-    image: ""
+    image: "images/birth-sweets/52_Cream.png"
   },
   {
     day: 53,
@@ -634,7 +634,7 @@ window.birthSweets = [
     descriptionZh: "以貓咪形狀製成嘅金黃色曲奇，外層微脆，帶有牛油香氣，造型簡單可愛。",
     messageEn: "Little things can bring the biggest smiles.",
     messageZh: "細小嘅事物，也能帶來大大嘅歡喜。",
-    image: ""
+    image: "images/birth-sweets/53_Cat.png"
   },
   {
     day: 54,
@@ -646,7 +646,7 @@ window.birthSweets = [
     descriptionZh: "柔滑嘅淡米黃色雪糕，帶有烘焙黃豆粉嘅香氣，表面可以撒上少許黃豆粉。",
     messageEn: "Take a moment to enjoy what you have.",
     messageZh: "停一停，欣賞眼前已經擁有嘅美好。",
-    image: ""
+    image: "images/birth-sweets/54_Kinako.png"
   },
   {
     day: 55,
@@ -658,7 +658,7 @@ window.birthSweets = [
     descriptionZh: "以草莓大福、忌廉、草莓及雪糕層層組合而成，玻璃杯內呈現粉紅、白色及鮮紅色嘅層次。",
     messageEn: "Every day has room for a little delight.",
     messageZh: "每一天，都可以留一點位置畀小小喜悅。",
-    image: ""
+    image: "images/birth-sweets/55_Parfait.png"
   },
   {
     day: 56,
