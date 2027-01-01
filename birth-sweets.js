@@ -694,7 +694,7 @@ window.birthSweets = [
   descriptionZh: "三粒柔軟煙韌嘅白玉糰子串成一串，分別呈粉紅色、綠色及白色，色彩柔和，帶有淡淡甜味，係日本常見嘅春日甜點。",
   messageEn: "Life is made sweeter by little discoveries.",
   messageZh: "生活嘅甜味，往往藏喺細小嘅發現之中。",
-  image: ""
+  image: "images/birth-sweets/58_Dango.png"
 }, 
   {
     day: 59,
@@ -874,7 +874,7 @@ window.birthSweets = [
     descriptionZh: "小巧橢圓形嘅金黃色蛋糕，表面包上一層薄薄檸檬糖霜，帶有清新酸甜香氣。",
     messageEn: "Let a fresh thought brighten your day.",
     messageZh: "讓一個清新嘅想法，為今日帶來亮光。",
-    image: ""
+    image: "images/birth-sweets/73_Lemon.png"
   },
   {
     day: 74,
@@ -886,7 +886,7 @@ window.birthSweets = [
     descriptionZh: "柔軟潔白嘅小棉花糖，外形圓潤輕盈，入口即化，可以配上少量士多啤梨或雲呢拿風味。",
     messageEn: "Kindness is a gift worth sharing.",
     messageZh: "善意，係一份值得分享嘅禮物。",
-    image: ""
+    image: "images/birth-sweets/74_Day.png"
   },
   {
     day: 75,
@@ -898,7 +898,7 @@ window.birthSweets = [
     descriptionZh: "外層炸至金黃色嘅柔軟麵包，趁熱沾上香濃黃豆粉及糖，外層微脆，內裡鬆軟。",
     messageEn: "Make time for the things that bring you joy.",
     messageZh: "留一點時間，畀真正令你快樂嘅事物。",
-    image: ""
+    image: "images/birth-sweets/75_Agepan.png"
   },
   {
     day: 76,
@@ -910,7 +910,7 @@ window.birthSweets = [
     descriptionZh: "多層手指餅乾及柔滑忌廉芝士餡，表面撒上翠綠抹茶粉，呈現清晰細緻嘅層次。",
     messageEn: "Allow yourself to discover something new.",
     messageZh: "畀自己一個機會，探索新嘅可能。",
-    image: ""
+    image: "images/birth-sweets/76_Matcha.png"
   },
   {
     day: 77,
@@ -922,7 +922,7 @@ window.birthSweets = [
     descriptionZh: "透明橙黃色啫喱包住鮮甜蜜柑果肉，晶瑩清爽，呈現陽光般嘅色彩。",
     messageEn: "Even a small change can bring new light.",
     messageZh: "一點小改變，也可以帶來新嘅光彩。",
-    image: ""
+    image: "images/birth-sweets/77_Jelly.png"
   },
   {
     day: 78,
