@@ -1018,7 +1018,7 @@ window.birthSweets = [
   descriptionZh: "以細滑白豆沙製成的日式和菓子，經人手塑造成精緻櫻花形狀。柔和粉紅花瓣配上細膩裝飾，展現春日櫻花的優雅之美。",
   messageEn: "Rest is part of moving forward.",
   messageZh: "休息，也是繼續前進嘅一部分。",
-  image: ""
+  image: "images/birth-sweets/85_Sakura.png"
 },
     {
     day: 86,
@@ -1030,7 +1030,7 @@ window.birthSweets = [
     descriptionZh: "以豆沙及柚子製成的日式羊羹，質感細滑紮實，帶有淡淡柑橘香氣，味道清新。",
     messageEn: "Even a small change can bring a fresh beginning.",
     messageZh: "即使只是小小的改變，也可以帶來新的開始。",
-    image: ""
+    image: "images/birth-sweets/86_Yuzu.png"
   },
   {
     day: 87,
@@ -1042,7 +1042,7 @@ window.birthSweets = [
     descriptionZh: "香甜軟糯的日式烤番薯，表面塗上微甜醬油汁，甜味之中帶一點鹹香。",
     messageEn: "Comfort can be found in the simplest things.",
     messageZh: "有時候，最簡單的事物，就能帶來一點安慰。",
-    image: ""
+    image: "images/birth-sweets/87_Sweet.png"
   },
   {
     day: 88,
@@ -1054,7 +1054,7 @@ window.birthSweets = [
     descriptionZh: "清透啫喱包裹着柔軟多汁的白桃果肉，甜度輕柔，帶有淡淡果香。",
     messageEn: "Let the gentle moments stay a little longer.",
     messageZh: "讓那些溫柔的時刻，多停留一會兒。",
-    image: ""
+    image: "images/birth-sweets/88_Peach.png"
   },
   {
     day: 89,
@@ -1066,7 +1066,7 @@ window.birthSweets = [
     descriptionZh: "煙韌麻糬裹上香濃黑糖漿，再撒上香脆合桃碎，軟糯與酥脆的口感互相配合。",
     messageEn: "There is beauty in being different.",
     messageZh: "每一份不同，都有它獨特的美。",
-    image: ""
+    image: "images/birth-sweets/89_Walnut.png"
   },
   {
     day: 90,
@@ -1078,7 +1078,7 @@ window.birthSweets = [
     descriptionZh: "表面烤成深金啡色，內裡濃郁柔滑，配上抹茶淡淡的茶香與微苦回甘。",
     messageEn: "You don't have to rush to become who you are.",
     messageZh: "不必急着成為某個模樣，慢慢走也可以。",
-    image: ""
+    image: "images/birth-sweets/90_Basque.png"
   },
   {
     day: 91,
