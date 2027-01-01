@@ -1282,7 +1282,7 @@ window.birthSweets = [
     descriptionZh: "金黃色泡芙內注入黃豆粉忌廉，外層酥香，內餡幼滑，帶有淡淡堅果香。",
     messageEn: "Let simple pleasures brighten your day.",
     messageZh: "讓簡單的小樂趣，為今天添一點光彩。",
-    image: ""
+    image: "images/birth-sweets/25_Choux_Cream.png"
   },
   {
     day: 108,
