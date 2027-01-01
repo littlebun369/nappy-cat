@@ -2350,7 +2350,7 @@ window.birthSweets = [
   descriptionZh: "白玉糰子烤至表面微焦，再淋上晶亮的甜醬油汁。外層帶點烤香，內裡煙韌柔軟。",
   messageEn: "Small steps still move you forward.",
   messageZh: "即使步伐細小，也是在向前走。",
-  image: ""
+  image: "images/birth-sweets/69_Shiratama.png"
 },
 {
   day: 197,
