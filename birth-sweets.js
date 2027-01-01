@@ -934,7 +934,7 @@ window.birthSweets = [
     descriptionZh: "金黃色酥皮包住櫻花麻糬及紅豆餡，外層酥脆，內裡柔軟，結合傳統和菓子與西式酥點。",
     messageEn: "Different traditions can create something beautiful.",
     messageZh: "不同嘅傳統，也能創造出美好嘅新事物。",
-    image: ""
+    image: "images/birth-sweets/78_Pie.png"
   },
   {
     day: 79,
@@ -946,7 +946,7 @@ window.birthSweets = [
     descriptionZh: "以番薯及糯米粉製成嘅小圓餅，煎至表面微金黃，再淋上甜醬油蜜汁，外層微脆，內裡柔軟。",
     messageEn: "Give yourself permission to enjoy the little things.",
     messageZh: "容許自己，好好享受生活中嘅小美好。",
-    image: ""
+    image: "images/birth-sweets/79_Imo.png"
   },
   {
     day: 80,
@@ -958,7 +958,7 @@ window.birthSweets = [
     descriptionZh: "淡粉紅色嘅柔滑奶凍，帶有淡淡櫻花香氣，表面可以配上一層透明櫻花果凍。",
     messageEn: "Let each season bring its own little joy.",
     messageZh: "讓每個季節，都帶來屬於自己嘅小喜悅。",
-    image: ""
+    image: "images/birth-sweets/80_Cotta.png"
   },
     {
     day: 81,
@@ -970,7 +970,7 @@ window.birthSweets = [
     descriptionZh: "以糯米製成嘅圓形甜點，外層包裹厚厚嘅紅豆蓉，質地柔軟，係日本春分時節常見嘅傳統甜食。",
     messageEn: "Some traditions make us feel at home.",
     messageZh: "有些傳統，總能帶來熟悉而安心嘅感覺。",
-    image: ""
+    image: "images/birth-sweets/81_Botamochi.png"
   },
   {
     day: 82,
