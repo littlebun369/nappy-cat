@@ -802,7 +802,7 @@ window.birthSweets = [
     descriptionZh: "柔軟半透明嘅綠色蕨餅，撒上抹茶粉及少量黃豆粉，口感清涼柔滑，帶有淡淡茶香。",
     messageEn: "Find your own pace and enjoy the way.",
     messageZh: "找到自己嘅步伐，好好享受過程。",
-    image: ""
+    image: "images/birth-sweets/67_Matcha.png"
   },
   {
     day: 68,
@@ -826,7 +826,7 @@ window.birthSweets = [
     descriptionZh: "圓潤潔白嘅白玉糰子，配上帶光澤嘅甜醬油蜜汁，柔軟煙韌，甜中帶少許鹹香。",
     messageEn: "Sometimes, simple is just enough.",
     messageZh: "有時候，簡單已經足夠。",
-    image: ""
+    image: "images/birth-sweets/69_Shiratama.png"
   },
   {
     day: 70,
@@ -838,7 +838,7 @@ window.birthSweets = [
     descriptionZh: "圓形柔軟麵包包住櫻花風味紅豆餡，表面通常放上一粒鹽漬櫻花，帶有淡淡鹹甜味。",
     messageEn: "Let little surprises make your day.",
     messageZh: "讓生活中嘅小驚喜，為今日增添歡樂。",
-    image: ""
+    image: "images/birth-sweets/70_Anpan.png"
   },
   {
     day: 71,
@@ -850,7 +850,7 @@ window.birthSweets = [
     descriptionZh: "淡粉紅色嘅柔滑雪糕，帶有輕柔櫻花香氣，通常配上一小片櫻花或少量櫻花碎。",
     messageEn: "Enjoy the beauty of things as they come.",
     messageZh: "欣賞每件事物自然呈現嘅美好。",
-    image: ""
+    image: "images/birth-sweets/71_Sakura.png"
   },
   {
     day: 72,
@@ -862,7 +862,7 @@ window.birthSweets = [
     descriptionZh: "圓潤柔軟嘅白玉糰子，外層沾滿香濃黑芝麻粉，呈現黑白對比，口感煙韌。",
     messageEn: "There's beauty in every little contrast.",
     messageZh: "每一種不同，都有佢獨特嘅美。",
-    image: ""
+    image: "images/birth-sweets/72_Sesame.png"
   },
   {
     day: 73,
