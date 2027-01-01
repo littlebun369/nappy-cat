@@ -1712,8 +1712,8 @@ window.birthSweets = [
     chinese: "抹茶英式鬆餅",
     descriptionEn: "A crumbly golden-green scone flavoured with matcha. Its lightly crisp exterior and tender centre pair beautifully with cream or jam.",
     descriptionZh: "加入抹茶粉的英式鬆餅，外層微脆，內裡鬆軟，茶香淡雅。",
-    messageEn: "Take a moment to enjoy what you have created.",
-    messageZh: "停一停，欣賞一下自己已經完成的事情。",
+    messageEn: "You control your own destiny once you realize life comes from you, not to you—and that takes time.",
+    messageZh: "掌控自己的命運，但需要時間去明白：生活是由你創造的，而不是被動承受。",
     image: ""
   },
   {
