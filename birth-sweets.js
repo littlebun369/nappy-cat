@@ -1090,7 +1090,7 @@ window.birthSweets = [
     descriptionZh: "以櫻花蝦製成的薄脆米餅，帶淡淡粉紅色澤及海鮮香氣，是一款帶鹹香的日式小點。",
     messageEn: "Small pleasures deserve to be noticed.",
     messageZh: "生活中的小小樂趣，也值得好好留意。",
-    image: ""
+    image: "images/birth-sweets/91_Rice.png"
   },
   {
     day: 92,
@@ -1102,7 +1102,7 @@ window.birthSweets = [
     descriptionZh: "香濃牛油曲奇夾着草莓忌廉及少量草莓乾，外層酥香，內餡柔滑，甜味恰到好處。",
     messageEn: "Make room for a little sweetness today.",
     messageZh: "今天，也為生活留一點甜。",
-    image: ""
+    image: "images/birth-sweets/92_Butter.png"
   },
   {
     day: 93,
@@ -1114,7 +1114,7 @@ window.birthSweets = [
     descriptionZh: "以炒香黑芝麻製成的日式布甸，呈深灰色，質感幼滑，帶有濃郁堅果香。",
     messageEn: "You can be quiet and still be full of strength.",
     messageZh: "安靜的人，也可以擁有自己的力量。",
-    image: ""
+    image: "images/birth-sweets/93_Sesame.png"
   },
   {
     day: 94,
@@ -1126,7 +1126,7 @@ window.birthSweets = [
     descriptionZh: "整個蘋果裹上晶瑩剔透的紅色糖衣，外層香甜脆口，內裡仍然清爽多汁。",
     messageEn: "Keep a little sparkle in your everyday life.",
     messageZh: "平凡的日子，也可以留一點閃亮。",
-    image: ""
+    image: "images/birth-sweets/94_Apple.png"
   },
   {
     day: 95,
@@ -1138,7 +1138,7 @@ window.birthSweets = [
     descriptionZh: "以紅豆餡蒸製而成，加入一顆顆香甜栗子，質感柔軟，味道溫和。",
     messageEn: "Good things take the time they need.",
     messageZh: "美好的事物，值得等待它慢慢完成。",
-    image: ""
+    image: "images/birth-sweets/95_Yokan.png"
   },
   {
     day: 96,
@@ -1150,7 +1150,7 @@ window.birthSweets = [
     descriptionZh: "柔軟煙韌的麻糬包裹着清新檸檬忌廉，淡黃色內餡帶來輕盈的柑橘香氣。",
     messageEn: "A fresh perspective can brighten an ordinary day.",
     messageZh: "換一個角度看，平凡的一天也可以變得明亮。",
-    image: ""
+    image: "images/birth-sweets/96_Lemon.png"
   },
   {
     day: 97,
