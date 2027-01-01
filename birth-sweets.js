@@ -1162,7 +1162,7 @@ window.birthSweets = [
     descriptionZh: "小巧的日式豆沙饅頭，外層帶黑糖香脆外皮，內裡是柔軟甜蜜的紅豆餡。",
     messageEn: "Let yourself enjoy the little things without a reason.",
     messageZh: "享受生活中的小確幸，不一定需要理由。",
-    image: ""
+    image: "images/birth-sweets/44_Manju.png"
   },
   {
     day: 98,
@@ -1174,7 +1174,7 @@ window.birthSweets = [
     descriptionZh: "以熟透芒果製成的金黃色布甸，口感柔滑，果香濃郁，帶有熱帶水果的甜美。",
     messageEn: "There is always something new to look forward to.",
     messageZh: "生活總有一些值得期待的新事物。",
-    image: ""
+    image: "images/birth-sweets/98_Mango.png"
   },
   {
     day: 99,
@@ -1186,7 +1186,7 @@ window.birthSweets = [
     descriptionZh: "外層烤成深色焦糖脆殼，內裡柔軟濕潤，加入焙茶香氣，帶出溫暖的茶韻。",
     messageEn: "Take your time. Not every moment needs to be productive.",
     messageZh: "慢慢來，不是每一刻都必須有所成就。",
-    image: ""
+    image: "images/birth-sweets/99_Canele.png"
   },
     {
     day: 100,
@@ -1198,7 +1198,7 @@ window.birthSweets = [
     descriptionZh: "酥香牛油撻皮配上幼滑吉士，再鋪滿鮮紅櫻桃，外觀亮麗，果香甜美。",
     messageEn: "Let small joys become part of your everyday life.",
     messageZh: "讓生活中的小小喜悅，慢慢成為日常的一部分。",
-    image: ""
+    image: "images/birth-sweets/100_Cherry.png"
   },
   {
     day: 101,
@@ -1210,7 +1210,7 @@ window.birthSweets = [
     descriptionZh: "柔軟的日式蒸饅頭帶有淡淡味噌香氣，內藏甜紅豆餡，甜中帶一點獨特鹹香。",
     messageEn: "Different flavours can make life more interesting.",
     messageZh: "不同的滋味，令生活變得更有趣。",
-    image: ""
+    image: "images/birth-sweets/101_Miso.png"
   },
   {
     day: 102,
@@ -1222,7 +1222,7 @@ window.birthSweets = [
     descriptionZh: "以日本波子汽水為靈感製成的淡藍色寒天，晶瑩透亮，口感爽滑清新。",
     messageEn: "Give yourself a moment to feel refreshed.",
     messageZh: "留一點時間，讓自己重新感受清新。",
-    image: ""
+    image: "images/birth-sweets/102_Soda.png"
   },
   {
     day: 103,
