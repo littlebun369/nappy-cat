@@ -1474,7 +1474,7 @@ window.birthSweets = [
     descriptionZh: "半透明的蕨餅淋上香濃黑糖蜜，再灑上少量黃豆粉，口感柔滑煙韌。",
     messageEn: "You don't need to have everything figured out today.",
     messageZh: "今天，不需要把所有事情都想通。",
-    image: ""
+    image: "images/birth-sweets/10_warabi_mochi.png"
   },
   {
     day: 124,
