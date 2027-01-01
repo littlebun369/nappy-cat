@@ -814,7 +814,7 @@ window.birthSweets = [
     descriptionZh: "貝殼形嘅小蛋糕，呈現柔和金黃色，加入櫻花風味，外層微微香脆，內裡鬆軟。",
     messageEn: "Your little moments matter too.",
     messageZh: "屬於你嘅細小時刻，同樣重要。",
-    image: "images/birth-sweets/68_Sakura_Madeleine.png"
+    image: "images/birth-sweets/68_Sakura.png"
   },
   {
     day: 69,
@@ -1306,7 +1306,7 @@ window.birthSweets = [
     descriptionZh: "貝殼形的小蛋糕，帶有牛油香及清新的檸檬氣息，外層微金黃，內裡柔軟。",
     messageEn: "A little brightness can change the whole mood.",
     messageZh: "一點點明亮，也可以改變整個心情。",
-    image: ""
+    image: "images/birth-sweets/109_Madeleine.png"
   },
   {
     day: 110,
@@ -2542,7 +2542,7 @@ window.birthSweets = [
   descriptionZh: "加入日本焙茶製作的小巧貝殼形蛋糕，外層微香，內裡鬆軟濕潤，帶有溫和烘焙茶香。",
   messageEn: "Make today a little softer than yesterday.",
   messageZh: "讓今天，比昨天過得柔和一點。",
-  image: ""
+  image: "images/birth-sweets/109_Madeleine.png"
 },
 {
   day: 213,
@@ -3910,7 +3910,7 @@ window.birthSweets = [
     descriptionZh: "以南瓜蓉及焦化牛油製成的小巧貝殼蛋糕，邊緣微脆，中心柔軟，散發淡淡牛油香。",
     messageEn: "Comfort can be found in familiar things.",
     messageZh: "熟悉的小事物，也能帶來安心與慰藉。",
-    image: ""
+    image: "images/birth-sweets/109_Madeleine.png"
   },
 {
   day: 327,
